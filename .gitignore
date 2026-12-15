@@ -1,0 +1,7 @@
+# Snapshots of the internal dataset and run outputs stay local
+data/
+runs/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.venv/
