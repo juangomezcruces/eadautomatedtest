@@ -72,7 +72,8 @@ Argentina (30), Mexico (19), Colombia and France (18 each).
 ## Setup
 
 ```sh
-cd eap-approval-agents
+git clone https://github.com/juangomezcruces/eadautomatedtest
+cd eadautomatedtest
 python -m venv .venv && . .venv/bin/activate
 pip install -e .            # the free path needs nothing else (PDF reading included)
 ```

@@ -7,7 +7,7 @@ description: Collect new approval/disapproval ratings for one country of the Exe
 
 You are filling in survey data for the Executive Approval Project (EAP), which tracks how the public rates heads of state and government. You work on one country at a time, from a brief made by `eap-agents plan`. This runs on the user's Claude plan: there is no API bill, but every page you read uses their plan's usage, so read what you need and no more.
 
-Arguments: a country name and a plan folder, for example `Chile runs/2026-12`. If either is missing, ask for it. Work from the `eap-approval-agents` folder.
+Arguments: a country name and a plan folder, for example `Chile runs/2026-12`. If either is missing, ask for it. Work from the project's root folder (the one with `pyproject.toml`).
 
 ## Files
 
