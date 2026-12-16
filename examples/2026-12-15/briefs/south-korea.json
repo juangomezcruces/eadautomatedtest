@@ -1,0 +1,887 @@
+{
+  "brief_version": 1,
+  "country": "South Korea",
+  "as_of": "2026-12-15",
+  "offices": {
+    "South Korea": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "South Korea",
+      "series": "Embrain",
+      "pollster": "Embrain",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you think the President is performing his or her job well overall?",
+      "method": "Telephone (RDD)",
+      "search_from": "2026-09-23",
+      "last_marginal_date": "2026-09-22",
+      "typical_interval_days": 56.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.041
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-05-06",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 67.0,
+          "neutral": null,
+          "negative": 23.0,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=18564&menuNo=200467"
+        },
+        {
+          "date": "2026-07-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 55.0,
+          "neutral": null,
+          "negative": 34.0,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19417&menuNo=200467"
+        },
+        {
+          "date": "2026-09-09",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19507&menuNo=200467"
+        },
+        {
+          "date": "2026-09-22",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?edate=&menuNo=200467&nttId=19534&pageIndex=1&pdate=&pollGubuncd=&sdate=&searchCnd=&searchTime=&searchWrd="
+        }
+      ],
+      "known_source_urls": [
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?edate=&menuNo=200467&nttId=19534&pageIndex=1&pdate=&pollGubuncd=&sdate=&searchCnd=&searchTime=&searchWrd=",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19507&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19417&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=18564&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=17662&menuNo=200467"
+      ],
+      "known_source_domains": [
+        "nesdc.go.kr"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "GALLUP-KOREA",
+      "pollster": "Gallup Korea",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you think the President is performing his or her job as president well?",
+      "method": "Telephone (RDD)",
+      "search_from": "2026-10-23",
+      "last_marginal_date": "2026-10-22",
+      "typical_interval_days": 10.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.881
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-04-30",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 64.0,
+          "neutral": null,
+          "negative": 26.0,
+          "source": "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1639"
+        },
+        {
+          "date": "2026-09-18",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://www.donga.com/news/Politics/article/all/20260918/134694184/1"
+        },
+        {
+          "date": "2026-10-15",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1662"
+        },
+        {
+          "date": "2026-10-22",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://seorakcitizennews.kr/"
+        }
+      ],
+      "known_source_urls": [
+        "https://seorakcitizennews.kr/",
+        "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1662",
+        "https://www.donga.com/news/Politics/article/all/20260918/134694184/1",
+        "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1639",
+        "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1637"
+      ],
+      "known_source_domains": [
+        "gallup.co.kr",
+        "statista.com",
+        "world.kbs.co.kr",
+        "donga.com",
+        "seorakcitizennews.kr"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "GongJung",
+      "pollster": "Gong Jong",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "How do you think President [name] is performing his or her job well?",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-09-03",
+      "last_marginal_date": "2025-09-02",
+      "typical_interval_days": 20.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.216
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-06",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": null,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16099&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=31"
+        },
+        {
+          "date": "2025-05-07",
+          "date_precision": "day",
+          "sample_size": 1010,
+          "positive": null,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16109&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=31"
+        },
+        {
+          "date": "2025-07-27",
+          "date_precision": "day",
+          "sample_size": 1509,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": 36.2,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16392&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=8"
+        },
+        {
+          "date": "2025-09-02",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 52.2,
+          "neutral": null,
+          "negative": 44.3,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16452&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=3"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16452&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=3",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16392&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=8",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16109&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=31",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16099&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=31",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=15984&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=::%20Search%20term%20classification%20::&searchWrd=&pageIndex=41"
+      ],
+      "known_source_domains": [
+        "nesdc.go.kr",
+        "koreaherald.com"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "Hangil",
+      "pollster": "Hangil Research",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "How do you think President [name] is performing his or her job well?",
+      "method": "Telephone (RDD)",
+      "search_from": "2026-10-27",
+      "last_marginal_date": "2026-10-26",
+      "typical_interval_days": 24.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-09-28",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.8,
+          "neutral": null,
+          "negative": 62.5,
+          "source": "https://m.kukinews.com/article/view/kuk202610070151"
+        },
+        {
+          "date": "2026-10-06",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 35.7,
+          "neutral": null,
+          "negative": 62.6,
+          "source": "https://m.kukinews.com/article/view/kuk202610070151"
+        },
+        {
+          "date": "2026-10-19",
+          "date_precision": "day",
+          "sample_size": 1019,
+          "positive": 32.1,
+          "neutral": null,
+          "negative": 66.1,
+          "source": "https://www.kukinews.com/article/view/kuk202610240001"
+        },
+        {
+          "date": "2026-10-26",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 35.9,
+          "neutral": null,
+          "negative": 62.3,
+          "source": "https://m.kukinews.com/article/view/kuk202610270233"
+        }
+      ],
+      "known_source_urls": [
+        "https://m.kukinews.com/article/view/kuk202610270233",
+        "https://www.kukinews.com/article/view/kuk202610240001",
+        "https://m.kukinews.com/article/view/kuk202610070151",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19503&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19493&menuNo=200467"
+      ],
+      "known_source_domains": [
+        "hgr1993.com",
+        "nesdc.go.kr",
+        "m.kukinews.com",
+        "kukinews.com"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "JoWon C&I",
+      "pollster": "JoWon C&I",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you think the President [name] is performing his or her job as President well, or not?",
+      "method": "Telephone (RDD)",
+      "search_from": "2026-09-22",
+      "last_marginal_date": "2026-09-21",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.313
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-10",
+          "date_precision": "day",
+          "sample_size": 2001,
+          "positive": 42.9,
+          "neutral": null,
+          "negative": 54.1,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19462&menuNo=200467"
+        },
+        {
+          "date": "2026-08-24",
+          "date_precision": "day",
+          "sample_size": 2001,
+          "positive": 38.9,
+          "neutral": null,
+          "negative": 57.9,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19483&menuNo=200467"
+        },
+        {
+          "date": "2026-09-07",
+          "date_precision": "day",
+          "sample_size": 2001,
+          "positive": 38.1,
+          "neutral": null,
+          "negative": 59.8,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19502&menuNo=200467"
+        },
+        {
+          "date": "2026-09-21",
+          "date_precision": "day",
+          "sample_size": 2007,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 60.8,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19531&menuNo=200467"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19531&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19502&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19483&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19462&menuNo=200467",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19433&menuNo=200467"
+      ],
+      "known_source_domains": [
+        "nesdc.go.kr"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "KSOI",
+      "pollster": "Korea Society Opinion Institute",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you think President (name of President) is doing good job as president?",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-09-24",
+      "last_marginal_date": "2025-09-23",
+      "typical_interval_days": 13.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-28",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 57.6,
+          "neutral": null,
+          "negative": 38.0,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16438&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=1"
+        },
+        {
+          "date": "2025-09-09",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 54.6,
+          "neutral": null,
+          "negative": 40.3,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16473&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=1"
+        },
+        {
+          "date": "2025-09-22",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 52.2,
+          "neutral": null,
+          "negative": 43.3,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16515&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=1"
+        },
+        {
+          "date": "2025-09-23",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "\"중앙선거여론조사심의위원회\""
+        }
+      ],
+      "known_source_urls": [
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16515&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=1",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16473&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=1",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16438&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=1",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16412&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=1",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16394&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%98%A4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC&pageIndex=2"
+      ],
+      "known_source_domains": [
+        "nesdc.go.kr"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 29.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.994,
+        "share_with_neutral": 0.051
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": 34.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 58.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 56.0,
+          "neutral": 8.0,
+          "negative": 35.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 57.0,
+          "neutral": 10.0,
+          "negative": 33.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh9",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://www.visualcapitalist.com/charted-approval-ratings-of-24-world-leaders-in-2025/#google_vignette"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com",
+        "visualcapitalist.com"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "NBS",
+      "pollster": "National Barometer Survey",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you think the President [Name]  is performing his or her job well?",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-10-02",
+      "last_marginal_date": "2025-10-01",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-20",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "http://nbsurvey.kr/archives/7693"
+        },
+        {
+          "date": "2025-09-03",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 62.0,
+          "neutral": null,
+          "negative": 28.0,
+          "source": "http://nbsurvey.kr/archives/7731"
+        },
+        {
+          "date": "2025-09-17",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 59.0,
+          "neutral": null,
+          "negative": 31.0,
+          "source": "http://nbsurvey.kr/archives/7788"
+        },
+        {
+          "date": "2025-10-01",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": 34.0,
+          "source": "http://nbsurvey.kr/archives/7815"
+        }
+      ],
+      "known_source_urls": [
+        "http://nbsurvey.kr/archives/7815",
+        "http://nbsurvey.kr/archives/7788",
+        "http://nbsurvey.kr/archives/7731",
+        "http://nbsurvey.kr/archives/7693",
+        "http://nbsurvey.kr/archives/7658"
+      ],
+      "known_source_domains": [
+        "nbsurvey.kr"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "Poliwave",
+      "pollster": "Poliwave",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-09-19",
+      "last_marginal_date": "2026-09-18",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-09-18",
+          "date_precision": "day",
+          "sample_size": 2507,
+          "positive": 34.8,
+          "neutral": 1.8,
+          "negative": 63.4,
+          "source": "https://www.poliwave.com/kr/gen/polls/2026sep18-realmeter-ekn-krgen-s906"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.poliwave.com/kr/gen/polls/2026sep18-realmeter-ekn-krgen-s906"
+      ],
+      "known_source_domains": [
+        "poliwave.com"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "R&R",
+      "pollster": "Research & Research",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you think the President is performing his or her job as President well, or not?",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-08-23",
+      "last_marginal_date": "2025-08-22",
+      "typical_interval_days": 22.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-02-05",
+          "date_precision": "day",
+          "sample_size": 1043,
+          "positive": 43.7,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.nesdc.go.kr/files/result/202202/FILE_202202070300579550.pdf.htm"
+        },
+        {
+          "date": "2022-02-19",
+          "date_precision": "day",
+          "sample_size": 1006,
+          "positive": 43.4,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.nesdc.go.kr/files/result/202202/FILE_202202200328566070.pdf.htm"
+        },
+        {
+          "date": "2022-03-02",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": 46.2,
+          "neutral": null,
+          "negative": 49.8,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-08-22",
+          "date_precision": "day",
+          "sample_size": 2537,
+          "positive": 54.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://english.hani.co.kr/arti/english_edition/e_national/1216360.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://english.hani.co.kr/arti/english_edition/e_national/1216360.html",
+        "https://www.nesdc.go.kr/files/result/202202/FILE_202202200328566070.pdf.htm",
+        "https://www.nesdc.go.kr/files/result/202202/FILE_202202070300579550.pdf.htm",
+        "https://www.nesdc.go.kr/files/result/202202/FILE_202201031251424100.pdf.htm",
+        "https://www.nesdc.go.kr/files/result/202202/FILE_202112310821267670.pdf.htm"
+      ],
+      "known_source_domains": [
+        "nesdc.go.kr",
+        "english.hani.co.kr"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "REALMETER",
+      "pollster": "Realmeter",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "How much do you think President (name of President) has performed his or her job as president well?",
+      "method": "Telephone (RDD)",
+      "search_from": "2026-09-15",
+      "last_marginal_date": "2026-09-14",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.003
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-29",
+          "date_precision": "day",
+          "sample_size": 2527,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 44.1,
+          "source": "https://koreajoongangdaily.joins.com/news/2025-09-29/national/politics/Lees-approval-rating-falls-for-3rd-straight-week-to-52/2410373"
+        },
+        {
+          "date": "2025-10-02",
+          "date_precision": "day",
+          "sample_size": 2017,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://www.chosun.com/english/national-en/2025/10/06/HDBQFYZYDVA4PE3SQA65OAIH3E/"
+        },
+        {
+          "date": "2025-10-06",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": 53.3,
+          "neutral": null,
+          "negative": 43.3,
+          "source": "https://koreajoongangdaily.joins.com/news/2025-10-06/national/politics/Lees-approval-ratings-up-for-the-first-time-in-several-weeks/2415093"
+        },
+        {
+          "date": "2026-09-14",
+          "date_precision": "day",
+          "sample_size": 2515,
+          "positive": 33.8,
+          "neutral": 2.9,
+          "negative": 63.3,
+          "source": "https://www.lokmattimes.com/international/south-korean-presidents-approval-rating-hits-new-low-amid-controversy-over-cabinet-reshuffle/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.lokmattimes.com/international/south-korean-presidents-approval-rating-hits-new-low-amid-controversy-over-cabinet-reshuffle/",
+        "https://koreajoongangdaily.joins.com/news/2025-10-06/national/politics/Lees-approval-ratings-up-for-the-first-time-in-several-weeks/2415093",
+        "https://www.chosun.com/english/national-en/2025/10/06/HDBQFYZYDVA4PE3SQA65OAIH3E/",
+        "https://koreajoongangdaily.joins.com/news/2025-09-29/national/politics/Lees-approval-rating-falls-for-3rd-straight-week-to-52/2410373",
+        "https://koreajoongangdaily.joins.com/news/2025-09-22/national/politics/Lees-approval-rating-falls-for-2nd-straight-week-poll/2404751"
+      ],
+      "known_source_domains": [
+        "koreajoongangdaily.joins.com",
+        "chosun.com",
+        "nesdc.go.kr",
+        "koreaherald.com",
+        "koreatimes.co.kr"
+      ]
+    },
+    {
+      "country_key": "South Korea",
+      "series": "RESEARCHVIEW",
+      "pollster": "Research View",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you think the President is performing his or her job well?",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-09-01",
+      "last_marginal_date": "2025-08-31",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-31",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 23.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=15488&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=4"
+        },
+        {
+          "date": "2024-11-30",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 71.0,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=15522&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=4"
+        },
+        {
+          "date": "2025-07-31",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 59.4,
+          "neutral": null,
+          "negative": 36.8,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16397&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=1"
+        },
+        {
+          "date": "2025-08-31",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 53.1,
+          "neutral": null,
+          "negative": 43.9,
+          "source": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16448&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=1"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16448&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=1",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=16397&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=1",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=15522&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=4",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=15488&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=4",
+        "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=15431&menuNo=200467&searchTime=::%20Date%20classification%20::&sdate=&edate=&pdate=&pollGubuncd=&searchCnd=1&searchWrd=%EB%A6%AC%EC%84%9C%EC%B9%98%EB%B7%B0&pageIndex=4"
+      ],
+      "known_source_domains": [
+        "nesdc.go.kr"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "South Korea",
+      "series": "ASIANBAROMETER",
+      "pollster": "Asian Barometer",
+      "last_marginal_date": "2015-11-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems (government assessment)",
+      "last_marginal_date": "2008-04-21",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-11",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-11",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "HRC",
+      "pollster": "Hankook Research Center (HRC)",
+      "last_marginal_date": "2023-12-30",
+      "why_not_requested": "dormant: last marginal 2023-12-30"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "Ipsos",
+      "pollster": "Ipsos Korea",
+      "last_marginal_date": "2024-04-03",
+      "why_not_requested": "dormant: last marginal 2024-04-03"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "JOONGANG-ILBO",
+      "pollster": "Joong-Ang Ilbo",
+      "last_marginal_date": "2019-11-08",
+      "why_not_requested": "dormant: last marginal 2019-11-08"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "KANTAR-KOREA",
+      "pollster": "TNS Korea",
+      "last_marginal_date": "2022-02-13",
+      "why_not_requested": "dormant: last marginal 2022-02-13"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "KRi",
+      "pollster": "Korea Research International (KRi)",
+      "last_marginal_date": "2024-03-28",
+      "why_not_requested": "dormant: last marginal 2024-03-28"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "Metrix",
+      "pollster": "Metrix Corporation",
+      "last_marginal_date": "2024-03-31",
+      "why_not_requested": "dormant: last marginal 2024-03-31"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "R&SEARCH",
+      "pollster": "R&Search",
+      "last_marginal_date": "2022-07-12",
+      "why_not_requested": "dormant: last marginal 2022-07-12"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "SA Consulting",
+      "pollster": "SA Consulting",
+      "last_marginal_date": "2019-09-27",
+      "why_not_requested": "dormant: last marginal 2019-09-27"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "STI",
+      "pollster": "Social Trend Institute (STI)",
+      "last_marginal_date": "2022-03-15",
+      "why_not_requested": "dormant: last marginal 2022-03-15"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "The Opinion",
+      "pollster": "The Opinion",
+      "last_marginal_date": "2020-12-30",
+      "why_not_requested": "dormant: last marginal 2020-12-30"
+    }
+  ]
+}

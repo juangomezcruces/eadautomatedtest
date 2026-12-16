@@ -1,0 +1,364 @@
+{
+  "brief_version": 1,
+  "country": "Paraguay",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Paraguay": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Paraguay",
+      "series": "ATISNEADACEPT",
+      "pollster": "Ati Snead (Aceptación)",
+      "office": "executive",
+      "question_type": "Aceptación",
+      "question_wording": "¿Cómo calificaría usted la gestión del Presidente de la República? Acepto vs. Rechazo",
+      "method": null,
+      "search_from": "2025-07-13",
+      "last_marginal_date": "2025-07-12",
+      "typical_interval_days": 106.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-30",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 52.3,
+          "neutral": null,
+          "negative": 47.7,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-12-12",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 51.4,
+          "neutral": null,
+          "negative": 48.6,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-28",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 49.1,
+          "neutral": null,
+          "negative": 50.1,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-12",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 48.9,
+          "neutral": null,
+          "negative": 51.1,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "CB GLOBAL DATA",
+      "pollster": "CB GLOBAL DATA",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-13",
+      "last_marginal_date": "2026-11-12",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.2,
+          "neutral": 1.7,
+          "negative": 51.1,
+          "source": "https://cbglobaldata.com/agosto-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-09-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.5,
+          "neutral": 3.3,
+          "negative": 51.2,
+          "source": "https://cbglobaldata.com/septiembre-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-10-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.9,
+          "neutral": 4.4,
+          "negative": 52.7,
+          "source": "https://cbglobaldata.com/octubre-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 24.7,
+          "neutral": 5.5,
+          "negative": 69.8,
+          "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/octubre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/septiembre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/agosto-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/julio-2026-ranking-presidentes-de-latinoamerica/"
+      ],
+      "known_source_domains": [
+        "cbglobaldata.com"
+      ]
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2025-07-26",
+      "last_marginal_date": "2025-07-25",
+      "typical_interval_days": 34.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-16",
+          "date_precision": "day",
+          "sample_size": 1077,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 51.8,
+          "source": "https://cbconsultoraop.com/abril-2025-ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais/"
+        },
+        {
+          "date": "2025-05-22",
+          "date_precision": "day",
+          "sample_size": 1077,
+          "positive": 46.2,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": 1040,
+          "positive": 42.2,
+          "neutral": null,
+          "negative": 55.3,
+          "source": "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-07-25",
+          "date_precision": "day",
+          "sample_size": 1064,
+          "positive": 38.4,
+          "neutral": null,
+          "negative": 56.8,
+          "source": "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/",
+        "https://cbconsultoraop.com/abril-2025-ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais/",
+        "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais-marzo-2025/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "celag.org"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Paraguay",
+      "series": "ATISNEAD",
+      "pollster": "Ati Snead (Gestión)",
+      "last_marginal_date": "2024-03-25",
+      "why_not_requested": "dormant: last marginal 2024-03-25"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "ATLAS",
+      "pollster": "AtlasIntel",
+      "last_marginal_date": "2023-04-04",
+      "why_not_requested": "dormant: last marginal 2023-04-04"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "CIMADESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2025-08-22",
+      "why_not_requested": "not due: 480 days since last, next expected after 3164"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "CIRDPRCONT",
+      "pollster": "Fundación CIRD/Centro de Información y Recursos para el Desarrollo (Feeling)",
+      "last_marginal_date": "2005-11-03",
+      "why_not_requested": "dormant: last marginal 2005-11-03"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "CIRDPRTRAB",
+      "pollster": "Fundación CIRD/Centro de Información y Recursos para el Desarrollo (Trabajo)",
+      "last_marginal_date": "2006-11-27",
+      "why_not_requested": "dormant: last marginal 2006-11-27"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "COIN",
+      "pollster": "COIN/Consumer Intelligence S.A. (Desempeño)",
+      "last_marginal_date": "2007-08-15",
+      "why_not_requested": "dormant: last marginal 2007-08-15"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "CUORE",
+      "pollster": "Revista Cuore",
+      "last_marginal_date": "2005-04-15",
+      "why_not_requested": "dormant: last marginal 2005-04-15"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "ELTRUENOGES",
+      "pollster": "El Trueno (Gestión)",
+      "last_marginal_date": "2020-08-10",
+      "why_not_requested": "dormant: last marginal 2020-08-10"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "ELTRUENOIMG",
+      "pollster": "El Trueno (Imagen)",
+      "last_marginal_date": "2020-08-10",
+      "why_not_requested": "dormant: last marginal 2020-08-10"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "FIRST",
+      "pollster": "First Análisis & Estudios (Desempeño)",
+      "last_marginal_date": "2017-07-10",
+      "why_not_requested": "dormant: last marginal 2017-07-10"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-08",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-08",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "GEO",
+      "pollster": "GEO/Gabinete de Estudios de Opinión (Desempeño)",
+      "last_marginal_date": "2009-12-04",
+      "why_not_requested": "dormant: last marginal 2009-12-04"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "GRAU",
+      "pollster": "Grau & Asociados (Gestión)",
+      "last_marginal_date": "2020-07-26",
+      "why_not_requested": "dormant: last marginal 2020-07-26"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "IBOPECIES",
+      "pollster": "IBOPE-CIES/Centro de Investigación de Estudios Socioeconómicos (Gestión)",
+      "last_marginal_date": "2019-08-13",
+      "why_not_requested": "dormant: last marginal 2019-08-13"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "ICA",
+      "pollster": "ICA/Instituto de Comunicacion y Arte",
+      "last_marginal_date": "2026-06-15",
+      "why_not_requested": "not due: 183 days since last, next expected after 219"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2021-08-19",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2023-04-18",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "MORI",
+      "pollster": "Equipos MORI Consultores",
+      "last_marginal_date": "2007-11-15",
+      "why_not_requested": "dormant: last marginal 2007-11-15"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "MR",
+      "pollster": "MR",
+      "last_marginal_date": "2007-04-15",
+      "why_not_requested": "dormant: last marginal 2007-04-15"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "POLIANALITICA",
+      "pollster": "Polianalítica",
+      "last_marginal_date": "2023-02-15",
+      "why_not_requested": "dormant: last marginal 2023-02-15"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "POLLS",
+      "pollster": "POLLS",
+      "last_marginal_date": "2021-09-19",
+      "why_not_requested": "dormant: last marginal 2021-09-19"
+    },
+    {
+      "country_key": "Paraguay",
+      "series": "ServiciosDigitales",
+      "pollster": "Servicios Digitales",
+      "last_marginal_date": "2009-04-17",
+      "why_not_requested": "dormant: last marginal 2009-04-17"
+    }
+  ]
+}

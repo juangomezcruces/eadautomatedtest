@@ -1,0 +1,109 @@
+{
+  "brief_version": 1,
+  "country": "Norway",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Norway": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Norway",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-02-09",
+      "last_marginal_date": "2026-02-08",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.986,
+        "share_with_neutral": 0.159
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": 5.0,
+          "negative": 63.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": 3.0,
+          "negative": 52.0,
+          "source": "https://archive.ph/0b9Jg"
+        },
+        {
+          "date": "2026-02-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.0,
+          "neutral": 7.0,
+          "negative": 58.0,
+          "source": "https://pro.morningconsult.com/trackers/global-leader-approval"
+        }
+      ],
+      "known_source_urls": [
+        "https://pro.morningconsult.com/trackers/global-leader-approval",
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh16"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Norway",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2017-09-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Norway",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-13",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Norway",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-13",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Norway",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "last_marginal_date": "2020-08-21",
+      "why_not_requested": "dormant: last marginal 2020-08-21"
+    }
+  ]
+}

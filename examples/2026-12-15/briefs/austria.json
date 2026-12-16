@@ -1,0 +1,345 @@
+{
+  "brief_version": 1,
+  "country": "Austria",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Austria": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Austria",
+      "series": "Lazarsfeld",
+      "pollster": "Lazarsfeld Gesellschaft-Gov",
+      "office": "executive",
+      "question_type": "Trust",
+      "question_wording": "Add question trust later/more laazarsfeld",
+      "method": null,
+      "search_from": "2025-03-05",
+      "last_marginal_date": "2025-03-04",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-04",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://www.oe24.at/oesterreich/politik/1-umfrage-nach-start-nur-22-vertrauen-der-neuen-regierung/626001339"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.oe24.at/oesterreich/politik/1-umfrage-nach-start-nur-22-vertrauen-der-neuen-regierung/626001339"
+      ],
+      "known_source_domains": [
+        "oe24.at"
+      ]
+    },
+    {
+      "country_key": "Austria",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 26.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.169
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": 12.0,
+          "negative": 48.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": 11.0,
+          "negative": 53.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh18",
+        "https://www.visualcapitalist.com/ranked-world-leaders-by-approval-rating-in-july-2025/",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "morningconsult.com",
+        "archive.ph",
+        "statista.com",
+        "visualcapitalist.com"
+      ]
+    },
+    {
+      "country_key": "Austria",
+      "series": "STATISTA",
+      "pollster": "De.Statista",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "Wie zufrieden sind Sie mit der politischen Arbeit der oesterreichischen Bundesregierung?",
+      "method": "Online",
+      "search_from": "2025-03-21",
+      "last_marginal_date": "2025-03-20",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-20",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 39.0,
+          "neutral": 16.0,
+          "negative": 44.0,
+          "source": "https://de.statista.com/statistik/daten/studie/886794/umfrage/regierungszufriedenheit-in-oesterreich/"
+        }
+      ],
+      "known_source_urls": [
+        "https://de.statista.com/statistik/daten/studie/886794/umfrage/regierungszufriedenheit-in-oesterreich/"
+      ],
+      "known_source_domains": [
+        "de.statista.com"
+      ]
+    },
+    {
+      "country_key": "Austria",
+      "series": "UNIQUE",
+      "pollster": "Heute Politiker Ranking, Unique Research (Chancellor Performance in last 14 days)",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "„Bitte kreuzen Sie an, ob Ihnen die folgenden Politikerinnen und Politiker in den letzten 14 Tagen positiv oder negativ aufgefallen sind.“  („Please tell us, whether the following politicians caught your attention in a positive or negative way during the last 14 days.“)",
+      "method": "Online",
+      "search_from": "2025-07-01",
+      "last_marginal_date": "2025-06-30",
+      "typical_interval_days": 42.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.98
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-20",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 39.0,
+          "neutral": 16.0,
+          "negative": 44.0,
+          "source": "https://de.statista.com/statistik/daten/studie/886794/umfrage/regierungszufriedenheit-in-oesterreich/"
+        },
+        {
+          "date": "2025-03-27",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 24.0,
+          "neutral": 37.0,
+          "negative": 29.0,
+          "source": "https://www.unique-research.at/post/heute-umfrage-politikerranking-m%C3%A4rz-2025"
+        },
+        {
+          "date": "2025-05-08",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 24.0,
+          "neutral": 36.0,
+          "negative": 27.0,
+          "source": "https://www.unique-research.at/post/heute-umfrage-politikerranking-mai-2025"
+        },
+        {
+          "date": "2025-06-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 27.0,
+          "source": "https://www.unique-research.at/post/heute-umfrage-politikerranking-juni-2025"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.unique-research.at/post/heute-umfrage-politikerranking-juni-2025",
+        "https://www.unique-research.at/post/heute-umfrage-politikerranking-mai-2025",
+        "https://www.unique-research.at/post/heute-umfrage-politikerranking-m%C3%A4rz-2025",
+        "https://de.statista.com/statistik/daten/studie/886794/umfrage/regierungszufriedenheit-in-oesterreich/",
+        "https://www.unique-research.at/post/heute-umfrage-politikerranking-november-2024"
+      ],
+      "known_source_domains": [
+        "unique-research.at",
+        "de.statista.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Austria",
+      "series": "ATVCONFPM",
+      "pollster": "ATV Confidence Trend, Peter Hajek Political Opinion Strategies (PM Confidence)",
+      "last_marginal_date": "2018-12-11",
+      "why_not_requested": "dormant: last marginal 2018-12-11"
+    },
+    {
+      "country_key": "Austria",
+      "series": "ATVGOV",
+      "pollster": "ATV Confidence Trend, Peter Hajek Political Opinion Strategies (Govt Job)",
+      "last_marginal_date": "2023-06-22",
+      "why_not_requested": "dormant: last marginal 2023-06-22"
+    },
+    {
+      "country_key": "Austria",
+      "series": "ATVJPERFPM",
+      "pollster": "ATV Confidence Trend, Peter Hajek Political Opinion Strategies (PM Job)",
+      "last_marginal_date": "2022-06-30",
+      "why_not_requested": "dormant: last marginal 2022-06-30"
+    },
+    {
+      "country_key": "Austria",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2017-11-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Austria",
+      "series": "EES-GOV",
+      "pollster": "European Election Study",
+      "last_marginal_date": "2019-05-26",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Austria",
+      "series": "ESS",
+      "pollster": "ESS",
+      "last_marginal_date": "2003-09-29",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Austria",
+      "series": "GALLUP",
+      "pollster": "GALLUP",
+      "last_marginal_date": "2019-05-15",
+      "why_not_requested": "dormant: last marginal 2019-05-15"
+    },
+    {
+      "country_key": "Austria",
+      "series": "GALLUPCH",
+      "pollster": "GALLUPCH",
+      "last_marginal_date": "2014-10-15",
+      "why_not_requested": "dormant: last marginal 2014-10-15"
+    },
+    {
+      "country_key": "Austria",
+      "series": "GALLUPGOV",
+      "pollster": "GALLUPGOV",
+      "last_marginal_date": "2008-04-15",
+      "why_not_requested": "dormant: last marginal 2008-04-15"
+    },
+    {
+      "country_key": "Austria",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-26",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Austria",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-26",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Austria",
+      "series": "IMAS-GOV",
+      "pollster": "IMAS International",
+      "last_marginal_date": "2019-01-15",
+      "why_not_requested": "dormant: last marginal 2019-01-15"
+    },
+    {
+      "country_key": "Austria",
+      "series": "INTEGRAL-CH",
+      "pollster": "Integral Chancellor Satisfaction",
+      "last_marginal_date": "2013-05-15",
+      "why_not_requested": "dormant: last marginal 2013-05-15"
+    },
+    {
+      "country_key": "Austria",
+      "series": "INTEGRAL-CHPOL",
+      "pollster": "Integral Chancellor Policy",
+      "last_marginal_date": "2019-01-16",
+      "why_not_requested": "dormant: last marginal 2019-01-16"
+    },
+    {
+      "country_key": "Austria",
+      "series": "INTEGRAL-GOV",
+      "pollster": "Integral Government Trust",
+      "last_marginal_date": "2012-03-15",
+      "why_not_requested": "dormant: last marginal 2012-03-15"
+    },
+    {
+      "country_key": "Austria",
+      "series": "INTEGRAL-OPIN",
+      "pollster": "INTEGRAL-OPIN",
+      "last_marginal_date": "2003-03-15",
+      "why_not_requested": "dormant: last marginal 2003-03-15"
+    },
+    {
+      "country_key": "Austria",
+      "series": "OGM",
+      "pollster": "OGM",
+      "last_marginal_date": "2009-03-09",
+      "why_not_requested": "dormant: last marginal 2009-03-09"
+    },
+    {
+      "country_key": "Austria",
+      "series": "PZO",
+      "pollster": "Politische Zufriedenheit in Österreich, Prediki Prognosedienste GmbH, Panel from Mindtake GmbH",
+      "last_marginal_date": "2017-08-31",
+      "why_not_requested": "dormant: last marginal 2017-08-31"
+    }
+  ]
+}

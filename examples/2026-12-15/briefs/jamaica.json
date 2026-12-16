@@ -1,0 +1,386 @@
+{
+  "brief_version": 1,
+  "country": "Jamaica",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Jamaica": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Jamaica",
+      "series": "NNN/BlueDot",
+      "pollster": "NNN/BlueDot",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-08-28",
+      "last_marginal_date": "2025-08-27",
+      "typical_interval_days": 104.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": 1618,
+          "positive": 42.0,
+          "neutral": 28.0,
+          "negative": 31.0,
+          "source": "NNN/Bluedot Poll: Holness & Golding Improve Favourability Ahead of General Elections"
+        },
+        {
+          "date": "2025-08-27",
+          "date_precision": "day",
+          "sample_size": 1511,
+          "positive": 55.5,
+          "neutral": 0.5,
+          "negative": 44.0,
+          "source": "NNN/Bluedot Poll: Clear Majority Believes JLP Deserves 3rd Term"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "NNN/BlueDotAPP",
+      "pollster": "Nationwide News Network Blue Dot (Approval)",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "How would you rate the performance of ANDREW HOLNESS as Prime Minister?",
+      "method": null,
+      "search_from": "2025-05-18",
+      "last_marginal_date": "2025-05-17",
+      "typical_interval_days": 302.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.833,
+        "share_with_neutral": 0.667
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-08-30",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 59.0,
+          "neutral": 18.0,
+          "negative": 23.0,
+          "source": "https://nationwideradiojm.com/nnn-bluedot-poll-pm-holness-favourability-rating-more-than-doubles-opposition-leader-mark-golding/"
+        },
+        {
+          "date": "2024-09-19",
+          "date_precision": "day",
+          "sample_size": 1246,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://nationwideradiojm.com/nnn-bluedot-poll-jlp-pnp-in-statistical-dead-heat/"
+        },
+        {
+          "date": "2025-05-17",
+          "date_precision": "day",
+          "sample_size": 1618,
+          "positive": 43.0,
+          "neutral": 35.0,
+          "negative": 22.0,
+          "source": "https://revonews.ai/news/nnnbluedot-poll-holness-hits-highest-job-approval-rating-in-two-years"
+        },
+        {
+          "date": "2025-05-17",
+          "date_precision": "day",
+          "sample_size": 1618,
+          "positive": 43.0,
+          "neutral": 35.0,
+          "negative": 22.0,
+          "source": "https://revonews.ai/news/nnnbluedot-poll-holness-hits-highest-job-approval-rating-in-two-years"
+        }
+      ],
+      "known_source_urls": [
+        "https://revonews.ai/news/nnnbluedot-poll-holness-hits-highest-job-approval-rating-in-two-years",
+        "https://nationwideradiojm.com/nnn-bluedot-poll-jlp-pnp-in-statistical-dead-heat/",
+        "https://nationwideradiojm.com/nnn-bluedot-poll-pm-holness-favourability-rating-more-than-doubles-opposition-leader-mark-golding/",
+        "https://twitter.com/americaelige/status/1439654690434736130?lang=bg",
+        "http://nationwideradiojm.com/nnn-bluedot-poll-60-of-jamaicans-believe-pm-holness-is-doing-a-good-job-50-believe-opposition-leader-dr-peter-phillips-is-doing-a-poor-job/"
+      ],
+      "known_source_domains": [
+        "nationwideradiojm.com",
+        "revonews.ai",
+        "twitter.com"
+      ]
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "NNN/BlueDotFAV",
+      "pollster": "Nationwide News Network Blue Dot (Favourability)",
+      "office": "executive",
+      "question_type": "Favorability",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-08-28",
+      "last_marginal_date": "2025-08-27",
+      "typical_interval_days": 228.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.5,
+        "share_with_neutral": 0.5
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-19",
+          "date_precision": "day",
+          "sample_size": 1246,
+          "positive": 39.0,
+          "neutral": 33.0,
+          "negative": 28.0,
+          "source": "https://nationwideradiojm.com/nnn-bluedot-poll-jlp-pnp-in-statistical-dead-heat/"
+        },
+        {
+          "date": "2025-05-17",
+          "date_precision": "day",
+          "sample_size": 1618,
+          "positive": 42.0,
+          "neutral": 28.0,
+          "negative": 31.0,
+          "source": "NNN/Bluedot Poll: Holness & Golding Improve Favourability Ahead of General Elections"
+        },
+        {
+          "date": "2025-08-27",
+          "date_precision": "day",
+          "sample_size": 1511,
+          "positive": 47.0,
+          "neutral": 31.0,
+          "negative": 22.0,
+          "source": "NNN/Bluedot Poll: Holness, JLP Ahead in Public Favourability"
+        },
+        {
+          "date": "2025-08-27",
+          "date_precision": "day",
+          "sample_size": 1511,
+          "positive": 47.0,
+          "neutral": 31.0,
+          "negative": 22.0,
+          "source": "NNN/Bluedot Poll: Holness, JLP Ahead in Public Favourability"
+        }
+      ],
+      "known_source_urls": [
+        "https://nationwideradiojm.com/nnn-bluedot-poll-jlp-pnp-in-statistical-dead-heat/",
+        "https://nationwideradiojm.com/nnn-bluedot-poll-golding-closing-the-favourability-rating-gap-on-holness/"
+      ],
+      "known_source_domains": [
+        "nationwideradiojm.com"
+      ]
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "NNN/BlueDotPoll",
+      "pollster": "NNN/BlueDotPoll",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-05-18",
+      "last_marginal_date": "2025-05-17",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-17",
+          "date_precision": "day",
+          "sample_size": 1618,
+          "positive": 46.0,
+          "neutral": 11.0,
+          "negative": 43.0,
+          "source": "NNN/Bluedot Poll: Trust in Holness-Administration Hits Two Year High"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "RJR/GLEANER/DONPM",
+      "pollster": "RJR Gleaner Don Anderson Poll PM",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "{rate level of performance}",
+      "method": null,
+      "search_from": "2025-08-12",
+      "last_marginal_date": "2025-08-11",
+      "typical_interval_days": 361.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.727
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-12",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 33.0,
+          "neutral": 27.0,
+          "negative": 40.0,
+          "source": "Poll - Holness, Golding Receive \"average\", \"above Average\" Rating From Majority Of Respondents | RJR News - Jamaican News Online"
+        },
+        {
+          "date": "2025-06-07",
+          "date_precision": "day",
+          "sample_size": 1033,
+          "positive": 37.7,
+          "neutral": null,
+          "negative": 30.4,
+          "source": "Don Anderson Poll - Holness Takes 7.5 Per Cent Favourability Lead; Golding Has Lower Unfavourable Rating | RJR News - Jamaican News Online"
+        },
+        {
+          "date": "2025-08-11",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": 41.0,
+          "neutral": 22.0,
+          "negative": 37.0,
+          "source": "https://jamaica-gleaner.com/article/esponsored/20250819/ic-report-affects-holness-public-image"
+        },
+        {
+          "date": "2025-08-11",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": 41.0,
+          "neutral": 22.0,
+          "negative": 37.0,
+          "source": "https://jamaica-gleaner.com/article/esponsored/20250819/ic-report-affects-holness-public-image"
+        }
+      ],
+      "known_source_urls": [
+        "https://jamaica-gleaner.com/article/esponsored/20250819/ic-report-affects-holness-public-image",
+        "https://jamaica-gleaner.com/article/lead-stories/20240428/holness-ahead-favourability-rating",
+        "https://jamaica-gleaner.com/article/lead-stories/20210922/holness-govt-skid-popularity",
+        "http://radiojamaicanewsonline.com/local/holness-administration-gets-positive-ratings-from-jamaicans-rjrgleaner-don-anderson-polls",
+        "https://jamaica-gleaner.com/article/lead-stories/20200305/poll-half-jcans-approve-holness-performance?fbclid=IwAR1y59zAR9hC37bKWCBagADzn-gNtb4mHlYW9i0wURUH3li6usqEKuY47ds"
+      ],
+      "known_source_domains": [
+        "jamaica-gleaner.com",
+        "loopjamaica.com",
+        "rjrnewsonline.com",
+        "radiojamaicanewsonline.com"
+      ]
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "RJRGLEANER",
+      "pollster": "RJRGLEANER",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-06-08",
+      "last_marginal_date": "2025-06-07",
+      "typical_interval_days": 115.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.5
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-12",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 14.0,
+          "neutral": 27.0,
+          "negative": 20.0,
+          "source": "Poll - Holness, Golding Receive \"average\", \"above Average\" Rating From Majority Of Respondents | RJR News - Jamaican News Online"
+        },
+        {
+          "date": "2025-06-07",
+          "date_precision": "day",
+          "sample_size": 1033,
+          "positive": 37.7,
+          "neutral": null,
+          "negative": 30.4,
+          "source": "Don Anderson Poll - Holness Takes 7.5 Per Cent Favourability Lead; Golding Has Lower Unfavourable Rating | RJR News - Jamaican News Online"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Jamaica",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-22",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-22",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "GLEANER/JOHNSON",
+      "pollster": "Gleaner",
+      "last_marginal_date": "2019-08-13",
+      "why_not_requested": "dormant: last marginal 2019-08-13"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Job)",
+      "last_marginal_date": "2021-07-21",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "MELLO/JOHNSONGOVAPP",
+      "pollster": "Mello TV Bill Johnson Poll Govt",
+      "last_marginal_date": "2022-01-16",
+      "why_not_requested": "dormant: last marginal 2022-01-16"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "MELLO/JOHNSONPMAPP",
+      "pollster": "Mello TV Bill Johnson Poll PM",
+      "last_marginal_date": "2022-01-16",
+      "why_not_requested": "dormant: last marginal 2022-01-16"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "MELLO/JOHNSONPMFAV",
+      "pollster": "Mello TV Bill Johnson Poll PM Favourability",
+      "last_marginal_date": "2022-01-16",
+      "why_not_requested": "dormant: last marginal 2022-01-16"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "RJR/BOXPILL",
+      "pollster": "RJR Group/ Boxpill Poll",
+      "last_marginal_date": "2020-07-15",
+      "why_not_requested": "dormant: last marginal 2020-07-15"
+    },
+    {
+      "country_key": "Jamaica",
+      "series": "RJR/GLEANER/DONGOV",
+      "pollster": "RJR Gleaner Don Anderson Poll Govt",
+      "last_marginal_date": "2023-03-17",
+      "why_not_requested": "dormant: last marginal 2023-03-17"
+    }
+  ]
+}

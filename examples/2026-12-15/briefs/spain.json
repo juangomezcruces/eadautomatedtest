@@ -1,0 +1,676 @@
+{
+  "brief_version": 1,
+  "country": "Spain",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Spain": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Spain",
+      "series": "ATENEODELDATO",
+      "pollster": "ATENEODELDATO",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-06",
+      "last_marginal_date": "2026-11-05",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-10-22",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 39.9,
+          "neutral": 2.4,
+          "negative": 57.7,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-11-05",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 41.0,
+          "neutral": 1.0,
+          "negative": 58.0,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+      ],
+      "known_source_domains": [
+        "en.wikipedia.org"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "CIS-ASSES",
+      "pollster": "Centro de Investigaciones Sociologicas (Assessment)",
+      "office": "executive",
+      "question_type": "Performance/Assessment",
+      "question_wording": "Por otro lado, le agradecería que me indicara si conoce a cada uno/a de los/as siguientes líderes políticos/as y qué valoración le merece. Puntúelos/as de 1 a 10, sabiendo que el 1 significa que lo/a valora 'muy mal' y el 10 que lo/a valora 'muy bien'. 1 (1-5=neg; 6-10=pos)",
+      "method": null,
+      "search_from": "2026-01-11",
+      "last_marginal_date": "2026-01-10",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": 4023,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 59.1,
+          "source": "https://www.cis.es/documents/d/guest/es3528mar_a"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": 4017,
+          "positive": 36.6,
+          "neutral": null,
+          "negative": 61.5,
+          "source": "https://www.cis.es/documents/d/guest/es3530mar_a"
+        },
+        {
+          "date": "2025-12-05",
+          "date_precision": "day",
+          "sample_size": 4005,
+          "positive": 33.6,
+          "neutral": null,
+          "negative": 64.9,
+          "source": "https://www.cis.es/documents/d/guest/es3536mar_a-pdf"
+        },
+        {
+          "date": "2026-01-10",
+          "date_precision": "day",
+          "sample_size": 3992,
+          "positive": 34.8,
+          "neutral": null,
+          "negative": 64.4,
+          "source": "https://www.cis.es/documents/d/guest/es3540mar_a-pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cis.es/documents/d/guest/es3540mar_a-pdf",
+        "https://www.cis.es/documents/d/guest/es3536mar_a-pdf",
+        "https://www.cis.es/documents/d/guest/es3530mar_a",
+        "https://www.cis.es/documents/d/guest/es3528mar_a",
+        "https://www.cis.es/documents/d/guest/es3524marMT_a"
+      ],
+      "known_source_domains": [
+        "cis.es"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "CIS-CONF",
+      "pollster": "Centro de Investigaciones Sociologicas (Confidence)",
+      "office": "executive",
+      "question_type": "Confidence",
+      "question_wording": "El Presidente del Gobierno Marinano Rajoy ¿le inspira personalmente, mucha confianza, bastante confianza, poca o ninguna confianza?",
+      "method": null,
+      "search_from": "2026-01-11",
+      "last_marginal_date": "2026-01-10",
+      "typical_interval_days": 47.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-07-07",
+          "date_precision": "day",
+          "sample_size": 4007,
+          "positive": 25.1,
+          "neutral": null,
+          "negative": 73.6,
+          "source": "https://www.cis.es/documents/d/guest/es3517mar_a"
+        },
+        {
+          "date": "2025-09-06",
+          "date_precision": "day",
+          "sample_size": 4108,
+          "positive": 29.6,
+          "neutral": null,
+          "negative": 68.9,
+          "source": "https://www.cis.es/documents/d/guest/es3524marMT_a"
+        },
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": 4023,
+          "positive": 31.7,
+          "neutral": null,
+          "negative": 67.1,
+          "source": "https://www.cis.es/documents/d/guest/es3528mar_a"
+        },
+        {
+          "date": "2026-01-10",
+          "date_precision": "day",
+          "sample_size": 3992,
+          "positive": 28.7,
+          "neutral": null,
+          "negative": 70.2,
+          "source": "https://www.cis.es/documents/d/guest/es3540mar_a-pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cis.es/documents/d/guest/es3540mar_a-pdf",
+        "https://www.cis.es/documents/d/guest/es3528mar_a",
+        "https://www.cis.es/documents/d/guest/es3524marMT_a",
+        "https://www.cis.es/documents/d/guest/es3517mar_a",
+        "https://www.cis.es/documents/d/cis/es3505mar-pdf"
+      ],
+      "known_source_domains": [
+        "cis.es",
+        "analisis.cis.es"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "DEMOSCOPIA",
+      "pollster": "Demoscopia DW Barómetro - Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Valoración de líderes políticos",
+      "method": null,
+      "search_from": "2026-11-22",
+      "last_marginal_date": "2026-11-21",
+      "typical_interval_days": 1.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.111,
+        "share_with_neutral": 0.111
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-18",
+          "date_precision": "day",
+          "sample_size": 10500,
+          "positive": 45.9,
+          "neutral": null,
+          "negative": null,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-11-19",
+          "date_precision": "day",
+          "sample_size": 11000,
+          "positive": 46.2,
+          "neutral": null,
+          "negative": null,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-11-20",
+          "date_precision": "day",
+          "sample_size": 11500,
+          "positive": 46.3,
+          "neutral": null,
+          "negative": null,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-11-21",
+          "date_precision": "day",
+          "sample_size": 12000,
+          "positive": 46.6,
+          "neutral": null,
+          "negative": null,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez",
+        "https://swdemoscopia.com/en/2022/07/02/barometro-sw-de-espana/",
+        "http://swdemoscopia.com/2020/02/29/barometro-marzo-sw-demoscopia/"
+      ],
+      "known_source_domains": [
+        "en.wikipedia.org",
+        "swdemoscopia.com"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "executive",
+      "question_type": "approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.056
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 34.0,
+          "neutral": 5.0,
+          "negative": 60.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": 5.0,
+          "negative": 61.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh19",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "SOCIOMETRICA",
+      "pollster": "SocioMétrica (Approval)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "¿Aprueba o suspende la acutación de los principales lideres politcos?",
+      "method": null,
+      "search_from": "2026-11-23",
+      "last_marginal_date": "2026-11-22",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.333,
+        "share_with_neutral": 0.216
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-08",
+          "date_precision": "day",
+          "sample_size": 5460,
+          "positive": 27.1,
+          "neutral": 4.9,
+          "negative": 68.0,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-11-15",
+          "date_precision": "day",
+          "sample_size": 5923,
+          "positive": 27.5,
+          "neutral": 4.8,
+          "negative": 67.7,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-11-21",
+          "date_precision": "day",
+          "sample_size": 6842,
+          "positive": 28.9,
+          "neutral": 4.4,
+          "negative": 66.7,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-11-22",
+          "date_precision": "day",
+          "sample_size": 7266,
+          "positive": 29.1,
+          "neutral": 4.5,
+          "negative": 66.4,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez",
+        "https://www.electografica.com/2024/07/encuesta-sociometrica-240722.html",
+        "http://sociometrica.es/2019/01/ene19-albert-rivera-el-lider-mas-valorado-con-casado-pisandole-los-talones/#more-833",
+        "http://sociometrica.es/2018/09/sep18-valoracion-del-rey-y-lideres-politicos-nacionales/#more-773",
+        "http://sociometrica.es/2018/05/may18-crisis-de-podemos-por-la-casa-de-iglesias/#more-734"
+      ],
+      "known_source_domains": [
+        "en.wikipedia.org",
+        "sociometrica.es",
+        "electografica.com"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "TARGETPOINT",
+      "pollster": "TARGETPOINT",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2024-12-31",
+      "last_marginal_date": "2024-12-30",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-30",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 36.2,
+          "neutral": null,
+          "negative": null,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+      ],
+      "known_source_domains": [
+        "en.wikipedia.org"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "WINSTON",
+      "pollster": "WINSTON",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-02",
+      "last_marginal_date": "2026-10-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-10-01",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 31.0,
+          "neutral": 7.0,
+          "negative": 62.0,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+      ],
+      "known_source_domains": [
+        "en.wikipedia.org"
+      ]
+    },
+    {
+      "country_key": "Spain",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "\"Do you approve or disapprove of the government's record to date?\"",
+      "method": null,
+      "search_from": "2026-03-24",
+      "last_marginal_date": "2026-03-23",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.035
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-24",
+          "date_precision": "day",
+          "sample_size": 1061,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Nov25_w.pdf"
+        },
+        {
+          "date": "2025-12-16",
+          "date_precision": "day",
+          "sample_size": 1069,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 64.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf"
+        },
+        {
+          "date": "2026-02-19",
+          "date_precision": "day",
+          "sample_size": 1069,
+          "positive": 32.0,
+          "neutral": 2.0,
+          "negative": 66.0,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 1068,
+          "positive": 35.0,
+          "neutral": 3.0,
+          "negative": 61.0,
+          "source": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_2026_Spanish_general_election#Pedro_S%C3%A1nchez",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Nov25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Oct25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Sep25_w.pdf"
+      ],
+      "known_source_domains": [
+        "d3nkl3psvxxpe9.cloudfront.net",
+        "docs.cdn.yougov.com",
+        "en.wikipedia.org"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Spain",
+      "series": "ASEP-JDS Gov",
+      "pollster": "ASEP-JDS \"La Opinión Pública de los Españoles\" Govt",
+      "last_marginal_date": "2011-06-15",
+      "why_not_requested": "dormant: last marginal 2011-06-15"
+    },
+    {
+      "country_key": "Spain",
+      "series": "CIMASIGMADOSAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2008-05-15",
+      "why_not_requested": "dormant: last marginal 2008-05-15"
+    },
+    {
+      "country_key": "Spain",
+      "series": "CIMASIGMADOSDESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2008-05-15",
+      "why_not_requested": "dormant: last marginal 2008-05-15"
+    },
+    {
+      "country_key": "Spain",
+      "series": "CIS-ACT",
+      "pollster": "Centro de Investigaciones Sociologicas (Performance)",
+      "last_marginal_date": "1996-02-15",
+      "why_not_requested": "dormant: last marginal 1996-02-15"
+    },
+    {
+      "country_key": "Spain",
+      "series": "CIS-LABOR",
+      "pollster": "Centro de Investigaciones Sociologicas (Job)",
+      "last_marginal_date": "1989-09-15",
+      "why_not_requested": "dormant: last marginal 1989-09-15"
+    },
+    {
+      "country_key": "Spain",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2011-11-15",
+      "why_not_requested": "dormant: last marginal 2011-11-15"
+    },
+    {
+      "country_key": "Spain",
+      "series": "COPE",
+      "pollster": "COPE",
+      "last_marginal_date": "2011-07-05",
+      "why_not_requested": "dormant: last marginal 2011-07-05"
+    },
+    {
+      "country_key": "Spain",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2008-04-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Spain",
+      "series": "EES-GOV",
+      "pollster": "European Election Survey",
+      "last_marginal_date": "2024-06-30",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Spain",
+      "series": "ESS",
+      "pollster": "European Social Survey",
+      "last_marginal_date": "2024-07-04",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Spain",
+      "series": "GALLUP",
+      "pollster": "GALLUP",
+      "last_marginal_date": "2005-04-15",
+      "why_not_requested": "dormant: last marginal 2005-04-15"
+    },
+    {
+      "country_key": "Spain",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "GALLUPWORLD_LDR",
+      "last_marginal_date": "2025-09-22",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Spain",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-09-22",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Spain",
+      "series": "INSTOPINA",
+      "pollster": "PULSÓMETRO INSTITUTO OPINA CADENA SER",
+      "last_marginal_date": "2011-06-27",
+      "why_not_requested": "dormant: last marginal 2011-06-27"
+    },
+    {
+      "country_key": "Spain",
+      "series": "IPSOSFAV",
+      "pollster": "IPSOS Favorability",
+      "last_marginal_date": "2008-07-13",
+      "why_not_requested": "dormant: last marginal 2008-07-13"
+    },
+    {
+      "country_key": "Spain",
+      "series": "IPSOSPERF",
+      "pollster": "IPSOS Performance",
+      "last_marginal_date": "2026-11-20",
+      "why_not_requested": "not due: 25 days since last, next expected after 28"
+    },
+    {
+      "country_key": "Spain",
+      "series": "METROSCOPIAAPP",
+      "pollster": "Metroscopia Barómetro del Clima Social de España (Approval)",
+      "last_marginal_date": "2020-03-30",
+      "why_not_requested": "dormant: last marginal 2020-03-30"
+    },
+    {
+      "country_key": "Spain",
+      "series": "METROSCOPIACONF",
+      "pollster": "Metroscopia Barómetro del Clima Social de España (Confidence)",
+      "last_marginal_date": "2013-07-04",
+      "why_not_requested": "dormant: last marginal 2013-07-04"
+    },
+    {
+      "country_key": "Spain",
+      "series": "PUBLICOAPP",
+      "pollster": "Publico Publiscopio (Approval)",
+      "last_marginal_date": "2011-03-24",
+      "why_not_requested": "dormant: last marginal 2011-03-24"
+    },
+    {
+      "country_key": "Spain",
+      "series": "PUBLICOCONF",
+      "pollster": "Publico Publiscopio (Confidence)",
+      "last_marginal_date": "2011-04-19",
+      "why_not_requested": "dormant: last marginal 2011-04-19"
+    },
+    {
+      "country_key": "Spain",
+      "series": "SIMPLELOGICA",
+      "pollster": "Simple Lógica (Approval)",
+      "last_marginal_date": "2024-09-13",
+      "why_not_requested": "dormant: last marginal 2024-09-13"
+    }
+  ]
+}

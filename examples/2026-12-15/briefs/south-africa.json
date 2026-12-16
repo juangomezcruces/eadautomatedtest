@@ -1,0 +1,115 @@
+{
+  "brief_version": 1,
+  "country": "South Africa",
+  "as_of": "2026-12-15",
+  "offices": {
+    "South Africa": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "South Africa",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.588
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-09",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 28.0,
+          "neutral": null,
+          "negative": 64.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 26.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 30.0,
+          "neutral": 8.0,
+          "negative": 63.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": 10.0,
+          "negative": 57.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh23",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "South Africa",
+      "series": "AFROBAROMETER",
+      "pollster": "Afrobarometer",
+      "last_marginal_date": "2022-12-19",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "South Africa",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2019-05-08",
+      "why_not_requested": "dormant: last marginal 2019-05-08"
+    },
+    {
+      "country_key": "South Africa",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2009-10-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "South Africa",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-16",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "South Africa",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-16",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    }
+  ]
+}

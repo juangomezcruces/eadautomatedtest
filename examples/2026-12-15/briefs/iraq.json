@@ -1,0 +1,172 @@
+{
+  "brief_version": 1,
+  "country": "Iraq",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Iraq_Gov": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "Iraq_Gov",
+      "series": "IIACSS_Trust",
+      "pollster": "IIACSS Research Group - Government Favorability",
+      "office": "government",
+      "question_type": "Favorability",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": 153.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-09-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://iiacss.org/insights-iraq/"
+        },
+        {
+          "date": "2024-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://iiacss.org/insights-iraq/"
+        },
+        {
+          "date": "2024-08-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://iiacss.org/insights-iraq/"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 55.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://iiacss.org/insights-iraq/"
+        }
+      ],
+      "known_source_urls": [
+        "https://iiacss.org/insights-iraq/"
+      ],
+      "known_source_domains": [
+        "iiacss.org"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Iraq",
+      "series": "ARABBAROMETER10",
+      "pollster": "ARABBAROMETER10",
+      "last_marginal_date": "2011-03-12",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Iraq",
+      "series": "ARABBAROMETER11",
+      "pollster": "ARABBAROMETER11",
+      "last_marginal_date": "2019-01-27",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Iraq",
+      "series": "ARABBAROMETERTRUST",
+      "pollster": "ARABBAROMETERTRUST",
+      "last_marginal_date": "2021-03-27",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Iraq",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "GALLUPWORLD_LDR",
+      "last_marginal_date": "2025-10-02",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Iraq",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2023-11-19",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Iraq_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-10-02",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Iraq_Gov",
+      "series": "IIACSS_Fav",
+      "pollster": "IIACSS Research Group - Government Favorability",
+      "last_marginal_date": "2024-08-15",
+      "why_not_requested": "dormant: last marginal 2024-08-15"
+    },
+    {
+      "country_key": "Iraq_Gov",
+      "series": "IRI_GOV",
+      "pollster": "International Republican Institute - Govt Effective",
+      "last_marginal_date": "2010-10-30",
+      "why_not_requested": "dormant: last marginal 2010-10-30"
+    },
+    {
+      "country_key": "Iraq_Gov",
+      "series": "NDI_GOV",
+      "pollster": "National Democratic Insitutue",
+      "last_marginal_date": "2018-04-10",
+      "why_not_requested": "dormant: last marginal 2018-04-10"
+    },
+    {
+      "country_key": "Iraq_Gov",
+      "series": "NDI_GOV_Trust",
+      "pollster": "National Democratic Insitutue",
+      "last_marginal_date": "2019-04-28",
+      "why_not_requested": "dormant: last marginal 2019-04-28"
+    },
+    {
+      "country_key": "Iraq_PM",
+      "series": "IIACSS_Fav",
+      "pollster": "IIACSS_Fav",
+      "last_marginal_date": "2024-08-15",
+      "why_not_requested": "dormant: last marginal 2024-08-15"
+    },
+    {
+      "country_key": "Iraq_PM",
+      "series": "IRI_PM",
+      "pollster": "International Republican Institute - PM Effective",
+      "last_marginal_date": "2009-12-31",
+      "why_not_requested": "dormant: last marginal 2009-12-31"
+    },
+    {
+      "country_key": "Iraq_PM",
+      "series": "NDI_PM",
+      "pollster": "National Democratic Insitutue - PM Approval",
+      "last_marginal_date": "2012-04-20",
+      "why_not_requested": "dormant: last marginal 2012-04-20"
+    },
+    {
+      "country_key": "Iraq_PM",
+      "series": "NDI_PM_FAV",
+      "pollster": "National Democratic Insitutue - PM Favorability",
+      "last_marginal_date": "2012-04-20",
+      "why_not_requested": "dormant: last marginal 2012-04-20"
+    }
+  ]
+}

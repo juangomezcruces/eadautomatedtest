@@ -1,0 +1,281 @@
+{
+  "brief_version": 1,
+  "country": "Ireland",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Ireland": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Ireland",
+      "series": "Behaviour&Attitudes",
+      "pollster": "Sunday/Irish Times/IPSOS Behaviour & Attitudes (B&A)",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "Would you say you are satisfied or dissatisfied with the way (…..) is doing his job as Taoiseach?",
+      "method": null,
+      "search_from": "2025-10-16",
+      "last_marginal_date": "2025-10-15",
+      "typical_interval_days": 45.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.934,
+        "share_with_neutral": 0.473
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-02-06",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.breakingnews.ie/ireland/support-for-sinn-fein-drops-to-three-year-low-in-latest-poll-1586021.html"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 55.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.irishtimes.com/politics/2024/09/19/irish-times-poll-approval-rating-simon-harris-fine-gael-mary-lou-mcdonald-sinn-fein/"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.irishtimes.com/politics/2025/04/17/the-irish-times-ipsos-ba-poll-april-2025-the-full-results-in-charts/"
+        },
+        {
+          "date": "2025-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.breakingnews.ie/ireland/support-for-micheal-martin-falls-to-lowest-level-in-over-five-years-poll-shows-1820549.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.breakingnews.ie/ireland/support-for-micheal-martin-falls-to-lowest-level-in-over-five-years-poll-shows-1820549.html",
+        "https://www.irishtimes.com/politics/2025/04/17/the-irish-times-ipsos-ba-poll-april-2025-the-full-results-in-charts/",
+        "https://www.irishtimes.com/politics/2024/09/19/irish-times-poll-approval-rating-simon-harris-fine-gael-mary-lou-mcdonald-sinn-fein/",
+        "https://www.breakingnews.ie/ireland/support-for-sinn-fein-drops-to-three-year-low-in-latest-poll-1586021.html",
+        "https://banda.ie/wp-content/uploads/2022/12/The-Sunday-Times-December-2022-Report.pdf"
+      ],
+      "known_source_domains": [
+        "banda.ie",
+        "irishtimes.com",
+        "breakingnews.ie"
+      ]
+    },
+    {
+      "country_key": "Ireland",
+      "series": "IPSOS",
+      "pollster": "IPSOS Government satisfaction",
+      "office": "executive",
+      "question_type": "satisfaction",
+      "question_wording": "Would you say you are satisfied or dissatisfied with the manner in which the Government is running the country?”",
+      "method": null,
+      "search_from": "2025-10-16",
+      "last_marginal_date": "2025-10-15",
+      "typical_interval_days": 113.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-07-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.irishmirror.ie/news/irish-news/politics/taoiseach-micheal-martin-reacts-poll-27483254"
+        },
+        {
+          "date": "2022-10-25",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.irishtimes.com/politics/2022/10/27/irish-timesipsos-poll-support-for-coalition-parties-and-leaders-rebounds/"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.irishtimes.com/politics/2025/04/17/the-irish-times-ipsos-ba-poll-april-2025-the-full-results-in-charts/"
+        },
+        {
+          "date": "2025-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.breakingnews.ie/ireland/support-for-micheal-martin-falls-to-lowest-level-in-over-five-years-poll-shows-1820549.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.breakingnews.ie/ireland/support-for-micheal-martin-falls-to-lowest-level-in-over-five-years-poll-shows-1820549.html",
+        "https://www.irishtimes.com/politics/2025/04/17/the-irish-times-ipsos-ba-poll-april-2025-the-full-results-in-charts/",
+        "https://www.irishtimes.com/politics/2022/10/27/irish-timesipsos-poll-support-for-coalition-parties-and-leaders-rebounds/",
+        "https://www.irishmirror.ie/news/irish-news/politics/taoiseach-micheal-martin-reacts-poll-27483254",
+        "https://www.irishpost.com/news/micheal-martin-surge-support-opinion-poll-sinn-fein-213129"
+      ],
+      "known_source_domains": [
+        "irishmirror.ie",
+        "irishtimes.com",
+        "irishpost.com",
+        "breakingnews.ie"
+      ]
+    },
+    {
+      "country_key": "Ireland",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-01-28",
+      "last_marginal_date": "2025-01-27",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.983,
+        "share_with_neutral": 0.083
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-05",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.0,
+          "neutral": 12.0,
+          "negative": 41.0,
+          "source": "https://pro.morningconsult.com/trackers/global-leader-approval"
+        },
+        {
+          "date": "2024-12-03",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": 9.0,
+          "negative": 45.0,
+          "source": "https://archive.ph/f9Y4k"
+        },
+        {
+          "date": "2025-01-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 41.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-01-27",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": null,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/f9Y4k",
+        "https://pro.morningconsult.com/trackers/global-leader-approval",
+        "https://pro.morningconsult.com/trackers/global-leader-approval#leader-approval-over-time",
+        "https://www.statista.com/statistics/1456852/world-leader-approval-ratings/",
+        "https://MorningConsult.com/global-leader-approval/"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "pro.morningconsult.com",
+        "statista.com",
+        "archive.ph"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Ireland",
+      "series": "CSES",
+      "pollster": "Comparative Survey of Electoral Systems",
+      "last_marginal_date": "2016-03-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-22",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-17",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-17",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "IMS",
+      "pollster": "IMS",
+      "last_marginal_date": "2005-02-23",
+      "why_not_requested": "dormant: last marginal 2005-02-23"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "IrelandThinks",
+      "pollster": "Sunday Independent/Ireland Thinks",
+      "last_marginal_date": "2022-12-15",
+      "why_not_requested": "dormant: last marginal 2022-12-15"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "Lansdowne",
+      "pollster": "Lansdowne",
+      "last_marginal_date": "2005-09-20",
+      "why_not_requested": "dormant: last marginal 2005-09-20"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "MRBI",
+      "pollster": "MRBI",
+      "last_marginal_date": "2024-02-06",
+      "why_not_requested": "dormant: last marginal 2024-02-06"
+    },
+    {
+      "country_key": "Ireland",
+      "series": "MillwardBrown",
+      "pollster": "Millward Brown",
+      "last_marginal_date": "2018-12-13",
+      "why_not_requested": "dormant: last marginal 2018-12-13"
+    }
+  ]
+}

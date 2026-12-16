@@ -1,0 +1,373 @@
+{
+  "$defs": {
+    "Candidate": {
+      "additionalProperties": false,
+      "description": "An approval question about the same leader that the brief does not list.",
+      "properties": {
+        "country_key": {
+          "description": "Country key the series would belong to.",
+          "title": "Country Key",
+          "type": "string"
+        },
+        "pollster": {
+          "title": "Pollster",
+          "type": "string"
+        },
+        "question_type": {
+          "description": "approval, gestión, imagen, performance, trust, ...",
+          "title": "Question Type",
+          "type": "string"
+        },
+        "question_wording": {
+          "title": "Question Wording",
+          "type": "string"
+        },
+        "example_url": {
+          "title": "Example Url",
+          "type": "string"
+        },
+        "latest_values": {
+          "description": "Latest published values with dates, as text.",
+          "title": "Latest Values",
+          "type": "string"
+        },
+        "frequency": {
+          "default": "",
+          "description": "How often it is published, if known.",
+          "title": "Frequency",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "country_key",
+        "pollster",
+        "question_type",
+        "question_wording",
+        "example_url",
+        "latest_values"
+      ],
+      "title": "Candidate",
+      "type": "object"
+    },
+    "Coverage": {
+      "additionalProperties": false,
+      "description": "What happened for one series of the brief.",
+      "properties": {
+        "country_key": {
+          "title": "Country Key",
+          "type": "string"
+        },
+        "series": {
+          "title": "Series",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "updated",
+            "no_new_release",
+            "not_found",
+            "paywalled",
+            "discontinued",
+            "blocked"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "latest_release_seen": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Fieldwork end (or publication) of the newest release found, even if not new.",
+          "title": "Latest Release Seen"
+        },
+        "checked_urls": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Checked Urls",
+          "type": "array"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "country_key",
+        "series",
+        "status"
+      ],
+      "title": "Coverage",
+      "type": "object"
+    },
+    "Observation": {
+      "additionalProperties": false,
+      "description": "One published survey marginal for one series.",
+      "properties": {
+        "country_key": {
+          "description": "Country key exactly as in the brief, e.g. 'France_Pres'.",
+          "title": "Country Key",
+          "type": "string"
+        },
+        "series": {
+          "description": "Series code exactly as in the brief, e.g. 'IFOP'.",
+          "title": "Series",
+          "type": "string"
+        },
+        "pollster": {
+          "description": "Firm or institution that ran the survey.",
+          "title": "Pollster",
+          "type": "string"
+        },
+        "leader": {
+          "description": "Name of the leader (or government) the question asked about.",
+          "title": "Leader",
+          "type": "string"
+        },
+        "question_wording": {
+          "description": "Question as published, in the original language.",
+          "title": "Question Wording",
+          "type": "string"
+        },
+        "fieldwork_start": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "First day of fieldwork, if published.",
+          "title": "Fieldwork Start"
+        },
+        "fieldwork_end": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Last day of fieldwork, if published.",
+          "title": "Fieldwork End"
+        },
+        "fieldwork_month": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}-\\d{2}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "YYYY-MM when only the month of fieldwork is known (no fieldwork days).",
+          "title": "Fieldwork Month"
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Date the results were first published.",
+          "title": "Publication Date"
+        },
+        "sample_size": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Number of respondents, if published.",
+          "title": "Sample Size"
+        },
+        "positive": {
+          "description": "Percent with a positive rating (approve / good / positive image).",
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Positive",
+          "type": "number"
+        },
+        "neutral": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Percent in the middle category (regular / neither), if the question has one.",
+          "title": "Neutral"
+        },
+        "negative": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Percent with a negative rating, if published.",
+          "title": "Negative"
+        },
+        "other": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Percent don't know / no answer, if published.",
+          "title": "Other"
+        },
+        "categories_as_published": {
+          "description": "Every answer category with its percentage, as published.",
+          "title": "Categories As Published",
+          "type": "string"
+        },
+        "coding_note": {
+          "description": "Which published categories were summed into positive, neutral and negative.",
+          "title": "Coding Note",
+          "type": "string"
+        },
+        "source_url": {
+          "description": "URL of the page or document where these numbers appear.",
+          "title": "Source Url",
+          "type": "string"
+        },
+        "evidence_quote": {
+          "description": "Text copied verbatim from the source that contains the numbers.",
+          "title": "Evidence Quote",
+          "type": "string"
+        },
+        "from_image": {
+          "default": false,
+          "description": "True when the numbers were read from a chart or image.",
+          "title": "From Image",
+          "type": "boolean"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "country_key",
+        "series",
+        "pollster",
+        "leader",
+        "question_wording",
+        "positive",
+        "categories_as_published",
+        "coding_note",
+        "source_url",
+        "evidence_quote",
+        "confidence"
+      ],
+      "title": "Observation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "country": {
+      "title": "Country",
+      "type": "string"
+    },
+    "as_of": {
+      "format": "date",
+      "title": "As Of",
+      "type": "string"
+    },
+    "observations": {
+      "items": {
+        "$ref": "#/$defs/Observation"
+      },
+      "title": "Observations",
+      "type": "array"
+    },
+    "coverage": {
+      "items": {
+        "$ref": "#/$defs/Coverage"
+      },
+      "title": "Coverage",
+      "type": "array"
+    },
+    "new_series_candidates": {
+      "items": {
+        "$ref": "#/$defs/Candidate"
+      },
+      "title": "New Series Candidates",
+      "type": "array"
+    },
+    "summary": {
+      "description": "A few sentences on what was found and what could not be checked.",
+      "title": "Summary",
+      "type": "string"
+    }
+  },
+  "required": [
+    "country",
+    "as_of",
+    "observations",
+    "coverage",
+    "summary"
+  ],
+  "title": "EAP country collection result",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

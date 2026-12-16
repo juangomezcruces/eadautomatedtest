@@ -1,0 +1,751 @@
+{
+  "brief_version": 1,
+  "country": "Japan",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Japan": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Japan",
+      "series": "ASAHI",
+      "pollster": "Asahi Poll",
+      "office": "executive",
+      "question_type": "Cabinet Support",
+      "question_wording": "About politics etc now. Do you support the [last name of Prime Minister] cabinet? or not?\" Support/Does not support/Other, Do not answer",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-10-27",
+      "last_marginal_date": "2025-10-26",
+      "typical_interval_days": 35.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.988,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-19",
+          "date_precision": "day",
+          "sample_size": 1103,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://biz.chosun.com/en/en-international/2025/01/20/R6AQ5NICLNHWJKYC46UHLHW2RU/"
+        },
+        {
+          "date": "2025-02-16",
+          "date_precision": "day",
+          "sample_size": 1111,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://www.asahi.com/ajw/articles/15628962"
+        },
+        {
+          "date": "2025-08-18",
+          "date_precision": "day",
+          "sample_size": 1211,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.asahi.com/ajw/articles/15970913"
+        },
+        {
+          "date": "2025-10-26",
+          "date_precision": "day",
+          "sample_size": 1342,
+          "positive": 68.0,
+          "neutral": null,
+          "negative": 19.0,
+          "source": "https://www.policynews.jp/polls/2025/10all.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.policynews.jp/polls/2025/10all.html",
+        "https://www.asahi.com/ajw/articles/15970913",
+        "https://www.asahi.com/ajw/articles/15628962",
+        "https://biz.chosun.com/en/en-international/2025/01/20/R6AQ5NICLNHWJKYC46UHLHW2RU/",
+        "https://www.nippon.com/en/japan-data/h30007/"
+      ],
+      "known_source_domains": [
+        "asahi.com",
+        "biz.chosun.com",
+        "nippon.com",
+        "policynews.jp"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "ASAHISHIM",
+      "pollster": "ASAHISHIM",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-03-16",
+      "last_marginal_date": "2025-03-15",
+      "typical_interval_days": 51.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.455
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-21",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": 28.0,
+          "negative": 39.0,
+          "source": "https://www.asahi.com/ajw/articles/15474042"
+        },
+        {
+          "date": "2024-11-02",
+          "date_precision": "day",
+          "sample_size": 980,
+          "positive": 34.0,
+          "neutral": 19.0,
+          "negative": 47.0,
+          "source": "https://www.asahi.com/ajw/articles/15494098"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": 1111,
+          "positive": 40.0,
+          "neutral": 16.0,
+          "negative": 44.0,
+          "source": "https://www.asahi.com/ajw/articles/15628962"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": 1137,
+          "positive": 26.0,
+          "neutral": 15.0,
+          "negative": 59.0,
+          "source": "https://www.asahi.com/ajw/articles/15671613"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.asahi.com/ajw/articles/15671613",
+        "https://www.asahi.com/ajw/articles/15628962",
+        "https://www.asahi.com/ajw/articles/15494098",
+        "https://www.asahi.com/ajw/articles/15474042",
+        "https://www.asahi.com/ajw/articles/15356767"
+      ],
+      "known_source_domains": [
+        "angus-reid.com",
+        "asahi.com"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "JIJI",
+      "pollster": "Jiji Poll",
+      "office": "executive",
+      "question_type": "Cabinet Support",
+      "question_wording": "Do you support the [name of Prime Minister] cabinet?",
+      "method": "Face to face (\"individual interviews\"; unsure because no explicit information found)",
+      "search_from": "2025-11-14",
+      "last_marginal_date": "2025-11-13",
+      "typical_interval_days": 65.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.154,
+        "share_with_neutral": 0.002
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 28.5,
+          "neutral": null,
+          "negative": 40.1,
+          "source": "https://www.japantimes.co.jp/news/2025/02/13/japan/politics/ishiba-support-poll/"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 27.9,
+          "neutral": 28.0,
+          "negative": 44.1,
+          "source": "https://jen.jiji.com/jc/i?g=eco&k=2025031300800"
+        },
+        {
+          "date": "2025-08-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 27.3,
+          "neutral": null,
+          "negative": 49.6,
+          "source": "https://www.japantimes.co.jp/news/2025/08/14/japan/politics/ishiba-cabinet-support-up-august/"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 63.8,
+          "neutral": null,
+          "negative": 10.8,
+          "source": "https://jen.jiji.com/jc/eng?g=eco&k=2025111300696"
+        }
+      ],
+      "known_source_urls": [
+        "https://jen.jiji.com/jc/eng?g=eco&k=2025111300696",
+        "https://www.japantimes.co.jp/news/2025/08/14/japan/politics/ishiba-cabinet-support-up-august/",
+        "https://jen.jiji.com/jc/i?g=eco&k=2025031300800",
+        "https://www.japantimes.co.jp/news/2025/02/13/japan/politics/ishiba-support-poll/",
+        "https://www.nippon.com/en/japan-data/h30007/"
+      ],
+      "known_source_domains": [
+        "nippon.com",
+        "japanmacroadvisors.com",
+        "japantimes.co.jp",
+        "jiji.com",
+        "manila-shimbun.ph"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "KYODO",
+      "pollster": "Kyōdō News",
+      "office": "executive",
+      "question_type": "Cabinet Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-03-16",
+      "last_marginal_date": "2025-03-15",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.968,
+        "share_with_neutral": 0.032
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-17",
+          "date_precision": "day",
+          "sample_size": 1021,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 38.8,
+          "source": "https://english.kyodonews.net/news/2024/11/5dd9fc589b4f-urgent-support-rate-for-ishibas-cabinet-rises-to-40-poll.html"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.5,
+          "neutral": null,
+          "negative": 43.1,
+          "source": "https://english.kyodonews.net/news/2024/12/dd06d7057f35-urgent-japan-pm-ishiba-cabinet-support-rate-falls-to-365-kyodo-poll.html?phrase=gdp&words="
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": 1063,
+          "positive": 39.6,
+          "neutral": 18.6,
+          "negative": 41.8,
+          "source": "https://english.kyodonews.net/news/2025/02/3a1bf4ace2c2-urgent-501-of-japanese-give-high-marks-to-ishiba-trump-summit-kyodo-poll.html"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": 1046,
+          "positive": 27.6,
+          "neutral": 14.6,
+          "negative": 57.8,
+          "source": "https://english.kyodonews.net/news/2025/03/3e30892c96e2-urgent-ishiba-cabinet-support-rate-dives-to-27-lowest-since-taking-office.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://english.kyodonews.net/news/2025/03/3e30892c96e2-urgent-ishiba-cabinet-support-rate-dives-to-27-lowest-since-taking-office.html",
+        "https://english.kyodonews.net/news/2025/02/3a1bf4ace2c2-urgent-501-of-japanese-give-high-marks-to-ishiba-trump-summit-kyodo-poll.html",
+        "https://english.kyodonews.net/news/2024/12/dd06d7057f35-urgent-japan-pm-ishiba-cabinet-support-rate-falls-to-365-kyodo-poll.html?phrase=gdp&words=",
+        "https://english.kyodonews.net/news/2024/11/5dd9fc589b4f-urgent-support-rate-for-ishibas-cabinet-rises-to-40-poll.html",
+        "https://english.kyodonews.net/news/2024/10/4725ab69ef1d-urgent-support-rate-for-ishibas-cabinet-falls-to-32-after-election-poll.html"
+      ],
+      "known_source_domains": [
+        "angus-reid.com",
+        "english.kyodonews.net",
+        "japantimes.co.jp",
+        "twitter.com",
+        "chinadailyhk.com"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "MAINICHI",
+      "pollster": "Mainichi Shimbun",
+      "office": "executive",
+      "question_type": "Cabinet Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-27",
+      "last_marginal_date": "2025-10-26",
+      "typical_interval_days": 41.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.892,
+        "share_with_neutral": 0.027
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-19",
+          "date_precision": "day",
+          "sample_size": 2042,
+          "positive": 28.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://biz.chosun.com/en/en-international/2025/01/20/R6AQ5NICLNHWJKYC46UHLHW2RU/"
+        },
+        {
+          "date": "2025-01-27",
+          "date_precision": "day",
+          "sample_size": 1919,
+          "positive": 35.7,
+          "neutral": null,
+          "negative": 49.2,
+          "source": "https://mainichi.jp/english/articles/20250126/p2g/00m/0na/036000c"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": 2047,
+          "positive": 23.0,
+          "neutral": 13.0,
+          "negative": 64.0,
+          "source": "https://mainichi.jp/articles/20250316/k00/00m/010/078000c"
+        },
+        {
+          "date": "2025-10-26",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 65.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://mainichi.jp/english/articles/20251027/p2a/00m/0na/003000c"
+        }
+      ],
+      "known_source_urls": [
+        "https://mainichi.jp/english/articles/20251027/p2a/00m/0na/003000c",
+        "https://mainichi.jp/articles/20250316/k00/00m/010/078000c",
+        "https://mainichi.jp/english/articles/20250126/p2g/00m/0na/036000c",
+        "https://biz.chosun.com/en/en-international/2025/01/20/R6AQ5NICLNHWJKYC46UHLHW2RU/",
+        "https://www.nippon.com/en/japan-data/h30007/"
+      ],
+      "known_source_domains": [
+        "angus-reid.com",
+        "mainichi.jp",
+        "mdn.mainichi.jp",
+        "nippon.com",
+        "biz.chosun.com"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Leader Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 29.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.91,
+        "share_with_neutral": 0.062
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 28.0,
+          "neutral": 16.0,
+          "negative": 56.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 62.0,
+          "neutral": 15.0,
+          "negative": 23.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 61.0,
+          "neutral": 13.0,
+          "negative": 26.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 63.0,
+          "neutral": 12.0,
+          "negative": 24.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh25",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "NHK",
+      "pollster": "NHK Poll",
+      "office": "executive",
+      "question_type": "Cabinet Support",
+      "question_wording": "Do you support the [name of Prime Minister] cabinet?",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-11-10",
+      "last_marginal_date": "2025-11-09",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.997,
+        "share_with_neutral": 0.003
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://www.nhk.or.jp/senkyo/shijiritsu/archive/2025/01.html"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": 1913,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.nhk.or.jp/senkyo/shijiritsu/archive/2025/01.html"
+        },
+        {
+          "date": "2025-09-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 39.2,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.nippon.com/en/japan-data/h30016/"
+        },
+        {
+          "date": "2025-11-09",
+          "date_precision": "day",
+          "sample_size": 1213,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": 15.0,
+          "source": "https://news.web.nhk/newsweb/na/na-k10014971781000"
+        }
+      ],
+      "known_source_urls": [
+        "https://news.web.nhk/newsweb/na/na-k10014971781000",
+        "https://www.nippon.com/en/japan-data/h30016/",
+        "https://www.nhk.or.jp/senkyo/shijiritsu/archive/2025/01.html",
+        "https://www3.nhk.or.jp/nhkworld/en/news/20250414_17/",
+        "https://www.mk.co.kr/en/world/11238483"
+      ],
+      "known_source_domains": [
+        "nhk.or.jp",
+        "nippon.com",
+        "mk.co.kr",
+        "www3.nhk.or.jp",
+        "news.web.nhk"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "NIKKEI",
+      "pollster": "NIKKEI",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-11-05",
+      "last_marginal_date": "2025-11-04",
+      "typical_interval_days": 62.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.97,
+        "share_with_neutral": 0.061
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-26",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": 17.0,
+          "negative": 32.0,
+          "source": "https://asia.nikkei.com/Politics/Ishiba-cabinet-s-disapproval-rating-tops-50-Nikkei-poll"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 40.0,
+          "neutral": 8.0,
+          "negative": 52.0,
+          "source": "https://asia.nikkei.com/Politics/Ishiba-s-approval-rating-slides-to-lowest-despite-Trump-meeting"
+        },
+        {
+          "date": "2025-08-15",
+          "date_precision": "day",
+          "sample_size": 1137,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://www.nhk.or.jp/senkyo/shijiritsu/archive/2025/01.html"
+        },
+        {
+          "date": "2025-11-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 74.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://thediplomat.com/2025/11/japans-new-government-boasts-high-approval-ratings/"
+        }
+      ],
+      "known_source_urls": [
+        "https://thediplomat.com/2025/11/japans-new-government-boasts-high-approval-ratings/",
+        "https://www.nhk.or.jp/senkyo/shijiritsu/archive/2025/01.html",
+        "https://asia.nikkei.com/Politics/Ishiba-s-approval-rating-slides-to-lowest-despite-Trump-meeting",
+        "https://asia.nikkei.com/Politics/Ishiba-cabinet-s-disapproval-rating-tops-50-Nikkei-poll",
+        "https://www.nippon.com/en/japan-data/h30007/"
+      ],
+      "known_source_domains": [
+        "angus-reid.com",
+        "twitter.com",
+        "asia.nikkei.com",
+        "nippon.com",
+        "nhk.or.jp"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "SANKEI-FNN",
+      "pollster": "Sankei Shimbun-Fuji News Network",
+      "office": "executive",
+      "question_type": "Cabinet Support",
+      "question_wording": "Do you support the [name of Prime Minister] cabinet?",
+      "method": null,
+      "search_from": "2025-11-05",
+      "last_marginal_date": "2025-11-04",
+      "typical_interval_days": 77.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.5,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-06",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.3,
+          "neutral": null,
+          "negative": 35.8,
+          "source": "https://japan-forward.com/more-trouble-for-ishiba-administration-as-approval-drops-to-43-8/"
+        },
+        {
+          "date": "2024-11-03",
+          "date_precision": "day",
+          "sample_size": 1012,
+          "positive": 43.8,
+          "neutral": null,
+          "negative": 49.8,
+          "source": "https://japan-forward.com/more-trouble-for-ishiba-administration-as-approval-drops-to-43-8/"
+        },
+        {
+          "date": "2025-01-19",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 43.5,
+          "neutral": null,
+          "negative": null,
+          "source": "https://biz.chosun.com/en/en-international/2025/01/20/R6AQ5NICLNHWJKYC46UHLHW2RU/"
+        },
+        {
+          "date": "2025-11-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 75.4,
+          "neutral": null,
+          "negative": null,
+          "source": "https://thediplomat.com/2025/11/japans-new-government-boasts-high-approval-ratings/"
+        }
+      ],
+      "known_source_urls": [
+        "https://thediplomat.com/2025/11/japans-new-government-boasts-high-approval-ratings/",
+        "https://biz.chosun.com/en/en-international/2025/01/20/R6AQ5NICLNHWJKYC46UHLHW2RU/",
+        "https://japan-forward.com/more-trouble-for-ishiba-administration-as-approval-drops-to-43-8/"
+      ],
+      "known_source_domains": [
+        "japan-forward.com",
+        "biz.chosun.com",
+        "thediplomat.com"
+      ]
+    },
+    {
+      "country_key": "Japan",
+      "series": "YOMIURI",
+      "pollster": "Yomiuri Shimbun / NTV Poll",
+      "office": "executive",
+      "question_type": "Cabinet Approval",
+      "question_wording": "Do you approve the [name of Prime Minister] cabinet?",
+      "method": "Telephone (RDD)",
+      "search_from": "2025-04-15",
+      "last_marginal_date": "2025-04-14",
+      "typical_interval_days": 29.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.996,
+        "share_with_neutral": 0.009
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-19",
+          "date_precision": "day",
+          "sample_size": 1015,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://www.ntv.co.jp/yoron/"
+        },
+        {
+          "date": "2025-02-16",
+          "date_precision": "day",
+          "sample_size": 1033,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://japannews.yomiuri.co.jp/politics/politics-government/20250217-239158/"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 31.0,
+          "neutral": 11.0,
+          "negative": 58.0,
+          "source": "https://www.yomiuri.co.jp/election/yoron-chosa/20250316-OYT1T50137/#google_vignette"
+        },
+        {
+          "date": "2025-04-14",
+          "date_precision": "day",
+          "sample_size": 1026,
+          "positive": 31.0,
+          "neutral": 15.0,
+          "negative": 54.0,
+          "source": "https://japannews.yomiuri.co.jp/politics/politics-government/20250414-248931/"
+        }
+      ],
+      "known_source_urls": [
+        "https://japannews.yomiuri.co.jp/politics/politics-government/20250414-248931/",
+        "https://www.yomiuri.co.jp/election/yoron-chosa/20250316-OYT1T50137/#google_vignette",
+        "https://japannews.yomiuri.co.jp/politics/politics-government/20250217-239158/",
+        "https://www.ntv.co.jp/yoron/",
+        "https://www.ntv.co.jp/yoron/eka3bxuxv5rsw95t.html"
+      ],
+      "known_source_domains": [
+        "ntv.co.jp",
+        "yomiuri.co.jp",
+        "japannews.yomiuri.co.jp",
+        "twitter.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Japan",
+      "series": "ASAHI2",
+      "pollster": "ASAHI2",
+      "last_marginal_date": "2006-05-21",
+      "why_not_requested": "dormant: last marginal 2006-05-21"
+    },
+    {
+      "country_key": "Japan",
+      "series": "ASIANBAROMETER",
+      "pollster": "Asian Barometer",
+      "last_marginal_date": "2016-02-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Japan",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2007-08-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Japan",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-23",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Japan",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-23",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Japan",
+      "series": "JNN",
+      "pollster": "JNN Poll",
+      "last_marginal_date": "2022-06-05",
+      "why_not_requested": "dormant: last marginal 2022-06-05"
+    },
+    {
+      "country_key": "Japan",
+      "series": "NKS",
+      "pollster": "NKS",
+      "last_marginal_date": "2006-12-23",
+      "why_not_requested": "dormant: last marginal 2006-12-23"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "brief_version": 1,
+  "country": "Jordan",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Jordan": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Jordan",
+      "series": "BUSINESS INSIDER",
+      "pollster": "BUSINESS INSIDER",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-08-16",
+      "last_marginal_date": "2025-08-15",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-15",
+          "date_precision": "day",
+          "sample_size": 991,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.ntv.co.jp/yoron/yz0owxjh7xsi4eks.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ntv.co.jp/yoron/yz0owxjh7xsi4eks.html"
+      ],
+      "known_source_domains": [
+        "ntv.co.jp"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Jordan",
+      "series": "ARABBAROMETER10",
+      "pollster": "ARABBAROMETER10",
+      "last_marginal_date": "2010-12-16",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Jordan",
+      "series": "ARABBAROMETER11",
+      "pollster": "ARABBAROMETER11",
+      "last_marginal_date": "2018-11-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Jordan",
+      "series": "ARABBAROMETERTRUST",
+      "pollster": "ARABBAROMETERTRUST",
+      "last_marginal_date": "2021-03-30",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Jordan",
+      "series": "IRI",
+      "pollster": "IRI",
+      "last_marginal_date": "2020-09-13",
+      "why_not_requested": "dormant: last marginal 2020-09-13"
+    },
+    {
+      "country_key": "Jordan",
+      "series": "TECH OVERSIGHT",
+      "pollster": "TECH OVERSIGHT",
+      "last_marginal_date": "2024-04-10",
+      "why_not_requested": "dormant: last marginal 2024-04-10"
+    },
+    {
+      "country_key": "Jordan",
+      "series": "USNEWS",
+      "pollster": "USNEWS",
+      "last_marginal_date": "2018-01-23",
+      "why_not_requested": "dormant: last marginal 2018-01-23"
+    },
+    {
+      "country_key": "Jordan",
+      "series": "VOX",
+      "pollster": "VOX",
+      "last_marginal_date": "2021-03-30",
+      "why_not_requested": "dormant: last marginal 2021-03-30"
+    },
+    {
+      "country_key": "Jordan",
+      "series": "YOUGOV",
+      "pollster": "YOUGOV",
+      "last_marginal_date": "2025-02-15",
+      "why_not_requested": "not due: 668 days since last, next expected after 784"
+    },
+    {
+      "country_key": "Jordan_PM",
+      "series": "IRI",
+      "pollster": "International Republican Institue",
+      "last_marginal_date": "2021-05-23",
+      "why_not_requested": "dormant: last marginal 2021-05-23"
+    }
+  ]
+}

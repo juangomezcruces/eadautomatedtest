@@ -1,0 +1,270 @@
+{
+  "brief_version": 1,
+  "country": "Armenia",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Armenia_Gov": "The national government / cabinet",
+    "Armenia_PM": "Prime Minister (head of government)",
+    "Armenia_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Armenia_Gov",
+      "series": "IRIGOVSat",
+      "pollster": "International Republican Institute - Institution",
+      "office": "government",
+      "question_type": "Satisfaction",
+      "question_wording": "How satisfied or dissatisfied are you with the work of the following state bodies? (cabinet of ministers/govt ministries) Very, Somewhat Satisfied v. Somewhat, Very Dissatisfied",
+      "method": null,
+      "search_from": "2025-06-27",
+      "last_marginal_date": "2025-06-26",
+      "typical_interval_days": 285.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.167
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-12-22",
+          "date_precision": "day",
+          "sample_size": 1508,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-09-25",
+          "date_precision": "day",
+          "sample_size": 1503,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-26",
+          "date_precision": "day",
+          "sample_size": 1505,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-26",
+          "date_precision": "day",
+          "sample_size": 1505,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Armenia_PM",
+      "series": "IRIPMSat",
+      "pollster": "International Republican Institute - Institution",
+      "office": "prime_minister",
+      "question_type": "Satisfaction",
+      "question_wording": "How satisfied or dissatisfied are you with the work of the following state bodies? (Prime Minister's Office) Very, Somewhat Satisfied v. Somewhat, Very Dissatisfied",
+      "method": null,
+      "search_from": "2025-06-27",
+      "last_marginal_date": "2025-06-26",
+      "typical_interval_days": 285.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-12-22",
+          "date_precision": "day",
+          "sample_size": 1508,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-09-25",
+          "date_precision": "day",
+          "sample_size": 1503,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-26",
+          "date_precision": "day",
+          "sample_size": 1505,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-26",
+          "date_precision": "day",
+          "sample_size": 1505,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Armenia_Pres",
+      "series": "IRIPRESSat",
+      "pollster": "International Republican Institute - Institution",
+      "office": "president",
+      "question_type": "Satisfaction",
+      "question_wording": "How satisfied or dissatisfied are you with the work of the following state bodies? (President's Office) Very, Somewhat Satisfied v. Somewhat, Very Dissatisfied",
+      "method": null,
+      "search_from": "2025-06-27",
+      "last_marginal_date": "2025-06-26",
+      "typical_interval_days": 649.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-12-05",
+          "date_precision": "day",
+          "sample_size": 1512,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "IRI Armenia-Final-PPT_31.01.2022_Eng"
+        },
+        {
+          "date": "2023-12-22",
+          "date_precision": "day",
+          "sample_size": 1508,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-26",
+          "date_precision": "day",
+          "sample_size": 1505,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Armenia_Gov",
+      "series": "CAUCASUSBAROMETERGOV",
+      "pollster": "CAUCASUSBAROMETERGOV",
+      "last_marginal_date": "2017-06-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Armenia_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-04",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Armenia_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-06-04",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Armenia_Gov",
+      "series": "IRIGOV",
+      "pollster": "International Republican Institute - Institution",
+      "last_marginal_date": "2019-10-13",
+      "why_not_requested": "dormant: last marginal 2019-10-13"
+    },
+    {
+      "country_key": "Armenia_Gov",
+      "series": "MPGGOV",
+      "pollster": "Marketing Professional Group - Gallup International",
+      "last_marginal_date": "2020-06-27",
+      "why_not_requested": "dormant: last marginal 2020-06-27"
+    },
+    {
+      "country_key": "Armenia_PM",
+      "series": "IRIPM",
+      "pollster": "International Republican Institute - Institution",
+      "last_marginal_date": "2021-12-05",
+      "why_not_requested": "dormant: last marginal 2021-12-05"
+    },
+    {
+      "country_key": "Armenia_PM",
+      "series": "IRIPMFAV",
+      "pollster": "International Republican Institute - Politician",
+      "last_marginal_date": "2021-05-04",
+      "why_not_requested": "dormant: last marginal 2021-05-04"
+    },
+    {
+      "country_key": "Armenia_PM",
+      "series": "MPGPM",
+      "pollster": "Marketing Professional Group - Gallup International",
+      "last_marginal_date": "2020-06-27",
+      "why_not_requested": "dormant: last marginal 2020-06-27"
+    },
+    {
+      "country_key": "Armenia_Pres",
+      "series": "CAUCASUSBAROMETERPRES",
+      "pollster": "CAUCASUSBAROMETERPRES",
+      "last_marginal_date": "2017-06-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Armenia_Pres",
+      "series": "IRIPM",
+      "pollster": "IRIPM",
+      "last_marginal_date": "2021-02-16",
+      "why_not_requested": "dormant: last marginal 2021-02-16"
+    },
+    {
+      "country_key": "Armenia_Pres",
+      "series": "IRIPRES",
+      "pollster": "International Republican Institute - Institution",
+      "last_marginal_date": "2021-12-05",
+      "why_not_requested": "dormant: last marginal 2021-12-05"
+    },
+    {
+      "country_key": "Armenia_Pres",
+      "series": "IRIPRESFAV",
+      "pollster": "International Republican Institute - Politician",
+      "last_marginal_date": "2021-05-04",
+      "why_not_requested": "dormant: last marginal 2021-05-04"
+    },
+    {
+      "country_key": "Armenia_Pres",
+      "series": "MPGPRES",
+      "pollster": "Marketing Professional Group - Gallup International",
+      "last_marginal_date": "2020-06-27",
+      "why_not_requested": "dormant: last marginal 2020-06-27"
+    }
+  ]
+}

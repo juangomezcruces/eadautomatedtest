@@ -1,0 +1,654 @@
+{
+  "brief_version": 1,
+  "country": "Costa Rica",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Costa Rica": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Costa Rica",
+      "series": "BORGEYASOCGES",
+      "pollster": "Borge y Asociados (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Cómo califica la gestión/el labor de [NAME] como Presidente de Costa Rica, muy buena, buena, mala o muy mala?",
+      "method": null,
+      "search_from": "2025-07-16",
+      "last_marginal_date": "2025-07-15",
+      "typical_interval_days": 106.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.915
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.4,
+          "neutral": 18.1,
+          "negative": 28.8,
+          "source": "https://elmundo.cr/costa-rica/apoyo-a-rodrigo-chaves-llega-a-622-segun-borge-y-asociados/"
+        },
+        {
+          "date": "2024-06-27",
+          "date_precision": "day",
+          "sample_size": 400,
+          "positive": 62.2,
+          "neutral": 17.4,
+          "negative": 20.0,
+          "source": "https://laregion.cr/presidente-chaves-con-un-622-de-apoyo/"
+        },
+        {
+          "date": "2025-03-20",
+          "date_precision": "day",
+          "sample_size": 412,
+          "positive": 69.9,
+          "neutral": 10.8,
+          "negative": 19.2,
+          "source": "https://www.larepublica.net/noticia/cuatro-encuestas-en-cuatro-meses-incluida-la-ucr-le-dan-a-rodrigo-chaves-apoyo-por-encima-del-62"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.67,
+          "neutral": null,
+          "negative": 30.52,
+          "source": "https://www.diarioextra.com/noticia/encuesta-borges-y-asociados-ticos-califican-mejor-a-arias-que-a-chaves/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.diarioextra.com/noticia/encuesta-borges-y-asociados-ticos-califican-mejor-a-arias-que-a-chaves/",
+        "https://www.larepublica.net/noticia/cuatro-encuestas-en-cuatro-meses-incluida-la-ucr-le-dan-a-rodrigo-chaves-apoyo-por-encima-del-62",
+        "https://laregion.cr/presidente-chaves-con-un-622-de-apoyo/",
+        "https://elmundo.cr/costa-rica/apoyo-a-rodrigo-chaves-llega-a-622-segun-borge-y-asociados/"
+      ],
+      "known_source_domains": [
+        "elmundo.cr",
+        "laregion.cr",
+        "larepublica.net",
+        "diarioextra.com"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2026-11-13",
+      "last_marginal_date": "2026-11-12",
+      "typical_interval_days": 32.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.778
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-10",
+          "date_precision": "day",
+          "sample_size": 3854,
+          "positive": 49.8,
+          "neutral": 5.9,
+          "negative": 44.3,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-11",
+          "date_precision": "day",
+          "sample_size": 3872,
+          "positive": 49.7,
+          "neutral": 5.3,
+          "negative": 45.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-10-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": 5.7,
+          "negative": 43.3,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.3,
+          "neutral": 5.6,
+          "negative": 42.1,
+          "source": "https://pollitik.slack.com/files/U0BSWFN97M0/F0CJ9C0TYLU/presidentes__ranking_latam__-_noviembre_2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://pollitik.slack.com/files/U0BSWFN97M0/F0CJ9C0TYLU/presidentes__ranking_latam__-_noviembre_2026.pdf",
+        "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/"
+      ],
+      "known_source_domains": [
+        "cbglobaldata.com",
+        "pollitik.slack.com"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "CIDGALLIPAPP",
+      "pollster": "CID-Gallup (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Aprueba o desaprueba la gestión de [NOMBRE] como Presidente?",
+      "method": null,
+      "search_from": "2026-08-18",
+      "last_marginal_date": "2026-08-17",
+      "typical_interval_days": 116.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.92,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-03",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 62.0,
+          "neutral": null,
+          "negative": 31.9,
+          "source": "CID Gallup Estudio de Opinion Publica 172"
+        },
+        {
+          "date": "2025-01-08",
+          "date_precision": "day",
+          "sample_size": 1202,
+          "positive": 71.1,
+          "neutral": null,
+          "negative": 23.6,
+          "source": "CID Gallup Estudio de Opinion Publica 173"
+        },
+        {
+          "date": "2026-04-25",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 75.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/cidgallup/status/2051762643178852844"
+        },
+        {
+          "date": "2026-08-17",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 74.0,
+          "neutral": null,
+          "negative": 21.0,
+          "source": "https://cidgallup.com/uploads/publication/publication_files/publication_1787006697000.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://cidgallup.com/uploads/publication/publication_files/publication_1787006697000.pdf",
+        "https://x.com/cidgallup/status/2051762643178852844"
+      ],
+      "known_source_domains": [
+        "x.com",
+        "cidgallup.com"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "CIDGALLUP",
+      "pollster": "CID-Gallup (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "¿Cuál es la opinión que tiene sobre la forma en que desempeña sus labores como presidente [NOMBRE] / ¿Cuál es su opinión de la forma en que lleva a cabo sus labores como presidente [NOMBRE]?",
+      "method": null,
+      "search_from": "2025-09-16",
+      "last_marginal_date": "2025-09-15",
+      "typical_interval_days": 116.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.982,
+        "share_with_neutral": 0.965
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-03",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 54.0,
+          "neutral": 19.7,
+          "negative": 24.7,
+          "source": "CID Gallup Estudio de Opinion Publica 172"
+        },
+        {
+          "date": "2025-01-08",
+          "date_precision": "day",
+          "sample_size": 1202,
+          "positive": 65.7,
+          "neutral": 16.8,
+          "negative": 16.5,
+          "source": "CID Gallup Estudio de Opinion Publica 173"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 65.0,
+          "neutral": null,
+          "negative": 22.0,
+          "source": "https://www.instagram.com/reels/DJabQbltGHJ/"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 64.0,
+          "neutral": 12.0,
+          "negative": 24.0,
+          "source": "https://x.com/UHCR2020/status/1989563147208806420/photo/1"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/UHCR2020/status/1989563147208806420/photo/1",
+        "https://www.instagram.com/reels/DJabQbltGHJ/",
+        "https://x.com/cidgallup/status/1844136349231657420/photo/1"
+      ],
+      "known_source_domains": [
+        "x.com",
+        "instagram.com"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "CIDGALLUPFAV",
+      "pollster": "CID-Gallup (Opinión)",
+      "office": "executive",
+      "question_type": "Opinión",
+      "question_wording": "¿Tiene usted una opinión favorable o desfavorable del presidente [NOMBRE]? / ¿Cuál es su opinión de [NOMBRE]?",
+      "method": null,
+      "search_from": "2026-08-18",
+      "last_marginal_date": "2026-08-17",
+      "typical_interval_days": 122.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.975,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-03",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "CID Gallup Estudio de Opinion Publica 172"
+        },
+        {
+          "date": "2025-01-08",
+          "date_precision": "day",
+          "sample_size": 1202,
+          "positive": 76.0,
+          "neutral": null,
+          "negative": 21.0,
+          "source": "CID Gallup Estudio de Opinion Publica 173"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 69.0,
+          "neutral": null,
+          "negative": 26.0,
+          "source": "https://x.com/cidgallup/status/2011537898416275719/photo/1"
+        },
+        {
+          "date": "2026-08-17",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 77.0,
+          "neutral": null,
+          "negative": 20.0,
+          "source": "https://x.com/cidgallup/status/2089524905821757509/photo/1"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/cidgallup/status/2089524905821757509/photo/1",
+        "https://x.com/cidgallup/status/2011537898416275719/photo/1"
+      ],
+      "known_source_domains": [
+        "x.com"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "CIEP-UCR",
+      "pollster": "CIEP-UCR",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-05-01",
+      "last_marginal_date": "2026-04-30",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-04-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 64.0,
+          "neutral": 15.0,
+          "negative": 21.0,
+          "source": "https://ciep.ucr.ac.cr/wp-content/uploads/2026/11/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-25-NOVIEMBRE-2026.html?utm_source=chatgpt.com"
+        }
+      ],
+      "known_source_urls": [
+        "https://ciep.ucr.ac.cr/wp-content/uploads/2026/11/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-25-NOVIEMBRE-2026.html?utm_source=chatgpt.com"
+      ],
+      "known_source_domains": [
+        "ciep.ucr.ac.cr"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "ENFOQUES",
+      "pollster": "Enfoques Investigaciones",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-25",
+      "last_marginal_date": "2025-02-24",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-24",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 62.0,
+          "neutral": 13.0,
+          "negative": 23.0,
+          "source": "https://www.larepublica.net/noticia/cuatro-encuestas-en-cuatro-meses-incluida-la-ucr-le-dan-a-rodrigo-chaves-apoyo-por-encima-del-62"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.larepublica.net/noticia/cuatro-encuestas-en-cuatro-meses-incluida-la-ucr-le-dan-a-rodrigo-chaves-apoyo-por-encima-del-62"
+      ],
+      "known_source_domains": [
+        "larepublica.net"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "OPOLGES",
+      "pollster": "OPOL Consultores (Gestión de presidente/a)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Aprueba la gestión de la presidenta Laura Fernandez\"",
+      "method": null,
+      "search_from": "2026-10-19",
+      "last_marginal_date": "2026-10-18",
+      "typical_interval_days": 43.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.75
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-18",
+          "date_precision": "day",
+          "sample_size": 3075,
+          "positive": 67.19,
+          "neutral": 8.3,
+          "negative": 24.56,
+          "source": "https://elmundo.cr/costa-rica/encuesta-opol-rodrigo-chaves-mantiene-fuerte-apoyo-a-dos-semanas-de-las-elecciones/"
+        },
+        {
+          "date": "2026-03-07",
+          "date_precision": "day",
+          "sample_size": 1110,
+          "positive": 74.9,
+          "neutral": 4.2,
+          "negative": 20.9,
+          "source": "https://elmundo.cr/costa-rica/encuesta-aumenta-apoyo-a-chaves-luego-de-las-elecciones/"
+        },
+        {
+          "date": "2026-05-21",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 73.5,
+          "neutral": null,
+          "negative": 16.5,
+          "source": "https://www.youtube.com/watch?v=NT9jwAQpBNY"
+        },
+        {
+          "date": "2026-10-18",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 72.8,
+          "neutral": null,
+          "negative": 22.8,
+          "source": "https://www.infobae.com/costa-rica/2026/10/21/laura-fernandez-alcanza-un-728-de-aprobacion-tras-cinco-meses-como-presidenta-de-costa-rica-segun-encuesta/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.infobae.com/costa-rica/2026/10/21/laura-fernandez-alcanza-un-728-de-aprobacion-tras-cinco-meses-como-presidenta-de-costa-rica-segun-encuesta/",
+        "https://www.youtube.com/watch?v=NT9jwAQpBNY",
+        "https://elmundo.cr/costa-rica/encuesta-aumenta-apoyo-a-chaves-luego-de-las-elecciones/",
+        "https://elmundo.cr/costa-rica/encuesta-opol-rodrigo-chaves-mantiene-fuerte-apoyo-a-dos-semanas-de-las-elecciones/",
+        "https://elmundo.cr/costa-rica/encuesta-apoyo-a-rodrigo-chaves-se-mantiene-a-tres-semanas-de-las-elecciones/"
+      ],
+      "known_source_domains": [
+        "elmundo.cr",
+        "youtube.com",
+        "infobae.com"
+      ]
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "UCR-CIEP",
+      "pollster": "Universidad de Costa Rica CIEP (Gobierno)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Cómo calificaría usted la gestión del gobierno actual? Muy bien/bien/regular/mal/muy mal",
+      "method": null,
+      "search_from": "2026-08-16",
+      "last_marginal_date": "2026-08-15",
+      "typical_interval_days": 124.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.977,
+        "share_with_neutral": 0.977
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-22",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 57.0,
+          "neutral": 20.0,
+          "negative": 22.0,
+          "source": "https://ciep.ucr.ac.cr/wp-content/uploads/2024/11/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-Noviembre-2024-1.html"
+        },
+        {
+          "date": "2025-03-27",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 50.0,
+          "neutral": 19.0,
+          "negative": 31.0,
+          "source": "https://ciep.ucr.ac.cr/wp-content/uploads/2025/04/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-Abril-2025-1-1.html"
+        },
+        {
+          "date": "2025-09-04",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 51.0,
+          "neutral": 22.0,
+          "negative": 27.0,
+          "source": "https://ciep.ucr.ac.cr/wp-content/uploads/2025/09/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-SEPTIEMBRE-2025.html"
+        },
+        {
+          "date": "2026-08-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 59.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.facebook.com/reel/2281241415749541"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.facebook.com/reel/2281241415749541",
+        "https://ciep.ucr.ac.cr/wp-content/uploads/2025/09/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-SEPTIEMBRE-2025.html",
+        "https://ciep.ucr.ac.cr/wp-content/uploads/2025/04/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-Abril-2025-1-1.html",
+        "https://ciep.ucr.ac.cr/wp-content/uploads/2024/11/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-Noviembre-2024-1.html",
+        "https://ciep.ucr.ac.cr/wp-content/uploads/2024/09/INFORME-DE-RESULTADOS-DE-LA-ENCUESTA-CIEP-UCR-Septiembre-2024-2.html"
+      ],
+      "known_source_domains": [
+        "ciep.ucr.ac.cr",
+        "facebook.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Costa Rica",
+      "series": "BORGEYASOC",
+      "pollster": "Borge y Asociados (Trabajo)",
+      "last_marginal_date": "2015-09-03",
+      "why_not_requested": "dormant: last marginal 2015-09-03"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "CIMAAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "CIMADESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "DEMOSCOPIA",
+      "pollster": "Demoscopia (Gestión)",
+      "last_marginal_date": "2024-11-15",
+      "why_not_requested": "dormant: last marginal 2024-11-15"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-27",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-06-27",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2025-12-17",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2024-09-11",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "M&R",
+      "pollster": "M&R Consultores-Panóptico de Opinión Pública (Imagen)",
+      "last_marginal_date": "2022-12-17",
+      "why_not_requested": "dormant: last marginal 2022-12-17"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "OPOLGOB",
+      "pollster": "OPOL Consultores (Gestión del gobierno)",
+      "last_marginal_date": "2017-08-31",
+      "why_not_requested": "dormant: last marginal 2017-08-31"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "OPOLPRES",
+      "pollster": "OPOL Consultores (Labor del presidente)",
+      "last_marginal_date": "2026-12-07",
+      "why_not_requested": "not due: 8 days since last, next expected after 39"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "UCR-CIEPpres",
+      "pollster": "Universidad de Costa Rica CIEP (Presidente)",
+      "last_marginal_date": "2026-11-03",
+      "why_not_requested": "not due: 42 days since last, next expected after 51"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "UCR-CIMPA",
+      "pollster": "UCR-CIMPA",
+      "last_marginal_date": "2014-09-11",
+      "why_not_requested": "dormant: last marginal 2014-09-11"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "UCR-CIOdD",
+      "pollster": "UCR-CIOdD",
+      "last_marginal_date": "2022-07-20",
+      "why_not_requested": "dormant: last marginal 2022-07-20"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "UNACIONAL",
+      "pollster": "UNACIONAL",
+      "last_marginal_date": "2004-03-08",
+      "why_not_requested": "dormant: last marginal 2004-03-08"
+    },
+    {
+      "country_key": "Costa Rica",
+      "series": "UNIMER",
+      "pollster": "Unimer (Trabajo)",
+      "last_marginal_date": "2014-01-12",
+      "why_not_requested": "dormant: last marginal 2014-01-12"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "brief_version": 1,
+  "country": "Bulgaria",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Bulgaria_Gov": "The national government / cabinet",
+    "Bulgaria_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "TRENDGOV",
+      "pollster": "Research center TREND (Government)",
+      "office": "government",
+      "question_type": "Approval",
+      "question_wording": "Вие лично как оценявате работата на правителство...? How do you personally evaluate the work of the government?",
+      "method": null,
+      "search_from": "2025-05-17",
+      "last_marginal_date": "2025-05-16",
+      "typical_interval_days": 66.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.667
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-11-18",
+          "date_precision": "day",
+          "sample_size": 1006,
+          "positive": 20.0,
+          "neutral": null,
+          "negative": 71.0,
+          "source": "https://rctrend.bg/project/210977/"
+        },
+        {
+          "date": "2024-01-24",
+          "date_precision": "day",
+          "sample_size": 1016,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 70.0,
+          "source": "https://rctrend.bg/project/%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d0%bd%d0%b0-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b5-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82-19/"
+        },
+        {
+          "date": "2024-09-24",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 19.0,
+          "neutral": null,
+          "negative": 70.0,
+          "source": "https://rctrend.bg/project/211525/"
+        },
+        {
+          "date": "2025-05-16",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 26.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://rctrend.bg/project/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-3/"
+        }
+      ],
+      "known_source_urls": [
+        "https://rctrend.bg/project/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-3/",
+        "https://rctrend.bg/project/211525/",
+        "https://rctrend.bg/project/%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d0%bd%d0%b0-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b5-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82-19/",
+        "https://rctrend.bg/project/210977/",
+        "https://rctrend.bg/project/%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d0%bd%d0%b0-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b5-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82-18/"
+      ],
+      "known_source_domains": [
+        "rctrend.bg"
+      ]
+    },
+    {
+      "country_key": "Bulgaria_Pres",
+      "series": "TRENDPRES",
+      "pollster": "Research center TREND (President)",
+      "office": "president",
+      "question_type": "Evaluate",
+      "question_wording": "Вие лично как оценявате работата на президента? How do you personally evaluate the work of the president?",
+      "method": null,
+      "search_from": "2025-05-19",
+      "last_marginal_date": "2025-05-18",
+      "typical_interval_days": 66.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.679
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-11-18",
+          "date_precision": "day",
+          "sample_size": 1006,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://rctrend.bg/project/210977/"
+        },
+        {
+          "date": "2024-01-24",
+          "date_precision": "day",
+          "sample_size": 1016,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://rctrend.bg/project/%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d0%bd%d0%b0-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b5-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82-19/"
+        },
+        {
+          "date": "2024-09-24",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": ""
+        },
+        {
+          "date": "2025-05-18",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://rctrend.bg/project/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-3/"
+        }
+      ],
+      "known_source_urls": [
+        "https://rctrend.bg/project/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-3/",
+        "https://rctrend.bg/project/%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d0%bd%d0%b0-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b5-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82-19/",
+        "https://rctrend.bg/project/210977/",
+        "https://rctrend.bg/project/%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d0%bd%d0%b0-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b5-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82-18/",
+        "https://rctrend.bg/project/%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d0%bd%d0%b0-%d0%b1%d1%8a%d0%bb%d0%b3%d0%b0%d1%80%d0%b8%d1%82%d0%b5-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82-17/"
+      ],
+      "known_source_domains": [
+        "rctrend.bg"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Bulgaria",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-07-31",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "ALPHA_GOV",
+      "pollster": "ALPHA_GOV",
+      "last_marginal_date": "2024-03-01",
+      "why_not_requested": "dormant: last marginal 2024-03-01"
+    },
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "CSES_GOV",
+      "pollster": "CSES_GOV",
+      "last_marginal_date": "2001-07-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-23",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-31",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2021-07-17",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Bulgaria_PM",
+      "series": "ALPHAPM",
+      "pollster": "Alpha Research (Prime Minister)",
+      "last_marginal_date": "2024-03-15",
+      "why_not_requested": "dormant: last marginal 2024-03-15"
+    },
+    {
+      "country_key": "Bulgaria_PM",
+      "series": "NAPOCPM",
+      "pollster": "Nacionalen Tsentr za Izledvaniya na Obshchestvenoto Mneniye (NCIOM) (Prime Minister)",
+      "last_marginal_date": "2013-07-15",
+      "why_not_requested": "dormant: last marginal 2013-07-15"
+    },
+    {
+      "country_key": "Bulgaria_PM",
+      "series": "TRENDPM",
+      "pollster": "Research center TREND (Prime Minister)",
+      "last_marginal_date": "2020-02-10",
+      "why_not_requested": "dormant: last marginal 2020-02-10"
+    },
+    {
+      "country_key": "Bulgaria_Pres",
+      "series": "ALPHAPRES",
+      "pollster": "Alpha Research (President)",
+      "last_marginal_date": "2024-09-15",
+      "why_not_requested": "dormant: last marginal 2024-09-15"
+    },
+    {
+      "country_key": "Bulgaria_Pres",
+      "series": "NAPOCPRES",
+      "pollster": "Nacionalen Tsentr za Izledvaniya na Obshchestvenoto Mneniye (NCIOM) (President)",
+      "last_marginal_date": "2013-07-15",
+      "why_not_requested": "dormant: last marginal 2013-07-15"
+    }
+  ]
+}

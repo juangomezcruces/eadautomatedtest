@@ -341,6 +341,8 @@ python tools/read_page.py --plan runs/2026-12-15 --country Chile --series CADEM 
 python tools/show_results.py runs/2026-12-15                                          # the values a run wrote
 ```
 
-`examples/2026-12-15-six-countries/` holds the output of the six-country test described above: each
-country's `result.json`, `result.md` and `leads.csv`, and what `eap-agents validate` made of them
-(`staging/review.csv` lists the 43 values to check, with their quotes and sources).
+`examples/2026-12-15/` is the plan for 15 December 2026 (`plan.csv`, the 65 country briefs and the result
+schema) with the output of the six-country test described above: each country's `result.json`,
+`result.md` and `leads.csv`, and what `eap-agents validate` made of them (`staging/review.csv` lists the
+43 values to check, with their quotes and sources). It is a plan folder like any other, so
+`eap-agents collect --plan examples/2026-12-15 --data data --country ...` and the tools above run on it.

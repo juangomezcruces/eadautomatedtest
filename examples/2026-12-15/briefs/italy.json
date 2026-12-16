@@ -1,0 +1,699 @@
+{
+  "brief_version": 1,
+  "country": "Italy",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Italy": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Italy",
+      "series": "DEMOS&PIGOV",
+      "pollster": "Demos&Pi - Atlante Politico Gov",
+      "office": "executive",
+      "question_type": "Opinion",
+      "question_wording": "Su una scala da 1 a 10 che voto darebbe, in questo momento al governo [de LAST NAME]? [On a scale from 1 to 10, which score would you give to the Executive today?]",
+      "method": "C.A.T.I. (Computer Assisted Telephone Interview)",
+      "search_from": "2025-09-19",
+      "last_marginal_date": "2025-09-18",
+      "typical_interval_days": 62.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.038,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2020-03-17",
+          "date_precision": "day",
+          "sample_size": 1028,
+          "positive": 71.0,
+          "neutral": null,
+          "negative": null,
+          "source": "http://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2020-04-30",
+          "date_precision": "day",
+          "sample_size": 1006,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": null,
+          "source": "http://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2024-01-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 54.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "http://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-09-18",
+          "date_precision": "day",
+          "sample_size": 1028,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx",
+        "http://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx",
+        "http://www.archivio.sondaggipoliticoelettorali.it/asp/visualizza_sondaggio.asp?idsondaggio=4290",
+        "http://www.archivio.sondaggipoliticoelettorali.it/asp/visualizza_sondaggio.asp?idsondaggio=4199"
+      ],
+      "known_source_domains": [
+        "sondaggipoliticoelettorali.it",
+        "archivio.sondaggipoliticoelettorali.it"
+      ]
+    },
+    {
+      "country_key": "Italy",
+      "series": "IPSOS GOV",
+      "pollster": "IPSOS - Governo",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "Qual è il suo livello di gradimento nei confronti del governo guidato da Giorgia Meloni?",
+      "method": null,
+      "search_from": "2025-10-31",
+      "last_marginal_date": "2025-10-30",
+      "typical_interval_days": 36.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-29",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-07-24",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-07-26",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneSondaggio.aspx"
+        },
+        {
+          "date": "2025-10-30",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx",
+        "https://www.sondaggipoliticoelettorali.it/GestioneSondaggio.aspx"
+      ],
+      "known_source_domains": [
+        "sondaggipoliticoelettorali.it"
+      ]
+    },
+    {
+      "country_key": "Italy",
+      "series": "IPSOS PM",
+      "pollster": "IPSOS - Govt led by PM",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "Qual è il suo livello di gradimento nei confronti del Presidente del Consiglio, Giorgia Meloni?",
+      "method": null,
+      "search_from": "2025-10-31",
+      "last_marginal_date": "2025-10-30",
+      "typical_interval_days": 36.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-29",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-07-24",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-07-26",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-10-30",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+      ],
+      "known_source_domains": [
+        "sondaggipoliticoelettorali.it"
+      ]
+    },
+    {
+      "country_key": "Italy",
+      "series": "IXEGOV",
+      "pollster": "Istituto Ixè S.r.l. - Trust in Government",
+      "office": "executive",
+      "question_type": "Fiducia/Trust",
+      "question_wording": "Quanta fiducia ha nel Governo ____ (name of PM)?",
+      "method": "C.A.T.I. (Computer Assisted Telephone Interview)",
+      "search_from": "2025-11-28",
+      "last_marginal_date": "2025-11-27",
+      "typical_interval_days": 48.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-20",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-02-27",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-04-23",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-11-27",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx",
+        "http://www.sondaggipoliticoelettorali.it/GestioneSondaggio.aspx"
+      ],
+      "known_source_domains": [
+        "sondaggipoliticoelettorali.it"
+      ]
+    },
+    {
+      "country_key": "Italy",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Leader Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Approvi o disapprovi il modo in cui il presidente sta svolgendo il suo lavoro?",
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.071
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-17",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": 6.0,
+          "negative": 52.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": 6.0,
+          "negative": 53.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://pro.morningconsult.com/trackers/global-leader-approval",
+        "https://archive.ph/f9Y4k"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Italy",
+      "series": "TERMO",
+      "pollster": "Termometro Politico - Trust in Prime Minister",
+      "office": "executive",
+      "question_type": "Fiducia/Trust",
+      "question_wording": "Lei ha fiducia nel Presidente del Consiglio ______? (Si, molta; Si, abbastanza; No, poca; No, per nulla)",
+      "method": null,
+      "search_from": "2025-01-24",
+      "last_marginal_date": "2025-01-23",
+      "typical_interval_days": 14.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-19",
+          "date_precision": "day",
+          "sample_size": 2800,
+          "positive": 41.6,
+          "neutral": null,
+          "negative": 58.1,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-01-09",
+          "date_precision": "day",
+          "sample_size": 2600,
+          "positive": 42.9,
+          "neutral": null,
+          "negative": 56.5,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-01-16",
+          "date_precision": "day",
+          "sample_size": 2800,
+          "positive": 42.8,
+          "neutral": null,
+          "negative": 56.8,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        },
+        {
+          "date": "2025-01-23",
+          "date_precision": "day",
+          "sample_size": 2900,
+          "positive": 42.8,
+          "neutral": null,
+          "negative": 56.8,
+          "source": "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx",
+        "http://www.sondaggipoliticoelettorali.it/GestioneDomande.aspx"
+      ],
+      "known_source_domains": [
+        "sondaggipoliticoelettorali.it"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Italy",
+      "series": "ABACUS",
+      "pollster": "Abacus S.p.A. - Il livello di fiducia nel Governo italiano (Level of trust in the Italian Executive)",
+      "last_marginal_date": "2002-04-11",
+      "why_not_requested": "dormant: last marginal 2002-04-11"
+    },
+    {
+      "country_key": "Italy",
+      "series": "AFNIGFID",
+      "pollster": "Arnaldo Ferrari Nasi - La fiducia nel Governo Prodi (Trust in the Prodi Executive)",
+      "last_marginal_date": "2007-12-05",
+      "why_not_requested": "dormant: last marginal 2007-12-05"
+    },
+    {
+      "country_key": "Italy",
+      "series": "AXIS",
+      "pollster": "Axis Market Research & Technology S.r.l. - Prime settimane di Governo (First weeks of the Executive)",
+      "last_marginal_date": "2008-05-30",
+      "why_not_requested": "dormant: last marginal 2008-05-30"
+    },
+    {
+      "country_key": "Italy",
+      "series": "CRESPIPM",
+      "pollster": "Crespi Ricerche (Primo Ministro) - Osservatorio Politico",
+      "last_marginal_date": "2011-09-09",
+      "why_not_requested": "dormant: last marginal 2011-09-09"
+    },
+    {
+      "country_key": "Italy",
+      "series": "CSES",
+      "pollster": "Comparative Survey of Electoral Systems - Italy",
+      "last_marginal_date": "2018-04-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Italy",
+      "series": "Consortium",
+      "pollster": "Consortium",
+      "last_marginal_date": "2008-09-06",
+      "why_not_requested": "dormant: last marginal 2008-09-06"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DATAMEDIAGOV",
+      "pollster": "DATAMEDIA - Trust in the Executive",
+      "last_marginal_date": "2014-10-20",
+      "why_not_requested": "dormant: last marginal 2014-10-20"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DATAMEDIAPRES",
+      "pollster": "DATAMEDIA - Trust in the Prime Minister",
+      "last_marginal_date": "2015-11-24",
+      "why_not_requested": "dormant: last marginal 2015-11-24"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DATAMONITORPRES",
+      "pollster": "Datamonitor - Trust in the Prime Minister",
+      "last_marginal_date": "2012-09-29",
+      "why_not_requested": "dormant: last marginal 2012-09-29"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DEMOPOLISOP",
+      "pollster": "Demopolis - Opinion of Government",
+      "last_marginal_date": "2019-03-13",
+      "why_not_requested": "dormant: last marginal 2019-03-13"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DEMOPOLISPRES",
+      "pollster": "Demopolis - Trust in the Prime Minister",
+      "last_marginal_date": "2018-06-06",
+      "why_not_requested": "dormant: last marginal 2018-06-06"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DEMOS&PIGOVTR",
+      "pollster": "Demos&Pi - Italian citizens and the State",
+      "last_marginal_date": "2005-12-15",
+      "why_not_requested": "dormant: last marginal 2005-12-15"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DEMOS&PIPRES",
+      "pollster": "Demos&Pi - Atlante Politico Pres",
+      "last_marginal_date": "2020-04-30",
+      "why_not_requested": "dormant: last marginal 2020-04-30"
+    },
+    {
+      "country_key": "Italy",
+      "series": "DINAMICHEPRES",
+      "pollster": "DINAMICHEPRES",
+      "last_marginal_date": "2005-09-03",
+      "why_not_requested": "dormant: last marginal 2005-09-03"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EKMAPRES",
+      "pollster": "Ekma Ricerche Srl - Trust in the Prime Minister",
+      "last_marginal_date": "2007-10-16",
+      "why_not_requested": "dormant: last marginal 2007-10-16"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EMG",
+      "pollster": "EMG - Trust in the Prime Minister",
+      "last_marginal_date": "2020-06-18",
+      "why_not_requested": "dormant: last marginal 2020-06-18"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EMGGOV",
+      "pollster": "EMG - Trust in Government",
+      "last_marginal_date": "2021-09-08",
+      "why_not_requested": "dormant: last marginal 2021-09-08"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EURISKOPRESPOP",
+      "pollster": "Eurisko - Opinion",
+      "last_marginal_date": "2008-02-20",
+      "why_not_requested": "dormant: last marginal 2008-02-20"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EUROMEDIAGOV",
+      "pollster": "Osservatorio Politico Euromedia Research - Trust in Government",
+      "last_marginal_date": "2020-06-03",
+      "why_not_requested": "dormant: last marginal 2020-06-03"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EUROMEDIAGOVSAT",
+      "pollster": "Osservatorio Politico Euromedia Research Satisfaction",
+      "last_marginal_date": "2018-06-29",
+      "why_not_requested": "dormant: last marginal 2018-06-29"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EUROMEDIAPM",
+      "pollster": "Euromedia Research (Ghial Media Srl) - Trust in the Prime Minister",
+      "last_marginal_date": "2020-06-03",
+      "why_not_requested": "dormant: last marginal 2020-06-03"
+    },
+    {
+      "country_key": "Italy",
+      "series": "EUROMEDIAPRES",
+      "pollster": "Osservatorio Politico Euromedia Research - Trust in President",
+      "last_marginal_date": "2014-01-10",
+      "why_not_requested": "dormant: last marginal 2014-01-10"
+    },
+    {
+      "country_key": "Italy",
+      "series": "European Election Studies - Q:",
+      "pollster": "European Election Studies - Q:",
+      "last_marginal_date": "2004-06-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Italy",
+      "series": "FULLPRES",
+      "pollster": "Fullresearch - Osservatorio Politico",
+      "last_marginal_date": "2011-03-07",
+      "why_not_requested": "dormant: last marginal 2011-03-07"
+    },
+    {
+      "country_key": "Italy",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-17",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Italy",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-17",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Italy",
+      "series": "GELESPRSOPRES",
+      "pollster": "Gruppo Editoriale L'Espresso Spa - Trust in the Ministers",
+      "last_marginal_date": "2002-04-15",
+      "why_not_requested": "dormant: last marginal 2002-04-15"
+    },
+    {
+      "country_key": "Italy",
+      "series": "HUFFPO",
+      "pollster": "Huffington Post.it e Scenari Politici.com - Trust in Prime Minister",
+      "last_marginal_date": "2017-02-24",
+      "why_not_requested": "dormant: last marginal 2017-02-24"
+    },
+    {
+      "country_key": "Italy",
+      "series": "HUFFPOGOV",
+      "pollster": "Huffington Post.it e Scenari Politici.com - Rate Government",
+      "last_marginal_date": "2016-12-16",
+      "why_not_requested": "dormant: last marginal 2016-12-16"
+    },
+    {
+      "country_key": "Italy",
+      "series": "IPR",
+      "pollster": "IPR Marketing - Trust in the Executive",
+      "last_marginal_date": "2015-10-12",
+      "why_not_requested": "dormant: last marginal 2015-10-12"
+    },
+    {
+      "country_key": "Italy",
+      "series": "IPSOSPA",
+      "pollster": "IPSOS Public Affairs - Osservatorio sulla leadership politica",
+      "last_marginal_date": "2011-03-21",
+      "why_not_requested": "dormant: last marginal 2011-03-21"
+    },
+    {
+      "country_key": "Italy",
+      "series": "IPSOSPAGIUDPRES",
+      "pollster": "Ipsos srl",
+      "last_marginal_date": "2012-01-11",
+      "why_not_requested": "dormant: last marginal 2012-01-11"
+    },
+    {
+      "country_key": "Italy",
+      "series": "ISPOAPP",
+      "pollster": "ISPO RICERCHE S.R.L. Approval",
+      "last_marginal_date": "2014-02-24",
+      "why_not_requested": "dormant: last marginal 2014-02-24"
+    },
+    {
+      "country_key": "Italy",
+      "series": "ISPOPRES10",
+      "pollster": "ISPO S.R.L. - Osservatorio",
+      "last_marginal_date": "2011-03-31",
+      "why_not_requested": "dormant: last marginal 2011-03-31"
+    },
+    {
+      "country_key": "Italy",
+      "series": "ISPOPRES4",
+      "pollster": "ISPOPRES4",
+      "last_marginal_date": "2012-07-05",
+      "why_not_requested": "dormant: last marginal 2012-07-05"
+    },
+    {
+      "country_key": "Italy",
+      "series": "ISPOSAT",
+      "pollster": "ISPO RICERCHE S.R.L. Satisfaction",
+      "last_marginal_date": "2014-09-09",
+      "why_not_requested": "dormant: last marginal 2014-09-09"
+    },
+    {
+      "country_key": "Italy",
+      "series": "IXEPM",
+      "pollster": "Istituto Ixè S.r.l. - Trust in PM",
+      "last_marginal_date": "2024-11-20",
+      "why_not_requested": "dormant: last marginal 2024-11-20"
+    },
+    {
+      "country_key": "Italy",
+      "series": "LORIENLEADER",
+      "pollster": "LORIENLEADER",
+      "last_marginal_date": "2010-07-19",
+      "why_not_requested": "dormant: last marginal 2010-07-19"
+    },
+    {
+      "country_key": "Italy",
+      "series": "PIEPOLI",
+      "pollster": "Instituto Piepoli -- Trust in Principal Leaders, Prime Minister",
+      "last_marginal_date": "2022-11-02",
+      "why_not_requested": "dormant: last marginal 2022-11-02"
+    },
+    {
+      "country_key": "Italy",
+      "series": "PIEPOLIGOV",
+      "pollster": "Instituto Piepoli -- Government Evaluation",
+      "last_marginal_date": "2022-11-02",
+      "why_not_requested": "dormant: last marginal 2022-11-02"
+    },
+    {
+      "country_key": "Italy",
+      "series": "SWGGOV",
+      "pollster": "ICC-SWG - Trust in Government",
+      "last_marginal_date": "2014-01-08",
+      "why_not_requested": "dormant: last marginal 2014-01-08"
+    },
+    {
+      "country_key": "Italy",
+      "series": "SWGPM",
+      "pollster": "ICC-SWG - Trust in Prime Minister",
+      "last_marginal_date": "2020-05-03",
+      "why_not_requested": "dormant: last marginal 2020-05-03"
+    },
+    {
+      "country_key": "Italy",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "last_marginal_date": "2024-12-11",
+      "why_not_requested": "dormant: last marginal 2024-12-11"
+    }
+  ]
+}

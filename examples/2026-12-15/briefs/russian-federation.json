@@ -1,0 +1,280 @@
+{
+  "brief_version": 1,
+  "country": "Russian Federation",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Russian Federation_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Russian Federation_Pres",
+      "series": "FOMPres",
+      "pollster": "FOM: Public Opinion Foundation -- President",
+      "office": "president",
+      "question_type": "Approval",
+      "question_wording": "Do you think that President V. Putin works in his post rather well or rather badly? Как Вы считаете, президент В. Путин работает на своём посту скорее хорошо или скорее плохо?",
+      "method": "face-to-face",
+      "search_from": "2025-08-18",
+      "last_marginal_date": "2025-08-17",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-18",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 82.0,
+          "neutral": 12.0,
+          "negative": 6.0,
+          "source": "https://fom.ru/Politika/10946#tab_10"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 82.0,
+          "neutral": 10.0,
+          "negative": 8.0,
+          "source": "https://fom.ru/Politika/10946#tab_10"
+        },
+        {
+          "date": "2025-07-13",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 79.0,
+          "neutral": 13.0,
+          "negative": 8.0,
+          "source": "https://fom.ru/Politika/10946#tab_10"
+        },
+        {
+          "date": "2025-08-17",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 82.0,
+          "neutral": 11.0,
+          "negative": 7.0,
+          "source": "https://fom.ru/Politika/10946#tab_10"
+        }
+      ],
+      "known_source_urls": [
+        "https://fom.ru/Politika/10946#tab_10",
+        "https://fom.ru/Politika/10946#tab_09",
+        "https://fom.ru/Politika/10946#tab_08",
+        "https://fom.ru/Politika/10946#tab_07",
+        "https://fom.ru/Politika/10946#tab_06"
+      ],
+      "known_source_domains": [
+        "fom.ru"
+      ]
+    },
+    {
+      "country_key": "Russian Federation_Pres",
+      "series": "Levada/HSE",
+      "pollster": "Levada/HSE/VTsIOM United Database",
+      "office": "president",
+      "question_type": "Approval",
+      "question_wording": "In general, do you approve or disapprove the activity of X as President of Russia? - Вы в целом одобряете или не одобряете деятельность [X] на посту президента России?",
+      "method": "face-to-face",
+      "search_from": "2025-07-16",
+      "last_marginal_date": "2025-07-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.926
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 87.0,
+          "neutral": 3.0,
+          "negative": 11.0,
+          "source": "https://www.levada.ru/en/ratings/"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 86.0,
+          "neutral": 3.0,
+          "negative": 11.0,
+          "source": "https://www.levada.ru/en/ratings/"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 86.0,
+          "neutral": 2.0,
+          "negative": 12.0,
+          "source": "https://www.levada.ru/en/ratings/"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 86.0,
+          "neutral": null,
+          "negative": 12.0,
+          "source": "https://www.levada.ru/en/ratings/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.levada.ru/en/ratings/",
+        "https://www.statista.com/statistics/896181/putin-approval-rating-russia/",
+        "https://www.newsweek.com/putin-approval-ratings-suffer-first-fall-since-start-ukraine-war-russia-1747743",
+        "https://www.levada.ru/indikatory/odobrenie-organov-vlasti/",
+        "http://sophist.hse.ru/db/lin_que.shtml?B=%D0%9F%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C+%D0%BB%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D1%8B%D0%B5+%D1%80%D0%B0%D1%81%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F&NQ=13288&sch_xml=25&en=0 http://sophist.hse.ru/db/oprosy.shtml?ts=86&en=0"
+      ],
+      "known_source_domains": [
+        "levada.ru",
+        "statista.com",
+        "newsweek.com"
+      ]
+    },
+    {
+      "country_key": "Russian Federation_Pres",
+      "series": "VCIOMPRESTRUST",
+      "pollster": "Russian Center for Public Opinion Research (VICOM)",
+      "office": "president",
+      "question_type": "Trust",
+      "question_wording": "Please tell me, do you trust or do not trust...? \"I definitely trust + I rather trust\" / кажите, пожалуйста, Вы доверяете или не доверяете …?» (один ответ, % от опрошенных)",
+      "method": null,
+      "search_from": "2025-08-18",
+      "last_marginal_date": "2025-08-17",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-20",
+          "date_precision": "day",
+          "sample_size": 600,
+          "positive": 80.2,
+          "neutral": null,
+          "negative": 15.7,
+          "source": "https://wciom.com/our-news/ratings/trust-in-politicians"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 600,
+          "positive": 79.9,
+          "neutral": null,
+          "negative": 15.7,
+          "source": "https://wciom.com/our-news/ratings/trust-in-politicians"
+        },
+        {
+          "date": "2025-07-13",
+          "date_precision": "day",
+          "sample_size": 600,
+          "positive": 77.6,
+          "neutral": null,
+          "negative": 17.8,
+          "source": "https://wciom.com/our-news/ratings/trust-in-politicians"
+        },
+        {
+          "date": "2025-08-17",
+          "date_precision": "day",
+          "sample_size": 600,
+          "positive": 79.2,
+          "neutral": null,
+          "negative": 15.9,
+          "source": "https://wciom.com/our-news/ratings/trust-in-politicians"
+        }
+      ],
+      "known_source_urls": [
+        "https://wciom.com/our-news/ratings/trust-in-politicians",
+        "https://wciom.ru/fileadmin/user_upload/ratings/confidence_politicians_new.xlsx"
+      ],
+      "known_source_domains": [
+        "wciom.com",
+        "wciom.ru"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Russian Federation_GOV",
+      "series": "LEVADA",
+      "pollster": "Levada Public Opinion Research Center",
+      "last_marginal_date": "2019-10-15",
+      "why_not_requested": "dormant: last marginal 2019-10-15"
+    },
+    {
+      "country_key": "Russian Federation_Gov",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2016-12-15",
+      "why_not_requested": "dormant: last marginal 2016-12-15"
+    },
+    {
+      "country_key": "Russian Federation_Gov",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2004-04-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Russian Federation_Gov",
+      "series": "FOMGov",
+      "pollster": "FOM: Public Opinion Foundation -- Government",
+      "last_marginal_date": "2022-01-23",
+      "why_not_requested": "dormant: last marginal 2022-01-23"
+    },
+    {
+      "country_key": "Russian Federation_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-15",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Russian Federation_Gov",
+      "series": "LEVADA",
+      "pollster": "Levada Public Opinion Research Center",
+      "last_marginal_date": "2023-03-15",
+      "why_not_requested": "dormant: last marginal 2023-03-15"
+    },
+    {
+      "country_key": "Russian Federation_PM",
+      "series": "FOMPM",
+      "pollster": "FOM: Public Opinion Foundation -- Prime Minister",
+      "last_marginal_date": "2020-11-08",
+      "why_not_requested": "dormant: last marginal 2020-11-08"
+    },
+    {
+      "country_key": "Russian Federation_PM",
+      "series": "Levada/HSE",
+      "pollster": "Levada/HSE/VTsIOM United Database",
+      "last_marginal_date": "2023-03-15",
+      "why_not_requested": "dormant: last marginal 2023-03-15"
+    },
+    {
+      "country_key": "Russian Federation_PM",
+      "series": "VCIOMPMTRUST",
+      "pollster": "VCIOM Trust -- Prime Minister",
+      "last_marginal_date": "2020-11-08",
+      "why_not_requested": "dormant: last marginal 2020-11-08"
+    },
+    {
+      "country_key": "Russian Federation_Pres",
+      "series": "VCIOMPRESAPP",
+      "pollster": "Russian Center for Public Opinion Research (VICOM)",
+      "last_marginal_date": "2022-03-20",
+      "why_not_requested": "dormant: last marginal 2022-03-20"
+    }
+  ]
+}

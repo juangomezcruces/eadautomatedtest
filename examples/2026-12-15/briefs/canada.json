@@ -1,0 +1,845 @@
+{
+  "brief_version": 1,
+  "country": "Canada",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Canada": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Canada",
+      "series": "ABACUSIMPRESSIONPM",
+      "pollster": "Abacus Data Impressions of Prime Minister",
+      "office": "executive",
+      "question_type": "Impressions",
+      "question_wording": "Do you have a positive or negative impression of of Justin Trudeau?",
+      "method": null,
+      "search_from": "2026-02-11",
+      "last_marginal_date": "2026-02-10",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.036
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-29",
+          "date_precision": "day",
+          "sample_size": 2922,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://abacusdata.ca/abacus-data-poll-tight-race-continues-as-trumps-trade-talk-cancellation-adds-tension-ahead-of-budget/"
+        },
+        {
+          "date": "2025-11-06",
+          "date_precision": "day",
+          "sample_size": 1916,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "https://abacusdata.ca/abacus-data-poll-budget-lands-softly-as-political-deadlock-continues/"
+        },
+        {
+          "date": "2026-01-27",
+          "date_precision": "day",
+          "sample_size": 2498,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": 30.0,
+          "source": "https://abacusdata.ca/prime-minister-carney-approval-liberals-strengthen-ahead-conservative-convention/"
+        },
+        {
+          "date": "2026-02-10",
+          "date_precision": "day",
+          "sample_size": 1915,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "https://abacusdata.ca/new-abacus-poll-liberals-open-their-largest-lead-since-carney-became-leader-as-optimism-hits-multi-year-high/"
+        }
+      ],
+      "known_source_urls": [
+        "https://abacusdata.ca/new-abacus-poll-liberals-open-their-largest-lead-since-carney-became-leader-as-optimism-hits-multi-year-high/",
+        "https://abacusdata.ca/prime-minister-carney-approval-liberals-strengthen-ahead-conservative-convention/",
+        "https://abacusdata.ca/abacus-data-poll-budget-lands-softly-as-political-deadlock-continues/",
+        "https://abacusdata.ca/abacus-data-poll-tight-race-continues-as-trumps-trade-talk-cancellation-adds-tension-ahead-of-budget/",
+        "https://abacusdata.ca/abacus-data-poll-political-deadlock-persists-as-carney-navigates-trump-and-trade-pressure/"
+      ],
+      "known_source_domains": [
+        "abacusdata.ca"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "ABACUSJOBPM",
+      "pollster": "Abacus Data Approve Job of Gov led by PM",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Overall, do you approve of or disapprove of the job the federal government led by [PM] is doing?",
+      "method": null,
+      "search_from": "2026-02-27",
+      "last_marginal_date": "2026-02-26",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.958,
+        "share_with_neutral": 0.007
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-27",
+          "date_precision": "day",
+          "sample_size": 2498,
+          "positive": 54.0,
+          "neutral": null,
+          "negative": 31.0,
+          "source": "https://abacusdata.ca/prime-minister-carney-approval-liberals-strengthen-ahead-conservative-convention/"
+        },
+        {
+          "date": "2026-02-10",
+          "date_precision": "day",
+          "sample_size": 1915,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "https://abacusdata.ca/new-abacus-poll-liberals-open-their-largest-lead-since-carney-became-leader-as-optimism-hits-multi-year-high/"
+        },
+        {
+          "date": "2026-02-26",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 30.0,
+          "source": "https://abacusdata.ca/new-abacus-poll-liberal-lead-holds-after-floor-crossing-as-turnout-advantage-widens/"
+        },
+        {
+          "date": "2026-02-26",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 30.0,
+          "source": "https://abacusdata.ca/new-abacus-poll-liberal-lead-holds-after-floor-crossing-as-turnout-advantage-widens/"
+        }
+      ],
+      "known_source_urls": [
+        "https://abacusdata.ca/new-abacus-poll-liberal-lead-holds-after-floor-crossing-as-turnout-advantage-widens/",
+        "https://abacusdata.ca/new-abacus-poll-liberals-open-their-largest-lead-since-carney-became-leader-as-optimism-hits-multi-year-high/",
+        "https://abacusdata.ca/prime-minister-carney-approval-liberals-strengthen-ahead-conservative-convention/",
+        "https://abacusdata.ca/new-year-same-deadlock-liberals-and-conservatives-tied-as-trump-re-emerges-and-voters-stay-cautious/",
+        "https://abacusdata.ca/abacus-data-poll-federal-liberals-gain-a-bit-of-ground-post-budget-but-stalemate-holds/"
+      ],
+      "known_source_domains": [
+        "abacusdata.ca"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "ANGUSREID",
+      "pollster": "AngusReid (Prime Minister)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of [Name]?",
+      "method": null,
+      "search_from": "2026-01-27",
+      "last_marginal_date": "2026-01-26",
+      "typical_interval_days": 20.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.992,
+        "share_with_neutral": 0.107
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-09",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 41.0,
+          "source": "https://angusreid.org/carney-marker/"
+        },
+        {
+          "date": "2025-11-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://angusreid.org/carney-marker/"
+        },
+        {
+          "date": "2025-12-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 39.0,
+          "source": "https://angusreid.org/carney-marker/"
+        },
+        {
+          "date": "2026-01-26",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": 34.0,
+          "source": "https://angusreid.org/carney-marker/"
+        }
+      ],
+      "known_source_urls": [
+        "https://angusreid.org/carney-marker/",
+        "https://angusreid.org/wp-content/uploads/2025/09/2025.09.04_fed_carney_poli.pdf?utm_source=openai",
+        "https://angusreid.org/elbows-carney-approval-vote/",
+        "https://angusreid.org/federal-politics-poilievre-favourability-hits-lowest-point-of-his-leadership-carney-approval/?utm_source=openai",
+        "https://angusreid.org/trudeau-tracker/"
+      ],
+      "known_source_domains": [
+        "angusreid.org"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "CultMTL",
+      "pollster": "Mark Carney (Prime Minister)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the way in which the federal government led by Mark Carney is handling it's responsibility?",
+      "method": null,
+      "search_from": "2025-12-24",
+      "last_marginal_date": "2025-12-23",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-23",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 62.0,
+          "neutral": null,
+          "negative": 38.0,
+          "source": "https://cultmtl.com/2025/12/mark-carney-approval-rating-approve/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cultmtl.com/2025/12/mark-carney-approval-rating-approve/"
+      ],
+      "known_source_domains": [
+        "cultmtl.com"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "EKOSPM",
+      "pollster": "Ekos Research (Prime Minister)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the way [NAME] is handling his/her job?",
+      "method": null,
+      "search_from": "2026-01-15",
+      "last_marginal_date": "2026-01-14",
+      "typical_interval_days": 269.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.816
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-04",
+          "date_precision": "day",
+          "sample_size": 1529,
+          "positive": 68.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://www.ekospolitics.com/index.php/2025/06/june-2025-political-update/"
+        },
+        {
+          "date": "2025-09-12",
+          "date_precision": "day",
+          "sample_size": 1614,
+          "positive": 58.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://www.ekospolitics.com/index.php/2025/09/liberals-maintain-clear-leadership-position/"
+        },
+        {
+          "date": "2025-10-24",
+          "date_precision": "day",
+          "sample_size": 1199,
+          "positive": 59.0,
+          "neutral": null,
+          "negative": 41.0,
+          "source": "https://www.ekospolitics.com/index.php/2025/10/little-appetite-for-fall-election/"
+        },
+        {
+          "date": "2026-01-14",
+          "date_precision": "day",
+          "sample_size": 1012,
+          "positive": 61.0,
+          "neutral": null,
+          "negative": 39.0,
+          "source": "https://www.ekospolitics.com/index.php/2026/01/dread-deepens-to-record-high-as-canadians-rally-to-a-more-churchillian-carney/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ekospolitics.com/index.php/2026/01/dread-deepens-to-record-high-as-canadians-rally-to-a-more-churchillian-carney/",
+        "https://www.ekospolitics.com/index.php/2025/10/little-appetite-for-fall-election/",
+        "https://www.ekospolitics.com/index.php/2025/09/liberals-maintain-clear-leadership-position/",
+        "https://www.ekospolitics.com/index.php/2025/06/june-2025-political-update/",
+        "https://www.ekospolitics.com/index.php/2025/04/massive-gender-divide-underpins-tightened-race/"
+      ],
+      "known_source_domains": [
+        "cbc.ca",
+        "ekospolitics.com",
+        "huffingtonpost.ca"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "IPSOS",
+      "pollster": "IPSOS (Prime Minister)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of [NAME] performance as prime minister?",
+      "method": null,
+      "search_from": "2025-09-09",
+      "last_marginal_date": "2025-09-08",
+      "typical_interval_days": 53.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.914,
+        "share_with_neutral": 0.173
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-11-21",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.ipsos.com/en-ca/news-polls/approval-of-trudeau-government-hangs-in-balance-for-next-session-parliament"
+        },
+        {
+          "date": "2024-09-16",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 67.0,
+          "source": "https://www.ipsos.com/en-ca/approval-trudeaus-performance-just-33-canadians-call-parliament-focus-cost-living"
+        },
+        {
+          "date": "2025-03-20",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 30.0,
+          "source": "https://www.ipsos.com/en-ca/mark-carneys-liberals-seen-best-party-deal-trump-tariffs"
+        },
+        {
+          "date": "2025-09-08",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 58.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://www.ipsos.com/en-ca/six-ten-canadians-approve-liberal-governments-performance-under-pm-carney"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ipsos.com/en-ca/six-ten-canadians-approve-liberal-governments-performance-under-pm-carney",
+        "https://www.ipsos.com/en-ca/mark-carneys-liberals-seen-best-party-deal-trump-tariffs",
+        "https://www.ipsos.com/en-ca/approval-trudeaus-performance-just-33-canadians-call-parliament-focus-cost-living",
+        "https://www.ipsos.com/en-ca/news-polls/approval-of-trudeau-government-hangs-in-balance-for-next-session-parliament",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2021-09/Week%206%20Call%20Poll%20Factum_final.pdf"
+      ],
+      "known_source_domains": [
+        "ipsos.com",
+        "globalnews.ca"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "LEGER",
+      "pollster": "Leger (Prime Minister)",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "Are you satisfied or dissatisfied with the performance of the federal government headed by Paul Martin?",
+      "method": null,
+      "search_from": "2025-09-16",
+      "last_marginal_date": "2025-09-15",
+      "typical_interval_days": 33.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://leger360.com/wp-content/uploads/2025/08/National-Post-Report_August-3rd-Fed-Politics_EN.pdf"
+        },
+        {
+          "date": "2025-07-07",
+          "date_precision": "day",
+          "sample_size": 1617,
+          "positive": 55.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "https://leger360.com/wp-content/uploads/2025/08/National-Post-Report_August-3rd-Fed-Politics_EN.pdf"
+        },
+        {
+          "date": "2025-08-04",
+          "date_precision": "day",
+          "sample_size": 1617,
+          "positive": 54.0,
+          "neutral": null,
+          "negative": 34.0,
+          "source": "https://leger360.com/wp-content/uploads/2025/08/National-Post-Report_August-3rd-Fed-Politics_EN.pdf"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": 1562,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://leger360.com/wp-content/uploads/2025/10/Fed_Pol_September2025.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://leger360.com/wp-content/uploads/2025/10/Fed_Pol_September2025.pdf",
+        "https://leger360.com/wp-content/uploads/2025/08/National-Post-Report_August-3rd-Fed-Politics_EN.pdf",
+        "https://legermarketing.wpenginepowered.com/wp-content/uploads/2023/11/Legers-North-American-Tracker-October-31st-2023.pdf",
+        "https://2g2ckk18vixp3neolz4b6605-wpengine.netdna-ssl.com/wp-content/uploads/2021/09/Legers-North-American-Tracker-September-13th-2021-compressed.pdf",
+        "https://2g2ckk18vixp3neolz4b6605-wpengine.netdna-ssl.com/wp-content/uploads/2021/08/Legers-North-American-Tracker-August-30th-2021-compressed.pdf"
+      ],
+      "known_source_domains": [
+        "leger360.com",
+        "2g2ckk18vixp3neolz4b6605-wpengine.netdna-ssl.com",
+        "legermarketing.wpenginepowered.com"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "LIAISON",
+      "pollster": "Liaison Strategies",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the job [PM name] is doing as prime minister?",
+      "method": null,
+      "search_from": "2026-03-01",
+      "last_marginal_date": "2026-02-28",
+      "typical_interval_days": 6.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.185
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-02-07",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 62.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-02-14",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://storage.ghost.io/c/5a/2c/5a2c6702-fc8c-4232-bdc0-33fad8d71a80/content/files/2026/02/2026.02.016---Federal-Tracker.pdf?ref=press.liaisonstrategies.ca"
+        },
+        {
+          "date": "2026-02-23",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://press.liaisonstrategies.ca/federal-tracker-carneys-liberals-surge-to-12-point-lead-over-conservatives/?ref=liaison-strategies-newsletter"
+        },
+        {
+          "date": "2026-02-28",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 61.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://press.liaisonstrategies.ca/federal-tracker-carneys-liberals-surge-to-12-point-lead-over-conservatives/?ref=liaison-strategies-newsletter",
+        "https://storage.ghost.io/c/5a/2c/5a2c6702-fc8c-4232-bdc0-33fad8d71a80/content/files/2026/02/2026.02.016---Federal-Tracker.pdf?ref=press.liaisonstrategies.ca",
+        "https://storage.ghost.io/c/5a/2c/5a2c6702-fc8c-4232-bdc0-33fad8d71a80/content/files/2026/02/2026.02.02--Federal-Tracker.pdf?ref=press.liaisonstrategies.ca",
+        "https://press.liaisonstrategies.ca/federal-tracker-liberals-widen-lead-to-8-42-to-34/",
+        "https://storage.ghost.io/c/5a/2c/5a2c6702-fc8c-4232-bdc0-33fad8d71a80/content/files/2026/01/2026.01.26---Federal-Tracker.pdf?ref=press.liaisonstrategies.ca"
+      ],
+      "known_source_domains": [
+        "press.liaisonstrategies.ca",
+        "storage.ghost.io"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Leader Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.04
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 38.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.0,
+          "neutral": 12.0,
+          "negative": 39.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": 11.0,
+          "negative": 41.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 50.0,
+          "neutral": 12.0,
+          "negative": 38.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh9",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "RESEARCHCO",
+      "pollster": "Research Co.",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Approval of Prime Minister",
+      "method": null,
+      "search_from": "2025-07-03",
+      "last_marginal_date": "2025-07-02",
+      "typical_interval_days": 130.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-11-27",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://researchco.ca/wp-content/uploads/2023/11/Tables_Politics_CAN_30Nov2023.pdf"
+        },
+        {
+          "date": "2024-04-10",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://researchco.ca/wp-content/uploads/2024/04/Tables_Politics_CAN_16Apr2024.pdf"
+        },
+        {
+          "date": "2024-08-14",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 62.0,
+          "source": "https://researchco.ca/wp-content/uploads/2024/08/Tables_Politics_CAN_20Aug2024.pdf"
+        },
+        {
+          "date": "2025-07-02",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 61.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://researchco.ca/wp-content/uploads/2025/07/Tables_Politics_CAN_07Jul2025.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://researchco.ca/wp-content/uploads/2025/07/Tables_Politics_CAN_07Jul2025.pdf",
+        "https://researchco.ca/wp-content/uploads/2024/08/Tables_Politics_CAN_20Aug2024.pdf",
+        "https://researchco.ca/wp-content/uploads/2024/04/Tables_Politics_CAN_16Apr2024.pdf",
+        "https://researchco.ca/wp-content/uploads/2023/11/Tables_Politics_CAN_30Nov2023.pdf",
+        "https://researchco.ca/wp-content/uploads/2023/09/Tables_Politics_CAN_07Sep2023.pdf"
+      ],
+      "known_source_domains": [
+        "researchco.ca"
+      ]
+    },
+    {
+      "country_key": "Canada",
+      "series": "SparkInsights",
+      "pollster": "Mark Carney (Prime Minister)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Carney Approval Rate || Assessments of Carney Government on Cost of Living || Assessments of Carney Government on Improving Economy || Assessments of Carney Government on Fighting Crime || Assessments of Carney Government on Affordable Housing",
+      "method": null,
+      "search_from": "2026-01-19",
+      "last_marginal_date": "2026-01-18",
+      "typical_interval_days": 215.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.667
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-18",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 16.0,
+          "neutral": 41.0,
+          "negative": 43.0,
+          "source": "https://bruce728.substack.com/p/approval-of-carney-government-rises"
+        },
+        {
+          "date": "2026-01-18",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 27.0,
+          "neutral": 44.0,
+          "negative": 29.0,
+          "source": "https://bruce728.substack.com/p/approval-of-carney-government-rises"
+        },
+        {
+          "date": "2026-01-18",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 16.0,
+          "neutral": 49.0,
+          "negative": 35.0,
+          "source": "https://bruce728.substack.com/p/approval-of-carney-government-rises"
+        },
+        {
+          "date": "2026-01-18",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 14.0,
+          "neutral": 43.0,
+          "negative": 43.0,
+          "source": "https://bruce728.substack.com/p/approval-of-carney-government-rises"
+        }
+      ],
+      "known_source_urls": [
+        "https://bruce728.substack.com/p/approval-of-carney-government-rises",
+        "https://bruce728.substack.com/p/carney-approval-level-hits-67"
+      ],
+      "known_source_domains": [
+        "bruce728.substack.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Canada",
+      "series": "ANGUSREIDFAV",
+      "pollster": "AngusReid Favourability (Prime Minister)",
+      "last_marginal_date": "2024-04-15",
+      "why_not_requested": "dormant: last marginal 2024-04-15"
+    },
+    {
+      "country_key": "Canada",
+      "series": "ANGUSREIDGOV",
+      "pollster": "AngusReid (Govt)",
+      "last_marginal_date": "1995-09-01",
+      "why_not_requested": "dormant: last marginal 1995-09-01"
+    },
+    {
+      "country_key": "Canada",
+      "series": "CAMPAIGNRESEARCHPM",
+      "pollster": "Campaign Research (Prime Minister)",
+      "last_marginal_date": "2019-10-10",
+      "why_not_requested": "dormant: last marginal 2019-10-10"
+    },
+    {
+      "country_key": "Canada",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2019-11-21",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Canada",
+      "series": "CanadianElectionStudy",
+      "pollster": "Canadian Election Study (Prime Minister)",
+      "last_marginal_date": "1972-09-15",
+      "why_not_requested": "dormant: last marginal 1972-09-15"
+    },
+    {
+      "country_key": "Canada",
+      "series": "DecimaGOV",
+      "pollster": "Decima (Government)",
+      "last_marginal_date": "1995-03-15",
+      "why_not_requested": "dormant: last marginal 1995-03-15"
+    },
+    {
+      "country_key": "Canada",
+      "series": "EnvironicsGOV",
+      "pollster": "Environics (Government)",
+      "last_marginal_date": "2009-09-15",
+      "why_not_requested": "dormant: last marginal 2009-09-15"
+    },
+    {
+      "country_key": "Canada",
+      "series": "EnvironicsPM",
+      "pollster": "Environics (Prime Minister)",
+      "last_marginal_date": "2009-03-15",
+      "why_not_requested": "dormant: last marginal 2009-03-15"
+    },
+    {
+      "country_key": "Canada",
+      "series": "FORUMPM",
+      "pollster": "Forum Research (Prime Minister)",
+      "last_marginal_date": "2019-10-16",
+      "why_not_requested": "dormant: last marginal 2019-10-16"
+    },
+    {
+      "country_key": "Canada",
+      "series": "GALLUPCANADA",
+      "pollster": "Gallup Canada",
+      "last_marginal_date": "2000-12-15",
+      "why_not_requested": "dormant: last marginal 2000-12-15"
+    },
+    {
+      "country_key": "Canada",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-30",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Canada",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-06-20",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Canada",
+      "series": "INSIGHTSWESTPM",
+      "pollster": "Insights West (Prime Minister)",
+      "last_marginal_date": "2017-10-26",
+      "why_not_requested": "dormant: last marginal 2017-10-26"
+    },
+    {
+      "country_key": "Canada",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Job)",
+      "last_marginal_date": "2025-08-08",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Canada",
+      "series": "MAINSTREETPM",
+      "pollster": "Mainstreet Research (Prime Minister)",
+      "last_marginal_date": "2017-08-31",
+      "why_not_requested": "dormant: last marginal 2017-08-31"
+    },
+    {
+      "country_key": "Canada",
+      "series": "NANOS",
+      "pollster": "Nanos Research",
+      "last_marginal_date": "2017-06-15",
+      "why_not_requested": "dormant: last marginal 2017-06-15"
+    },
+    {
+      "country_key": "Canada",
+      "series": "SESSUN",
+      "pollster": "SES-Sun Media",
+      "last_marginal_date": "2005-02-02",
+      "why_not_requested": "dormant: last marginal 2005-02-02"
+    },
+    {
+      "country_key": "Canada",
+      "series": "STRATCOUN",
+      "pollster": "Strategic Council",
+      "last_marginal_date": "2006-09-17",
+      "why_not_requested": "dormant: last marginal 2006-09-17"
+    },
+    {
+      "country_key": "Canada",
+      "series": "ZOGBY",
+      "pollster": "Zogby (Prime Minister)",
+      "last_marginal_date": "2005-05-15",
+      "why_not_requested": "dormant: last marginal 2005-05-15"
+    }
+  ]
+}

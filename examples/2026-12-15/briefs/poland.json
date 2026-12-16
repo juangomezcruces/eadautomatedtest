@@ -1,0 +1,490 @@
+{
+  "brief_version": 1,
+  "country": "Poland",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Poland_PM": "Prime Minister (head of government)",
+    "Poland_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PMSAT",
+      "pollster": "CBOS Public Opinion Research Center - PM Satisfaction",
+      "office": "prime_minister",
+      "question_type": "Satisfaction",
+      "question_wording": "Czy jest Pan(i) zadowolony(a) z tego, że na czele rządu stoi Hanna Suchocka? Zdecydowanie tak + Raczej tak; Raczej nie + Zdecydowanie nie; Trudno powiedzieć",
+      "method": null,
+      "search_from": "2026-02-17",
+      "last_marginal_date": "2026-02-16",
+      "typical_interval_days": 36.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.849
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-10-11",
+          "date_precision": "day",
+          "sample_size": 1110,
+          "positive": 36.0,
+          "neutral": 11.0,
+          "negative": 53.0,
+          "source": "https://www.cbos.pl/SPISKOM.POL/2024/K_016_24.PDF | https://www.cbos.pl/SPISKOM.POL/2023/K_133_23.PDF"
+        },
+        {
+          "date": "2024-02-18",
+          "date_precision": "day",
+          "sample_size": 994,
+          "positive": 43.0,
+          "neutral": 10.0,
+          "negative": 47.0,
+          "source": "https://www.cbos.pl/SPISKOM.POL/2024/K_016_24.PDF"
+        },
+        {
+          "date": "2025-07-13",
+          "date_precision": "day",
+          "sample_size": 970,
+          "positive": 31.0,
+          "neutral": 10.0,
+          "negative": 59.0,
+          "source": "https://www.cbos.pl/SPISKOM.POL/2025/K_071_25.PDF"
+        },
+        {
+          "date": "2026-02-16",
+          "date_precision": "day",
+          "sample_size": 967,
+          "positive": 35.0,
+          "neutral": 12.0,
+          "negative": 54.0,
+          "source": "https://www.cbos.pl/SPISKOM.POL/2026/K_021_26.PDF"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cbos.pl/SPISKOM.POL/2026/K_021_26.PDF",
+        "https://www.cbos.pl/SPISKOM.POL/2025/K_071_25.PDF",
+        "https://www.cbos.pl/SPISKOM.POL/2024/K_016_24.PDF",
+        "https://www.cbos.pl/SPISKOM.POL/2024/K_016_24.PDF | https://www.cbos.pl/SPISKOM.POL/2023/K_133_23.PDF",
+        "https://www.cbos.pl/SPISKOM.POL/2024/K_016_24.PDF | https://www.cbos.pl/SPISKOM.POL/2023/K_013_23.PDF"
+      ],
+      "known_source_domains": [
+        "rds.icm.edu.pl",
+        "cbos.pl"
+      ]
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PM_TuskSatisfaction",
+      "pollster": "CBOS_PM_TuskSatisfaction",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": 13.0,
+          "negative": 51.0,
+          "source": "CBOS November government report, Table 7"
+        },
+        {
+          "date": "2026-09-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": 11.0,
+          "negative": 55.0,
+          "source": "CBOS November government report, Table 7"
+        },
+        {
+          "date": "2026-10-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": 13.0,
+          "negative": 54.0,
+          "source": "CBOS November government report, Table 7"
+        },
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": 963,
+          "positive": 31.0,
+          "neutral": 11.0,
+          "negative": 57.0,
+          "source": "CBOS November government report, Table 7"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "MorningConsult",
+      "pollster": "MorningConsult",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-16",
+      "last_marginal_date": "2026-01-15",
+      "typical_interval_days": 29.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.169
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-17",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 38.0,
+          "neutral": 12.0,
+          "negative": 50.0,
+          "source": "https://archive.ph/0b9Jg"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://morningconsult.com/global-leader-approval/"
+        }
+      ],
+      "known_source_urls": [
+        "https://morningconsult.com/global-leader-approval/",
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh14"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "CBOS_PRESGOVSUPP",
+      "pollster": "CBOS Public Opinion Research Center - Support Govt of Pres",
+      "office": "president",
+      "question_type": "Support",
+      "question_wording": "Stosunek do rządu [PRES NAME]? Zwolennicy=Supporters, Przeciwnicy=Opponents, Obojętni=Indifferent",
+      "method": null,
+      "search_from": "2025-02-16",
+      "last_marginal_date": "2025-02-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 34.0,
+          "neutral": 24.0,
+          "negative": 40.0,
+          "source": "https://x.com/CBOS_Info/status/1896581804678840739"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 32.0,
+          "neutral": 24.0,
+          "negative": 40.0,
+          "source": "https://x.com/CBOS_Info/status/1896581804678840740"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 31.0,
+          "neutral": 23.0,
+          "negative": 43.0,
+          "source": "https://x.com/CBOS_Info/status/1896581804678840741"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": 21.0,
+          "negative": 39.0,
+          "source": "https://x.com/CBOS_Info/status/1896581804678840742"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/CBOS_Info/status/1896581804678840742",
+        "https://x.com/CBOS_Info/status/1896581804678840741",
+        "https://x.com/CBOS_Info/status/1896581804678840740",
+        "https://x.com/CBOS_Info/status/1896581804678840739",
+        "https://x.com/CBOS_Info/status/1896581804678840738"
+      ],
+      "known_source_domains": [
+        "cbos.pl",
+        "x.com"
+      ]
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "IBRIS_PRES",
+      "pollster": "Ibris - Presidential Activities",
+      "office": "president",
+      "question_type": "Work Approval",
+      "question_wording": "Jak ocenia pani dzialalnosc prezydenta Duda? Zdecydowanie dobrze; Raczej dobrze; Raczej źle; Zdecydowanie źle; Trudno powiedzieć",
+      "method": null,
+      "search_from": "2025-03-23",
+      "last_marginal_date": "2025-03-22",
+      "typical_interval_days": 67.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-07-24",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 40.3,
+          "neutral": 10.5,
+          "negative": 49.1,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Polish_parliamentary_election"
+        },
+        {
+          "date": "2024-08-15",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 41.0,
+          "neutral": 10.4,
+          "negative": 48.6,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Polish_parliamentary_election"
+        },
+        {
+          "date": "2024-09-27",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 44.1,
+          "neutral": 16.6,
+          "negative": 39.3,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Polish_parliamentary_election"
+        },
+        {
+          "date": "2025-03-22",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 36.0,
+          "neutral": 8.0,
+          "negative": 55.6,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Polish_parliamentary_election"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Polish_parliamentary_election",
+        "https://www.pap.pl/aktualnosci/news%2C1099980%2Cpolacy-dobrze-oceniaja-dzialania-prezydenta-i-premiera-w-zwiazku-z",
+        "https://www.rp.pl/polityka/art19123571-ponad-jedna-trzecia-badanych-zdecydowanie-zle-ocenia-prace-prezydenta",
+        "https://ibris.pl/sondaz/",
+        "https://www.ibris.pl/Wyniki_badan_IBRiS"
+      ],
+      "known_source_domains": [
+        "ibris.pl",
+        "en.wikipedia.org",
+        "rp.pl",
+        "pap.pl"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Poland",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2023-10-29",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Poland_Gov",
+      "series": "CBOS_GOV",
+      "pollster": "CBOS_GOV",
+      "last_marginal_date": "2021-12-15",
+      "why_not_requested": "dormant: last marginal 2021-12-15"
+    },
+    {
+      "country_key": "Poland_Gov",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2007-11-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Poland_Gov",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-22",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Poland_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-10-27",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Poland_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-10-27",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Poland_Gov",
+      "series": "TNS_Kantar",
+      "pollster": "TNS_Kantar",
+      "last_marginal_date": "2020-12-09",
+      "why_not_requested": "dormant: last marginal 2020-12-09"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PM",
+      "pollster": "CBOS Public Opinion Research Center - PM Evaluation",
+      "last_marginal_date": "2020-12-10",
+      "why_not_requested": "dormant: last marginal 2020-12-10"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PMAPP",
+      "pollster": "CBOS_PMAPP",
+      "last_marginal_date": "2023-01-15",
+      "why_not_requested": "dormant: last marginal 2023-01-15"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PMFAV",
+      "pollster": "CBOS Public Opinion Research Center - PM Favorability",
+      "last_marginal_date": "1990-12-15",
+      "why_not_requested": "dormant: last marginal 1990-12-15"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PMPUB",
+      "pollster": "CBOS Public Opinion Research Center - PM Act in Public Interest",
+      "last_marginal_date": "1990-11-15",
+      "why_not_requested": "dormant: last marginal 1990-11-15"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PMRETRO",
+      "pollster": "CBOS Public Opinion Research Center - PM Activities in Office",
+      "last_marginal_date": "2021-12-15",
+      "why_not_requested": "dormant: last marginal 2021-12-15"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "CBOS_PMSERVE",
+      "pollster": "CBOS Public Opinion Research Center - PM Serve Society",
+      "last_marginal_date": "1991-10-13",
+      "why_not_requested": "dormant: last marginal 1991-10-13"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "IBRIS_PM",
+      "pollster": "Instytutu Badań Społecznych i Rynkowych - IBRiS Prime Minister (Work)",
+      "last_marginal_date": "2022-03-01",
+      "why_not_requested": "dormant: last marginal 2022-03-01"
+    },
+    {
+      "country_key": "Poland_PM",
+      "series": "TNS_Kantar",
+      "pollster": "TNS Kantar Market Research Gov",
+      "last_marginal_date": "2020-11-12",
+      "why_not_requested": "dormant: last marginal 2020-11-12"
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "CBOS_PMRETRO",
+      "pollster": "CBOS_PMRETRO",
+      "last_marginal_date": "2021-12-15",
+      "why_not_requested": "dormant: last marginal 2021-12-15"
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "CBOS_PRESAPP",
+      "pollster": "CBOS Public Opinion Research Center - Pres Approval",
+      "last_marginal_date": "2023-01-15",
+      "why_not_requested": "dormant: last marginal 2023-01-15"
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "CBOS_PRESPUB",
+      "pollster": "CBOS Public Opinion Research Center - Pres Act in Public Interest",
+      "last_marginal_date": "1995-01-15",
+      "why_not_requested": "dormant: last marginal 1995-01-15"
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2014-08-15",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "TNS_KANTAR",
+      "pollster": "TNS Kantar Market Research Pres",
+      "last_marginal_date": "2024-09-05",
+      "why_not_requested": "dormant: last marginal 2024-09-05"
+    },
+    {
+      "country_key": "Poland_Pres",
+      "series": "TNS_Kantar",
+      "pollster": "TNS Kantar Market Research Pres",
+      "last_marginal_date": "2024-07-25",
+      "why_not_requested": "dormant: last marginal 2024-07-25"
+    }
+  ]
+}

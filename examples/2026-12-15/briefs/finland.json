@@ -1,0 +1,266 @@
+{
+  "brief_version": 1,
+  "country": "Finland",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Finland_GOV": "The national government / cabinet",
+    "Finland_PM": "Prime Minister (head of government)",
+    "Finland_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Finland_GOV",
+      "series": "VKTPHG_Gov",
+      "pollster": "Verian/Kantar TNSPublic/HS-Gallup",
+      "office": "government",
+      "question_type": "Approval",
+      "question_wording": "Mielipiteet hallituksen onnistumisesta tehtävissään: erittäin hyvä, melko hyvä, ei hyvä eikä huono, melko huono, erittäin huono, ei osaa sanoa. Opinions about government's success in its duties: very good, quite good, neither good nor bad, quite bad, very bad, cannot say.",
+      "method": null,
+      "search_from": "2025-12-16",
+      "last_marginal_date": "2025-12-15",
+      "typical_interval_days": 183.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.767,
+        "share_with_neutral": 0.047
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 26.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011317617.html"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 1017,
+          "positive": 26.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011317617.html"
+        },
+        {
+          "date": "2025-10-15",
+          "date_precision": "day",
+          "sample_size": 1300,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 66.0,
+          "source": "https://yle.fi/a/74-20189603"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 23.0,
+          "neutral": 24.0,
+          "negative": 49.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011709696.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.hs.fi/politiikka/art-2000011709696.html",
+        "https://yle.fi/a/74-20189603",
+        "https://www.hs.fi/politiikka/art-2000011317617.html",
+        "https://www.hs.fi/politiikka/art-2000010532072.html",
+        "https://www.hs.fi/politiikka/art-2000009287274.html"
+      ],
+      "known_source_domains": [
+        "hs.fi",
+        "yle.fi"
+      ]
+    },
+    {
+      "country_key": "Finland_PM",
+      "series": "VKTPHG_PM",
+      "pollster": "Verian/Kantar TNSPublic/HS-Gallup",
+      "office": "prime_minister",
+      "question_type": "Approval",
+      "question_wording": "Mielipiteet pääministeri [nimi] onnistumisesta tehtävissään / \"Minkä arvosanan annat pääministeri [nimi] onnistumisesta tehtävissään?\": erittäin hyvä, melko hyvä, ei hyvä eika huono, melko huono, erittäin huono, ei osaa sanoa. Opinions about [prime minister's name] success in his/her duties: \"What grade would you give to [prime minister's name] for his/her performance in office?\": very good, quite good, neither good nor bad, quite bad, very bad, cannot say.",
+      "method": null,
+      "search_from": "2025-06-16",
+      "last_marginal_date": "2025-06-15",
+      "typical_interval_days": 183.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "https://www.hs.fi/politiikka/art-2000010932569.html"
+        },
+        {
+          "date": "2024-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://www.hs.fi/politiikka/art-2000010932569.html"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": 1034,
+          "positive": 25.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.hs.fi/politiikka/art-2000010932569.html"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 1017,
+          "positive": 24.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011317617.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.hs.fi/politiikka/art-2000011317617.html",
+        "https://www.hs.fi/politiikka/art-2000010932569.html"
+      ],
+      "known_source_domains": [
+        "hs.fi"
+      ]
+    },
+    {
+      "country_key": "Finland_Pres",
+      "series": "VKTPHG_Pres",
+      "pollster": "Verian/Kantar TNSPublic/HS-Gallup",
+      "office": "president",
+      "question_type": "Approval",
+      "question_wording": "Mielipiteet presidentti [nimi] onnistumisesta tehtävissään / \"Minkä arvosanan annat tasavallan presidentti [nimi] onnistumisesta tehtävissään?\": erittäin hyvä, melko hyvä, ei hyvä eika huono, melko huono, erittäin huono, ei osaa sanoa. Opinions about [president's name] success in his/her duties: \"What grade would you give to [president's name] for his/her performance in office?\": very good, quite good, neither good nor bad, quite bad, very bad, cannot say.",
+      "method": null,
+      "search_from": "2025-04-16",
+      "last_marginal_date": "2025-04-15",
+      "typical_interval_days": 183.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.723,
+        "share_with_neutral": 0.362
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-04-15",
+          "date_precision": "day",
+          "sample_size": 1042,
+          "positive": 76.0,
+          "neutral": null,
+          "negative": 7.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011197583.html"
+        },
+        {
+          "date": "2024-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": 9.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011197583.html"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 68.0,
+          "neutral": null,
+          "negative": 10.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011197583.html"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 76.0,
+          "neutral": 17.0,
+          "negative": 7.0,
+          "source": "https://www.hs.fi/politiikka/art-2000011197583.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.hs.fi/politiikka/art-2000011197583.html",
+        "https://www.hs.fi/politiikka/art-2000008721136.html",
+        "https://www.hs.fi/politiikka/art-2000007702759.html",
+        "https://www.hs.fi/politiikka/art-2000006230636.html",
+        "https://www.hs.fi"
+      ],
+      "known_source_domains": [
+        "hs.fi"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Finland_GOV",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2011-05-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Finland_GOV",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-25",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Finland_GOV",
+      "series": "ESS",
+      "pollster": "ESS",
+      "last_marginal_date": "2002-12-09",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Finland_GOV",
+      "series": "EVA_Gov",
+      "pollster": "Finnish Business and Policy Forum EVA",
+      "last_marginal_date": "2024-10-15",
+      "why_not_requested": "dormant: last marginal 2024-10-15"
+    },
+    {
+      "country_key": "Finland_GOV",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-05",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Finland_GOV",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-06-05",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Finland_GOV",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "last_marginal_date": "2020-08-21",
+      "why_not_requested": "dormant: last marginal 2020-08-21"
+    },
+    {
+      "country_key": "Finland_Pres",
+      "series": "EVA_Pres",
+      "pollster": "Finnish Business and Policy Forum EVA",
+      "last_marginal_date": "2024-10-15",
+      "why_not_requested": "dormant: last marginal 2024-10-15"
+    }
+  ]
+}

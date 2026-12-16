@@ -1,0 +1,186 @@
+{
+  "brief_version": 1,
+  "country": "Serbia",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Serbia": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)",
+    "Serbia_Gov": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "Serbia",
+      "series": "crta_presidential_performance",
+      "pollster": "crta_presidential_performance",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-28",
+      "last_marginal_date": "2025-09-27",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-27",
+          "date_precision": "day",
+          "sample_size": 2020,
+          "positive": 35.0,
+          "neutral": 16.0,
+          "negative": 46.0,
+          "source": "https://crta.rs/wp-content/uploads/2025/10/MI-septembar-2025-ENG-verzija.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://crta.rs/wp-content/uploads/2025/10/MI-septembar-2025-ENG-verzija.pdf"
+      ],
+      "known_source_domains": [
+        "crta.rs"
+      ]
+    },
+    {
+      "country_key": "Serbia",
+      "series": "geostrategy_presidential_approval",
+      "pollster": "geostrategy_presidential_approval",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-18",
+      "last_marginal_date": "2025-09-17",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-17",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "https://geostrategy.com/research/governance-on-trial-corruption-and-public-distrust-in-serbia/"
+        }
+      ],
+      "known_source_urls": [
+        "https://geostrategy.com/research/governance-on-trial-corruption-and-public-distrust-in-serbia/"
+      ],
+      "known_source_domains": [
+        "geostrategy.com"
+      ]
+    },
+    {
+      "country_key": "Serbia_Gov",
+      "series": "IRI-Performance",
+      "pollster": "International Republican Institute",
+      "office": "government",
+      "question_type": "Approval",
+      "question_wording": "How would you rate the performance of the national government?",
+      "method": null,
+      "search_from": "2025-06-06",
+      "last_marginal_date": "2025-06-05",
+      "typical_interval_days": 465.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-02-26",
+          "date_precision": "day",
+          "sample_size": 1238,
+          "positive": 56.0,
+          "neutral": null,
+          "negative": 40.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-05",
+          "date_precision": "day",
+          "sample_size": 1216,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Serbia",
+      "series": "FAKTORPLUS",
+      "pollster": "HOGFAKTORPLUS",
+      "last_marginal_date": "2020-12-23",
+      "why_not_requested": "dormant: last marginal 2020-12-23"
+    },
+    {
+      "country_key": "Serbia",
+      "series": "IPSOS",
+      "pollster": "IPSOSHOGOPI",
+      "last_marginal_date": "2016-07-27",
+      "why_not_requested": "dormant: last marginal 2016-07-27"
+    },
+    {
+      "country_key": "Serbia",
+      "series": "NSPMIMAHOG",
+      "pollster": "NSPMIMAHOG",
+      "last_marginal_date": "2009-05-20",
+      "why_not_requested": "dormant: last marginal 2009-05-20"
+    },
+    {
+      "country_key": "Serbia",
+      "series": "iri_favorability",
+      "pollster": "iri_favorability",
+      "last_marginal_date": "2024-03-05",
+      "why_not_requested": "dormant: last marginal 2024-03-05"
+    },
+    {
+      "country_key": "Serbia_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-03",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Serbia_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-03",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Serbia_PM",
+      "series": "IRI_Trust",
+      "pollster": "International Republican Institute PM Office Trust",
+      "last_marginal_date": "2022-02-15",
+      "why_not_requested": "dormant: last marginal 2022-02-15"
+    },
+    {
+      "country_key": "Serbia_Pres",
+      "series": "FAKTORPLUSSAT",
+      "pollster": "FAKTORPLUSSAT",
+      "last_marginal_date": "2014-09-06",
+      "why_not_requested": "dormant: last marginal 2014-09-06"
+    },
+    {
+      "country_key": "Serbia_Pres",
+      "series": "IRI_Trust",
+      "pollster": "International Republican Institute Pres Office Trust",
+      "last_marginal_date": "2022-02-15",
+      "why_not_requested": "dormant: last marginal 2022-02-15"
+    }
+  ]
+}

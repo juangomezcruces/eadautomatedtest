@@ -1,0 +1,1309 @@
+{
+  "brief_version": 1,
+  "country": "Colombia",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Colombia": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Colombia",
+      "series": "ATLASINTEL_COND",
+      "pollster": "Atlas Intel - Semana (Conduciendo)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "¿Usted aprueba o desaprueba la forma en que [PRESIDENT] está conduciendo el Gobierno de Colombia?",
+      "method": null,
+      "search_from": "2026-06-02",
+      "last_marginal_date": "2026-06-01",
+      "typical_interval_days": 53.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-08",
+          "date_precision": "day",
+          "sample_size": 4520,
+          "positive": 35.7,
+          "neutral": null,
+          "negative": 53.5,
+          "source": "https://cdn.atlasintel.org/0db0d793-a785-422f-b641-928194a64de7.pdf?_gl=1*18y0ow7*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzkxOTckajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-03-12",
+          "date_precision": "day",
+          "sample_size": 4291,
+          "positive": 37.5,
+          "neutral": null,
+          "negative": 57.3,
+          "source": "https://cdn.atlasintel.org/d090f4b9-eef3-4ddb-935f-f05fb12b178b.pdf?_gl=1*vs5n4r*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzg1NDgkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-04-09",
+          "date_precision": "day",
+          "sample_size": 3617,
+          "positive": 40.5,
+          "neutral": null,
+          "negative": 57.2,
+          "source": "https://cdn.atlasintel.org/a2014023-cd52-4060-ad19-cacb236e1733.pdf?_gl=1*wgtr8f*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzgzMjgkajE1JGwwJGgw"
+        },
+        {
+          "date": "2026-06-01",
+          "date_precision": "day",
+          "sample_size": 2030,
+          "positive": 42.7,
+          "neutral": null,
+          "negative": 53.2,
+          "source": ""
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/a2014023-cd52-4060-ad19-cacb236e1733.pdf?_gl=1*wgtr8f*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzgzMjgkajE1JGwwJGgw",
+        "https://cdn.atlasintel.org/d090f4b9-eef3-4ddb-935f-f05fb12b178b.pdf?_gl=1*vs5n4r*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzg1NDgkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/0db0d793-a785-422f-b641-928194a64de7.pdf?_gl=1*18y0ow7*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzkxOTckajYwJGwwJGgw"
+      ],
+      "known_source_domains": [
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "ATLASINTEL_GOV",
+      "pollster": "Instituto Atlas Político (Imagen)",
+      "office": "executive",
+      "question_type": "Evaluation",
+      "question_wording": "¿Cual es tu evaluación del gobierno de [NAME]? Excelente/Bueno, Regular, Malo/Muy Malo",
+      "method": null,
+      "search_from": "2026-04-10",
+      "last_marginal_date": "2026-04-09",
+      "typical_interval_days": 26.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 5695,
+          "positive": 36.5,
+          "neutral": 17.2,
+          "negative": 46.3,
+          "source": "https://cdn.atlasintel.org/e32d96eb-b63a-43c0-bebb-4e4e86f514e4.pdf?_gl=1*1kp3jpx*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzMyODMkbzUkZzAkdDE3NzYwMzMyODMkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-03-12",
+          "date_precision": "day",
+          "sample_size": 4291,
+          "positive": 33.7,
+          "neutral": 21.1,
+          "negative": 45.3,
+          "source": "https://cdn.atlasintel.org/d090f4b9-eef3-4ddb-935f-f05fb12b178b.pdf?_gl=1*vs5n4r*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzg1NDgkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-03-24",
+          "date_precision": "day",
+          "sample_size": 6277,
+          "positive": 35.4,
+          "neutral": 16.8,
+          "negative": 47.8,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-04-09",
+          "date_precision": "day",
+          "sample_size": 3617,
+          "positive": 36.0,
+          "neutral": 15.2,
+          "negative": 48.8,
+          "source": "https://cdn.atlasintel.org/a2014023-cd52-4060-ad19-cacb236e1733.pdf?_gl=1*wgtr8f*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzgzMjgkajE1JGwwJGgw"
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/a2014023-cd52-4060-ad19-cacb236e1733.pdf?_gl=1*wgtr8f*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzgzMjgkajE1JGwwJGgw",
+        "https://cdn.atlasintel.org/d090f4b9-eef3-4ddb-935f-f05fb12b178b.pdf?_gl=1*vs5n4r*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzg1NDgkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/e32d96eb-b63a-43c0-bebb-4e4e86f514e4.pdf?_gl=1*1kp3jpx*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzMyODMkbzUkZzAkdDE3NzYwMzMyODMkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/0db0d793-a785-422f-b641-928194a64de7.pdf?_gl=1*18v7ssx*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzYyMzUkbzYkZzEkdDE3NzYwMzkxOTckajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/1589cd95-06ea-4cad-9be6-2b871bd4aea3.pdf?_gl=1*n5g7q4*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMjk1NTIkbzQkZzAkdDE3NzYwMjk1NTIkajYwJGwwJGgw"
+      ],
+      "known_source_domains": [
+        "cdn.atlasintel.org",
+        "atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "ATLASINTEL_IMG",
+      "pollster": "Instituto Atlas Político (Evaluacion)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen positiva o negativa de los siguientes políticos?",
+      "method": null,
+      "search_from": "2026-03-25",
+      "last_marginal_date": "2026-03-24",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://cdn.atlasintel.org/1589cd95-06ea-4cad-9be6-2b871bd4aea3.pdf?_gl=1*n5g7q4*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMjk1NTIkbzQkZzAkdDE3NzYwMjk1NTIkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-02-19",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://cdn.atlasintel.org/e32d96eb-b63a-43c0-bebb-4e4e86f514e4.pdf"
+        },
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 5695,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://cdn.atlasintel.org/e32d96eb-b63a-43c0-bebb-4e4e86f514e4.pdf?_gl=1*y4al3i*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzMyODMkbzUkZzAkdDE3NzYwMzMyODMkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-03-24",
+          "date_precision": "day",
+          "sample_size": 6277,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/e32d96eb-b63a-43c0-bebb-4e4e86f514e4.pdf?_gl=1*y4al3i*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMzMyODMkbzUkZzAkdDE3NzYwMzMyODMkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/e32d96eb-b63a-43c0-bebb-4e4e86f514e4.pdf",
+        "https://cdn.atlasintel.org/1589cd95-06ea-4cad-9be6-2b871bd4aea3.pdf?_gl=1*n5g7q4*_ga*NzgxNjUzNjcxLjE3NzYwMTY2Njk.*_ga_W78QD5CNP1*czE3NzYwMjk1NTIkbzQkZzAkdDE3NzYwMjk1NTIkajYwJGwwJGgw",
+        "https://www.scribd.com/document/978772375/Encuesta-Atlas-Semana-010826-7#from_embed",
+        "https://archive.ph/20251202105047/https://www.bloomberg.com/news/articles/2025-12-02/petro-s-approval-ebbs-even-as-colombia-economy-gains-steam"
+      ],
+      "known_source_domains": [
+        "cdn.atlasintel.org",
+        "atlasintel.org",
+        "archive.ph",
+        "scribd.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2026-11-10",
+      "last_marginal_date": "2026-11-09",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.963,
+        "share_with_neutral": 0.148
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-10",
+          "date_precision": "day",
+          "sample_size": 4012,
+          "positive": 52.4,
+          "neutral": 5.4,
+          "negative": 42.2,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-11",
+          "date_precision": "day",
+          "sample_size": 4009,
+          "positive": 53.6,
+          "neutral": 4.8,
+          "negative": 41.6,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-10-08",
+          "date_precision": "day",
+          "sample_size": 3019,
+          "positive": 49.7,
+          "neutral": 3.3,
+          "negative": 47.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-11-09",
+          "date_precision": "day",
+          "sample_size": 2996,
+          "positive": 46.9,
+          "neutral": 1.4,
+          "negative": 51.7,
+          "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/diciembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/noviembre-2025-ranking-presidentes-de-sudamerica/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "cbglobaldata.com",
+        "semana.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CIFRASYCONCEPTOS_IMG",
+      "pollster": "Cifras y Conceptos (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Tiene usted una imagen favorable o desfavorable de las siguientes personas?",
+      "method": null,
+      "search_from": "2025-11-05",
+      "last_marginal_date": "2025-11-04",
+      "typical_interval_days": 100.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.943,
+        "share_with_neutral": 0.094
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-13",
+          "date_precision": "day",
+          "sample_size": 1607,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://cnegovco.sharepoint.com/Documentos/Forms/AllItems.aspx?id=%2FDocumentos%2F2024%2FEncuestas%2FKEVIN%2F3908%2F3908%2Epdf&parent=%2FDocumentos%2F2024%2FEncuestas%2FKEVIN%2F3908&p=true&ga=1"
+        },
+        {
+          "date": "2024-11-19",
+          "date_precision": "day",
+          "sample_size": 1618,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.cifrasyconceptos.com/wp-content/uploads/2025/01/Presentacion-resultados-Polimetrica-Octubre-2024-UR-KAS.pdf"
+        },
+        {
+          "date": "2025-05-03",
+          "date_precision": "day",
+          "sample_size": 1596,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-04",
+          "date_precision": "day",
+          "sample_size": 3361,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://es-us.noticias.yahoo.com/cifras-conceptos-fajardo-cepeda-espriella-122500183.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://es-us.noticias.yahoo.com/cifras-conceptos-fajardo-cepeda-espriella-122500183.html",
+        "https://www.cifrasyconceptos.com/wp-content/uploads/2025/01/Presentacion-resultados-Polimetrica-Octubre-2024-UR-KAS.pdf",
+        "https://cnegovco.sharepoint.com/Documentos/Forms/AllItems.aspx?id=%2FDocumentos%2F2024%2FEncuestas%2FKEVIN%2F3908%2F3908%2Epdf&parent=%2FDocumentos%2F2024%2FEncuestas%2FKEVIN%2F3908&p=true&ga=1",
+        "https://cnegovco.sharepoint.com/Documentos/Forms/AllItems.aspx?id=%2FDocumentos%2F2024%2FEncuestas%2FKEVIN%2F3891%2F3891%2Epdf&parent=%2FDocumentos%2F2024%2FEncuestas%2FKEVIN%2F3891&p=true&ga=1",
+        "https://www.cifrasyconceptos.com/wp-content/uploads/2023/06/Resultados-Polimetrica-junio-2023-V3.pdf"
+      ],
+      "known_source_domains": [
+        "cifrasyconceptos.com",
+        "valoraanalitik.com",
+        "caracol.com.co",
+        "cnegovco.sharepoint.com",
+        "lasillavacia.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CNCGES",
+      "pollster": "CNC/Centro Nacional de Consultoría (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o desaprueba la gestión del presidente [nombre] en lo que va de su gobierno?",
+      "method": null,
+      "search_from": "2026-03-22",
+      "last_marginal_date": "2026-03-21",
+      "typical_interval_days": 32.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.99,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 1101,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 47.1,
+          "source": "https://www.lasillavacia.com/wp-content/uploads/2024/10/Encuesta-octubre-CNC.pdf"
+        },
+        {
+          "date": "2024-10-21",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 50.7,
+          "neutral": null,
+          "negative": 42.3,
+          "source": "https://www.lasillavacia.com/wp-content/uploads/2024/10/Encuesta-octubre-CNC.pdf"
+        },
+        {
+          "date": "2025-12-01",
+          "date_precision": "day",
+          "sample_size": 2140,
+          "positive": 38.9,
+          "neutral": null,
+          "negative": 55.1,
+          "source": "https://www.rtvcnoticias.com/politica/aprobacion-e-imagen-positiva-del-presidente-petro-se-ubican-en-el-40"
+        },
+        {
+          "date": "2026-03-21",
+          "date_precision": "day",
+          "sample_size": 2157,
+          "positive": 50.4,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.rtvcnoticias.com/politica/presidente-petro-cierra-su-mandato-con-imagen-positiva-por-encima-del-50-encuesta-cnc"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.rtvcnoticias.com/politica/presidente-petro-cierra-su-mandato-con-imagen-positiva-por-encima-del-50-encuesta-cnc",
+        "https://www.rtvcnoticias.com/politica/aprobacion-e-imagen-positiva-del-presidente-petro-se-ubican-en-el-40",
+        "https://www.lasillavacia.com/wp-content/uploads/2024/10/Encuesta-octubre-CNC.pdf",
+        "https://www.wradio.com.co/2024/02/06/aumenta-aprobacion-del-presidente-petro-centro-nacional-de-consultoria/",
+        "https://www.semana.com/nacion/articulo/petro-y-los-enanitos-encuesta-presidencial-de-semana-revela-su-sorprendente-ventaja-frente-a-sus-rivales/202149/"
+      ],
+      "known_source_domains": [
+        "centronacionaldeconsultoria.com",
+        "wradio.com.co",
+        "lasillavacia.com",
+        "docs.wixstatic.com",
+        "semana.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CNCIMAG",
+      "pollster": "CNC/Centro Nacional de Consultoría (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen positiva o negativa del presidente [nombre]?",
+      "method": null,
+      "search_from": "2026-03-22",
+      "last_marginal_date": "2026-03-21",
+      "typical_interval_days": 35.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.906,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-01",
+          "date_precision": "day",
+          "sample_size": 2140,
+          "positive": 41.4,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.rtvcnoticias.com/politica/aprobacion-e-imagen-positiva-del-presidente-petro-se-ubican-en-el-40"
+        },
+        {
+          "date": "2026-01-25",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 48.8,
+          "neutral": null,
+          "negative": 42.1,
+          "source": "https://www.presidencia.gov.co/prensa/Paginas/Imagen-positiva-del-presidente-Gustavo-Petro-llega-al-48-8-porciento-260125.aspx"
+        },
+        {
+          "date": "2026-02-28",
+          "date_precision": "day",
+          "sample_size": 2187,
+          "positive": 54.5,
+          "neutral": null,
+          "negative": 38.4,
+          "source": "https://www.presidencia.gov.co/prensa/Paginas/Gracias-pueblo-de-Colombia-Me-ire-feliz-del-gobierno-presidente-Petro-260301.aspx"
+        },
+        {
+          "date": "2026-03-21",
+          "date_precision": "day",
+          "sample_size": 2157,
+          "positive": 50.9,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.rtvcnoticias.com/politica/presidente-petro-cierra-su-mandato-con-imagen-positiva-por-encima-del-50-encuesta-cnc"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.rtvcnoticias.com/politica/presidente-petro-cierra-su-mandato-con-imagen-positiva-por-encima-del-50-encuesta-cnc",
+        "https://www.presidencia.gov.co/prensa/Paginas/Gracias-pueblo-de-Colombia-Me-ire-feliz-del-gobierno-presidente-Petro-260301.aspx",
+        "https://www.presidencia.gov.co/prensa/Paginas/Imagen-positiva-del-presidente-Gustavo-Petro-llega-al-48-8-porciento-260125.aspx",
+        "https://www.rtvcnoticias.com/politica/aprobacion-e-imagen-positiva-del-presidente-petro-se-ubican-en-el-40",
+        "https://www.lasillavacia.com/wp-content/uploads/2024/10/Encuesta-octubre-CNC.pdf"
+      ],
+      "known_source_domains": [
+        "centronacionaldeconsultoria.com",
+        "docs.wixstatic.com",
+        "lasillavacia.com",
+        "wradio.com.co",
+        "semana.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "COLOMBIAONE",
+      "pollster": "ColombiaOne Pulso Latino",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-18",
+      "last_marginal_date": "2025-10-17",
+      "typical_interval_days": 47.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.667,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 30.2,
+          "neutral": null,
+          "negative": 65.6,
+          "source": "https://www.instagram.com/p/DOJ2zJpj3xH/"
+        },
+        {
+          "date": "2025-08-25",
+          "date_precision": "day",
+          "sample_size": 4200,
+          "positive": 34.1,
+          "neutral": null,
+          "negative": 61.1,
+          "source": "https://www.instagram.com/p/DOJ2zJpj3xH/"
+        },
+        {
+          "date": "2025-10-17",
+          "date_precision": "day",
+          "sample_size": 2041,
+          "positive": 44.3,
+          "neutral": null,
+          "negative": null,
+          "source": "https://colombiaone.com/2025/10/17/colombia-approval-president-petro/"
+        }
+      ],
+      "known_source_urls": [
+        "https://colombiaone.com/2025/10/17/colombia-approval-president-petro/",
+        "https://www.instagram.com/p/DOJ2zJpj3xH/"
+      ],
+      "known_source_domains": [
+        "instagram.com",
+        "colombiaone.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "DATANALISIS_GES",
+      "pollster": "Datanálisis (Manejar)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "En estos primeros 100 días de gobierno, ¿usted APRUEBA o DESAPRUEBA la forma como el Presidente Abelardo De la Espriella ha manejado el país?",
+      "method": null,
+      "search_from": "2026-11-23",
+      "last_marginal_date": "2026-11-22",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-22",
+          "date_precision": "day",
+          "sample_size": 5133,
+          "positive": 51.5,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://www.valoraanalitik.com/wp-content/uploads/2026/11/Informe-Gestion-Presidencial-100-dias_Comprimido.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.valoraanalitik.com/wp-content/uploads/2026/11/Informe-Gestion-Presidencial-100-dias_Comprimido.pdf"
+      ],
+      "known_source_domains": [
+        "valoraanalitik.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "DATANALISIS_IMAG",
+      "pollster": "Datanálisis (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Tiene usted una imagen FAVORABLE o DESFAVORABLE del Presidente de la República, Abelardo De la Espriella?",
+      "method": null,
+      "search_from": "2026-11-23",
+      "last_marginal_date": "2026-11-22",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-22",
+          "date_precision": "day",
+          "sample_size": 5133,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 39.6,
+          "source": "https://www.valoraanalitik.com/wp-content/uploads/2026/11/Informe-Gestion-Presidencial-100-dias_Comprimido.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.valoraanalitik.com/wp-content/uploads/2026/11/Informe-Gestion-Presidencial-100-dias_Comprimido.pdf"
+      ],
+      "known_source_domains": [
+        "valoraanalitik.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "DATEXCOIMG",
+      "pollster": "Datexco Opinometro (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen favorable o desfavorable del presidente [nombre]?",
+      "method": null,
+      "search_from": "2025-07-16",
+      "last_marginal_date": "2025-07-15",
+      "typical_interval_days": 122.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-10-11",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://www.valoraanalitik.com/percepcion-pais-el-58-cree-que-el-pais-va-por-mal-camino/"
+        },
+        {
+          "date": "2024-04-09",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.wradio.com.co/2024/04/15/encuesta-pulso-pais-mejora-la-imagen-del-presidente-petro-y-del-congreso/"
+        },
+        {
+          "date": "2025-03-30",
+          "date_precision": "day",
+          "sample_size": 707,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": "https://lookerstudio.google.com/u/0/reporting/6322ede2-3c7d-42e7-a7bd-70c708f9f509/page/uouzB?s=hyEGokHTLbM"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://lookerstudio.google.com/u/0/reporting/6322ede2-3c7d-42e7-a7bd-70c708f9f509/page/uouzB?s=hyEGokHTLbM",
+        "https://www.wradio.com.co/2024/04/15/encuesta-pulso-pais-mejora-la-imagen-del-presidente-petro-y-del-congreso/",
+        "https://www.valoraanalitik.com/percepcion-pais-el-58-cree-que-el-pais-va-por-mal-camino/",
+        "https://www.wradio.com.co/2023/02/06/pulso-pais-por-primera-vez-gustavo-petro-tiene-imagen-desfavorable/",
+        "https://www.wradio.com.co/2022/10/20/gustavo-petro-aprobacion-esta-en-48-y-desaprobacion-en-38-segun-pulso-pais/"
+      ],
+      "known_source_domains": [
+        "opinometro.com",
+        "eltiempo.com",
+        "datastudio.google.com",
+        "wradio.com.co",
+        "confidencialcolombia.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "DATEXCOMAN",
+      "pollster": "Datexco Opinometro(Manejando)",
+      "office": "executive",
+      "question_type": "Manejando",
+      "question_wording": "¿Usted aprueba o desaprueda la manera como el presidente está manejando el pais?",
+      "method": null,
+      "search_from": "2025-07-16",
+      "last_marginal_date": "2025-07-15",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-30",
+          "date_precision": "day",
+          "sample_size": 700,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-06",
+          "date_precision": "day",
+          "sample_size": 700,
+          "positive": 34.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-13",
+          "date_precision": "day",
+          "sample_size": 700,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://lookerstudio.google.com/u/0/reporting/6322ede2-3c7d-42e7-a7bd-70c708f9f509/page/uouzB?s=hyEGokHTLbM",
+        "https://www.elcolombiano.com/colombia/politica/desaprobacion-de-petro-cedio-levemente-56-rechaza-su-gestion-OL21918060",
+        "https://www.wradio.com.co/2023/07/04/opinometro-vuelve-a-bajar-la-aprobacion-del-presidente-gustavo-petro/",
+        "https://www.valoraanalitik.com/2021/02/09/imagen-desfavorable-del-gobierno-de-ivan-duque-continua-empeorando/",
+        "https://www.eltiempo.com/politica/gobierno/desaprobacion-de-duque-en-68-por-ciento-segun-encuesta-datexco-301142"
+      ],
+      "known_source_domains": [
+        "lookerstudio.google.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "DATEXCOPUL",
+      "pollster": "Datexco Pulso Pais (Manejando)",
+      "office": "executive",
+      "question_type": "Manejando",
+      "question_wording": "¿Usted aprueba o desaprueba la manera como el presidente Gustavo Petro está manejando el país?",
+      "method": null,
+      "search_from": "2025-07-16",
+      "last_marginal_date": "2025-07-15",
+      "typical_interval_days": 122.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-10-15",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 30.0,
+          "neutral": 10.0,
+          "negative": 60.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-04-15",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 34.0,
+          "neutral": 9.0,
+          "negative": 57.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 31.0,
+          "neutral": 5.0,
+          "negative": 64.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 35.0,
+          "neutral": 7.0,
+          "negative": 58.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Colombia",
+      "series": "GALLUPPOLLINVAMERDES",
+      "pollster": "Gallup Poll Invamer 5-6 City (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "En general, ¿usted aprueba o desaprueba la forma como [nombre] está desempeñando en su labor como presdiente?",
+      "method": null,
+      "search_from": "2025-06-17",
+      "last_marginal_date": "2025-06-16",
+      "typical_interval_days": 54.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 34.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": "https://www.valoraanalitik.com/wp-content/uploads/2024/12/Encuesta-Invamer-Dic-2024.pdf"
+        },
+        {
+          "date": "2025-02-25",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "https://www.lasillavacia.com/en-vivo/primera-invamer-poll-de-2025-petro-en-63-de-desaprobacion/"
+        },
+        {
+          "date": "2025-04-27",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://www.valoraanalitik.com/wp-content/uploads/2025/04/011100250000-INVAMER-POLL-166-VF.pdf"
+        },
+        {
+          "date": "2025-06-16",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": 64.0,
+          "source": "https://www.lasillavacia.com/wp-content/uploads/2025/06/INVAMER-POLL-167-Junio-2025.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.lasillavacia.com/wp-content/uploads/2025/06/INVAMER-POLL-167-Junio-2025.pdf",
+        "https://www.valoraanalitik.com/wp-content/uploads/2025/04/011100250000-INVAMER-POLL-166-VF.pdf",
+        "https://www.lasillavacia.com/en-vivo/primera-invamer-poll-de-2025-petro-en-63-de-desaprobacion/",
+        "https://www.valoraanalitik.com/wp-content/uploads/2024/12/Encuesta-Invamer-Dic-2024.pdf",
+        "https://www.valoraanalitik.com/wp-content/uploads/2024/10/2024-10-Invamer-Poll-163.pdf"
+      ],
+      "known_source_domains": [
+        "valoraanalitik.com",
+        "lasillavacia.com",
+        "elespectador.com",
+        "imgcdn.larepublica.co",
+        "elpais.com.co"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "GUARUMOGES",
+      "pollster": "Guarumo - EcoAnalitica (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Aprueba o desaprueba usted la gestión realizada por el Gobierno del Presidente Iván Duque?",
+      "method": null,
+      "search_from": "2026-01-23",
+      "last_marginal_date": "2026-01-22",
+      "typical_interval_days": 78.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-13",
+          "date_precision": "day",
+          "sample_size": 2140,
+          "positive": 39.4,
+          "neutral": null,
+          "negative": 52.6,
+          "source": "https://836f83d8-9b42-49a6-9099-7b3c280794b2.usrfiles.com/ugd/484ec3_9d32e80c9672428d8e0994d50c4692ff.pdf"
+        },
+        {
+          "date": "2025-04-26",
+          "date_precision": "day",
+          "sample_size": 2159,
+          "positive": 41.3,
+          "neutral": null,
+          "negative": 49.8,
+          "source": "https://836f83d8-9b42-49a6-9099-7b3c280794b2.usrfiles.com/ugd/484ec3_118604d62558490c9b85781c37e189c9.pdf"
+        },
+        {
+          "date": "2025-07-05",
+          "date_precision": "day",
+          "sample_size": 2122,
+          "positive": 38.7,
+          "neutral": null,
+          "negative": 50.3,
+          "source": ""
+        },
+        {
+          "date": "2026-01-22",
+          "date_precision": "day",
+          "sample_size": 4245,
+          "positive": 40.2,
+          "neutral": null,
+          "negative": 53.3,
+          "source": "https://www.elpais.com.co/elecciones-2026/gustavo-petro-alcanzo-un-533-de-desaprobacion-asi-lo-calificaron-los-colombianos-en-reciente-encuesta-2448.html#goog_rewarded"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.elpais.com.co/elecciones-2026/gustavo-petro-alcanzo-un-533-de-desaprobacion-asi-lo-calificaron-los-colombianos-en-reciente-encuesta-2448.html#goog_rewarded",
+        "https://836f83d8-9b42-49a6-9099-7b3c280794b2.usrfiles.com/ugd/484ec3_118604d62558490c9b85781c37e189c9.pdf",
+        "https://836f83d8-9b42-49a6-9099-7b3c280794b2.usrfiles.com/ugd/484ec3_9d32e80c9672428d8e0994d50c4692ff.pdf",
+        "https://www.valoraanalitik.com/wp-content/uploads/2024/12/Percepcion-Pais-Diciembre13-2024.pdf",
+        "https://www.valoraanalitik.com/wp-content/uploads/2024/09/Percepcion-Pais-2024-Octubre-Mandatarios_compressed.pdf"
+      ],
+      "known_source_domains": [
+        "valoraanalitik.com",
+        "836f83d8-9b42-49a6-9099-7b3c280794b2.usrfiles.com",
+        "s3.amazonaws.com",
+        "imgcdn.larepublica.co",
+        "cdn.elpais.com.co"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "ICPYANHAAS",
+      "pollster": "ICP-Yanhaas Sabemos La Opinión Ciudadana",
+      "office": "executive",
+      "question_type": "Conduciendo",
+      "question_wording": "Independiente de su posición política, ¿Usted aprueba o desaprueba la forma como Gustavo Petro está conduciendo su Gobierno?",
+      "method": null,
+      "search_from": "2025-06-06",
+      "last_marginal_date": "2025-06-05",
+      "typical_interval_days": 41.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-04",
+          "date_precision": "day",
+          "sample_size": 700,
+          "positive": 30.0,
+          "neutral": 18.0,
+          "negative": 50.0,
+          "source": "https://icpcolombia.org/wp-content/uploads/2024/10/15.10.2024-Resultados.N003.Sabemos.-LaOpinionCiudadana.pdf"
+        },
+        {
+          "date": "2024-11-07",
+          "date_precision": "day",
+          "sample_size": 700,
+          "positive": 28.0,
+          "neutral": 20.0,
+          "negative": 50.0,
+          "source": "https://icpcolombia.org/wp-content/uploads/2024/11/20.11.2024-Resultados.N004.Sabemos.LaOpinionCiudadana.pdf"
+        },
+        {
+          "date": "2025-02-05",
+          "date_precision": "day",
+          "sample_size": 700,
+          "positive": 29.0,
+          "neutral": 19.0,
+          "negative": 50.0,
+          "source": "https://icpcolombia.org/wp-content/uploads/2025/02/17.02.2025-Sabemos-La-opinion-Ciudadana-N5-ICP-YanHaas.pdf"
+        },
+        {
+          "date": "2025-06-05",
+          "date_precision": "day",
+          "sample_size": 700,
+          "positive": 33.0,
+          "neutral": 21.0,
+          "negative": 43.0,
+          "source": "https://icpcolombia.org/wp-content/uploads/2025/06/Sabemos-La-Opinion-Ciudadana-006.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://icpcolombia.org/wp-content/uploads/2025/06/Sabemos-La-Opinion-Ciudadana-006.pdf",
+        "https://icpcolombia.org/wp-content/uploads/2025/02/17.02.2025-Sabemos-La-opinion-Ciudadana-N5-ICP-YanHaas.pdf",
+        "https://icpcolombia.org/wp-content/uploads/2024/11/20.11.2024-Resultados.N004.Sabemos.LaOpinionCiudadana.pdf",
+        "https://icpcolombia.org/wp-content/uploads/2024/10/15.10.2024-Resultados.N003.Sabemos.-LaOpinionCiudadana.pdf",
+        "https://icpcolombia.org/wp-content/uploads/2024/09/09.09.24-SABEMOS-N002-ICP-YanHaas-2024.pdf"
+      ],
+      "known_source_domains": [
+        "icpcolombia.org"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "INVAMERGALLUPDES",
+      "pollster": "Invamer-Gallup Colombia Opina (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "En general, ¿usted aprueba o desaprueba la forma como [nombre] está desempeñando en su labor como presdiente?",
+      "method": null,
+      "search_from": "2026-04-25",
+      "last_marginal_date": "2026-04-24",
+      "typical_interval_days": 102.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-05",
+          "date_precision": "day",
+          "sample_size": 1840,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-27",
+          "date_precision": "day",
+          "sample_size": 3800,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-02-22",
+          "date_precision": "day",
+          "sample_size": 3800,
+          "positive": 49.1,
+          "neutral": null,
+          "negative": 46.1,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-04-24",
+          "date_precision": "day",
+          "sample_size": 3800,
+          "positive": 47.3,
+          "neutral": null,
+          "negative": 48.9,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.noticiascaracol.com/politica/lo-que-dijeron-los-colombianos-sobre-el-principal-problema-del-pais-en-encuesta-de-invamer-rg10",
+        "https://es.scribd.com/document/798224400/COLOMBIA-OPINA-28-DE-NOVIEMBRE"
+      ],
+      "known_source_domains": [
+        "es.scribd.com",
+        "noticiascaracol.com"
+      ]
+    },
+    {
+      "country_key": "Colombia",
+      "series": "M&R",
+      "pollster": "M&R Consultores-Panóptico de Opinión Pública (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Agrada v. Desagrada",
+      "method": null,
+      "search_from": "2025-04-16",
+      "last_marginal_date": "2025-04-15",
+      "typical_interval_days": 121.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 23.2,
+          "neutral": null,
+          "negative": null,
+          "source": "https://radiolaprimerisima.s3.amazonaws.com/wp-content/uploads/2024/05/15112930/VEA-EN-ARCHIVO-PDF-ENCUESTA-COMPLETA.pdf"
+        },
+        {
+          "date": "2024-08-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 32.3,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.el19digital.com/files/notas/source/2024/SEPTIEMBRE/26-Septiembre/ENCUESTA.pdf"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.el19digital.com/files/notas/source/2025/ENERO/29-eNERO/MYR/POP-GESTION-DE-GOBIERNO-3er-CUATRIMESTRE-2024.pdf"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.6,
+          "neutral": null,
+          "negative": null,
+          "source": "https://radiolaprimerisima.s3.amazonaws.com/wp-content/uploads/2025/06/11094806/encuesta.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://radiolaprimerisima.s3.amazonaws.com/wp-content/uploads/2025/06/11094806/encuesta.pdf",
+        "https://www.el19digital.com/files/notas/source/2025/ENERO/29-eNERO/MYR/POP-GESTION-DE-GOBIERNO-3er-CUATRIMESTRE-2024.pdf",
+        "https://www.el19digital.com/files/notas/source/2024/SEPTIEMBRE/26-Septiembre/ENCUESTA.pdf",
+        "https://radiolaprimerisima.s3.amazonaws.com/wp-content/uploads/2024/05/15112930/VEA-EN-ARCHIVO-PDF-ENCUESTA-COMPLETA.pdf",
+        "https://www.canal4.com.ni/wp-content/uploads/2024/01/2024_0122_VYR_PRESENTACION_POP_AMERICAS_APROBACION-GESTION-DE-GOBIERNO.pdf"
+      ],
+      "known_source_domains": [
+        "el19digital.com",
+        "myrconsultores.com",
+        "radiolaprimerisima.s3.amazonaws.com",
+        "canal4.com.ni"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Colombia",
+      "series": "ATLASINTEL_DES",
+      "pollster": "Instituto Atlas Político (Desempeño)",
+      "last_marginal_date": "2026-11-29",
+      "why_not_requested": "not due: 16 days since last, next expected after 21"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CIDGALLUP",
+      "pollster": "CID-Gallup (Desempeño)",
+      "last_marginal_date": "2023-06-15",
+      "why_not_requested": "dormant: last marginal 2023-06-15"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CID-Gallup (Gestión)",
+      "last_marginal_date": "2024-05-15",
+      "why_not_requested": "dormant: last marginal 2024-05-15"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CIDGALLUPFAV",
+      "pollster": "CID-Gallup (Opinión)",
+      "last_marginal_date": "2023-01-15",
+      "why_not_requested": "dormant: last marginal 2023-01-15"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CIMACNCAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CIMACNCDESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CNCDES",
+      "pollster": "CNC/Centro Nacional de Consultoría (Desempeño)",
+      "last_marginal_date": "2020-12-17",
+      "why_not_requested": "dormant: last marginal 2020-12-17"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CNCOPIN",
+      "pollster": "CNC/Centro Nacional de Consultoría (Opinión)",
+      "last_marginal_date": "2020-12-17",
+      "why_not_requested": "dormant: last marginal 2020-12-17"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2018-06-15",
+      "why_not_requested": "dormant: last marginal 2018-06-15"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "GAD3",
+      "pollster": "GAD3",
+      "last_marginal_date": "2023-04-20",
+      "why_not_requested": "dormant: last marginal 2023-04-20"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "GALLUPPOLLINVAMERFAV",
+      "pollster": "Gallup Poll Invamer 5-6 City (Opinión)",
+      "last_marginal_date": "2014-12-09",
+      "why_not_requested": "dormant: last marginal 2014-12-09"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-10-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-10-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "GUARUMOIMG",
+      "pollster": "Guarumo - EcoAnalitica (Imagen)",
+      "last_marginal_date": "2023-02-08",
+      "why_not_requested": "dormant: last marginal 2023-02-08"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "INVAMERGALLUPFAV",
+      "pollster": "Invamer-Gallup Opina Colombia (Opinión)",
+      "last_marginal_date": "2018-04-24",
+      "why_not_requested": "dormant: last marginal 2018-04-24"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2025-12-03",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2024-09-22",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "NAPOLEON_FRANCO_IMG",
+      "pollster": "IPSOS-Napoleón Franco (Imagen)",
+      "last_marginal_date": "2016-06-28",
+      "why_not_requested": "dormant: last marginal 2016-06-28"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "NAPOLEON_FRANCO_TRAB",
+      "pollster": "IPSOS-Napoleón Franco (Trabajo)",
+      "last_marginal_date": "2016-06-28",
+      "why_not_requested": "dormant: last marginal 2016-06-28"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "YanhaasAP",
+      "pollster": "Yanhaas (Conduciendo)",
+      "last_marginal_date": "2019-03-26",
+      "why_not_requested": "dormant: last marginal 2019-03-26"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "YanhaasGES",
+      "pollster": "Yanhaas (Gestión)",
+      "last_marginal_date": "2018-01-28",
+      "why_not_requested": "dormant: last marginal 2018-01-28"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "YanhaasIMG",
+      "pollster": "Yanhass (Imagen)",
+      "last_marginal_date": "2018-01-28",
+      "why_not_requested": "dormant: last marginal 2018-01-28"
+    },
+    {
+      "country_key": "Colombia",
+      "series": "YanhaasOP",
+      "pollster": "Yanhaas (Opinión)",
+      "last_marginal_date": "2014-12-22",
+      "why_not_requested": "dormant: last marginal 2014-12-22"
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "brief_version": 1,
+  "country": "Australia",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Australia": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Australia",
+      "series": "ESSENTIALRESEARCH",
+      "pollster": "Prime Minister Satisfaction",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "\"Do you approve or disapprove of the way [name] is handling his/her job as Prime Minister?\"",
+      "method": null,
+      "search_from": "2025-12-21",
+      "last_marginal_date": "2025-12-20",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-29",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-10-27",
+          "date_precision": "day",
+          "sample_size": 1041,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-11-24",
+          "date_precision": "day",
+          "sample_size": 1020,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-12-20",
+          "date_precision": "day",
+          "sample_size": 1030,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?",
+        "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?",
+        "https://essentialreport.com.au/reports/15-june-2022",
+        "https://essentialreport.com.au/reports/11-july-2022",
+        "https://essentialreport.com.au/reports/18-may-2022"
+      ],
+      "known_source_domains": [
+        "pollbludger.net",
+        "essentialreport.com.au",
+        "theguardian.com"
+      ]
+    },
+    {
+      "country_key": "Australia",
+      "series": "FOX&HEDGEHOG",
+      "pollster": "MIGUEL RESEARCH & ADD QUESTION WORDING",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-07",
+      "last_marginal_date": "2026-01-06",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-06",
+          "date_precision": "day",
+          "sample_size": 1608,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+      ],
+      "known_source_domains": [
+        "pollbludger.net"
+      ]
+    },
+    {
+      "country_key": "Australia",
+      "series": "FreshwaterStrategy",
+      "pollster": "Freshwater Stategy",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "\"Below are a list of figures in Australian Politics and culture. For each say whether you have heard of them, and if so, whether you have a favourable, unfavourable, or neutral view of them?\"",
+      "method": null,
+      "search_from": "2025-05-01",
+      "last_marginal_date": "2025-04-30",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-14",
+          "date_precision": "day",
+          "sample_size": 1051,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-03-29",
+          "date_precision": "day",
+          "sample_size": 1059,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": 1062,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-04-30",
+          "date_precision": "day",
+          "sample_size": 2055,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+      ],
+      "known_source_domains": [
+        "pollbludger.net"
+      ]
+    },
+    {
+      "country_key": "Australia",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Leader Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-02-16",
+      "last_marginal_date": "2026-02-15",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.028
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 58.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://archive.ph/0b9Jg"
+        },
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://pro.morningconsult.com/trackers/global-leader-approval"
+        }
+      ],
+      "known_source_urls": [
+        "https://pro.morningconsult.com/trackers/global-leader-approval",
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh9",
+        "https://archive.ph/f9Y4k"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Australia",
+      "series": "NEWSPOLL",
+      "pollster": "Prime Minister Satisfaction",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "\"Are you satisfied or dissatisfied with the way [name] is doing his/her job as Prime Minister?\"",
+      "method": null,
+      "search_from": "2025-11-21",
+      "last_marginal_date": "2025-11-20",
+      "typical_interval_days": 21.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-14",
+          "date_precision": "day",
+          "sample_size": 1283,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-09-11",
+          "date_precision": "day",
+          "sample_size": 1264,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-10-30",
+          "date_precision": "day",
+          "sample_size": 1265,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-11-20",
+          "date_precision": "day",
+          "sample_size": 1245,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?",
+        "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?",
+        "https://www.pollbludger.net/bludgertrack2022/leaders.htm",
+        "https://www.pollbludger.net/2021/09/19/newspoll-53-47-to-labor-9/",
+        "https://www.pollbludger.net/bludgertrack2019/leaders.htm?"
+      ],
+      "known_source_domains": [
+        "pollbludger.net"
+      ]
+    },
+    {
+      "country_key": "Australia",
+      "series": "Resolve Strategic",
+      "pollster": "Resolve Strategic",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "How would you rate Scott Morrison’s performance as Prime Minister in recent weeks?",
+      "method": null,
+      "search_from": "2025-12-21",
+      "last_marginal_date": "2025-12-20",
+      "typical_interval_days": 29.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.224
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-12",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-11-08",
+          "date_precision": "day",
+          "sample_size": 1804,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-12-07",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-12-20",
+          "date_precision": "day",
+          "sample_size": 1010,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollbludger.net/fed2028/bludgertrack/leaders.htm?",
+        "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?",
+        "https://www.theage.com.au/national/resolve-political-monitor-20210322-p57cvx.html"
+      ],
+      "known_source_domains": [
+        "pollbludger.net",
+        "theage.com.au"
+      ]
+    },
+    {
+      "country_key": "Australia",
+      "series": "YouGov",
+      "pollster": "YouGov",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "\"Thinking now about the leaders of the major parties.  Are you \nsatisfied or dissatisfied with the way Anthony Albanese is doing \nhis job as Prime Minister?\"",
+      "method": null,
+      "search_from": "2026-07-15",
+      "last_marginal_date": "2026-07-14",
+      "typical_interval_days": 8.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.96,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-21",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2025-04-30",
+          "date_precision": "day",
+          "sample_size": 3003,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+        },
+        {
+          "date": "2026-06-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 37.0,
+          "source": "https://yougov.com/en-gb/articles/55081-labor-on-track-for-decisive-election-victory-as-coalition-support-hits-record-low"
+        },
+        {
+          "date": "2026-07-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://yougov.com/articles/55192-labor-maintains-commanding-lead-over-one-nation-and-coalition-in-latest-yougov-public-data-poll"
+        }
+      ],
+      "known_source_urls": [
+        "https://yougov.com/articles/55192-labor-maintains-commanding-lead-over-one-nation-and-coalition-in-latest-yougov-public-data-poll",
+        "https://yougov.com/en-gb/articles/55081-labor-on-track-for-decisive-election-victory-as-coalition-support-hits-record-low",
+        "https://www.pollbludger.net/fed2025/bludgertrack/leaders.htm?"
+      ],
+      "known_source_domains": [
+        "pollbludger.net",
+        "yougov.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Australia",
+      "series": "ACNIELSEN",
+      "pollster": "AC Nielsen Approval",
+      "last_marginal_date": "2008-11-15",
+      "why_not_requested": "dormant: last marginal 2008-11-15"
+    },
+    {
+      "country_key": "Australia",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2019-06-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Australia",
+      "series": "Freshwater Strategy",
+      "pollster": "Freshwater Strategy",
+      "last_marginal_date": "2024-12-14",
+      "why_not_requested": "dormant: last marginal 2024-12-14"
+    },
+    {
+      "country_key": "Australia",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-07",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Australia",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-07",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Australia",
+      "series": "IPSOS",
+      "pollster": "Prime Minister Satisfaction",
+      "last_marginal_date": "2022-05-18",
+      "why_not_requested": "dormant: last marginal 2022-05-18"
+    },
+    {
+      "country_key": "Australia",
+      "series": "MORGAN",
+      "pollster": "Prime Minister Approval",
+      "last_marginal_date": "2004-09-23",
+      "why_not_requested": "dormant: last marginal 2004-09-23"
+    },
+    {
+      "country_key": "Australia",
+      "series": "NEWSPOLL/YouGov",
+      "pollster": "NEWSPOLL/YOUGOV",
+      "last_marginal_date": "2023-07-14",
+      "why_not_requested": "dormant: last marginal 2023-07-14"
+    },
+    {
+      "country_key": "Australia",
+      "series": "NIELSEN",
+      "pollster": "Formerly ACNEILSEN, measures approval",
+      "last_marginal_date": "2011-07-15",
+      "why_not_requested": "dormant: last marginal 2011-07-15"
+    }
+  ]
+}

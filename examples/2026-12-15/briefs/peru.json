@@ -1,0 +1,839 @@
+{
+  "brief_version": 1,
+  "country": "Peru",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Peru": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Peru",
+      "series": "ATLASINTEL",
+      "pollster": "ATLASINTEL",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-15",
+      "last_marginal_date": "2026-10-14",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-10-14",
+          "date_precision": "day",
+          "sample_size": 2024,
+          "positive": 28.3,
+          "neutral": 18.1,
+          "negative": 53.6,
+          "source": "https://atlasintel.org/poll/latam-pulse-peru-september-2026-2026-10-14"
+        }
+      ],
+      "known_source_urls": [
+        "https://atlasintel.org/poll/latam-pulse-peru-september-2026-2026-10-14"
+      ],
+      "known_source_domains": [
+        "atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.931,
+        "share_with_neutral": 0.138
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-10",
+          "date_precision": "day",
+          "sample_size": 4067,
+          "positive": 55.0,
+          "neutral": 4.3,
+          "negative": 40.7,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-11",
+          "date_precision": "day",
+          "sample_size": 4088,
+          "positive": 52.4,
+          "neutral": 2.5,
+          "negative": 45.1,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-10-08",
+          "date_precision": "day",
+          "sample_size": 3076,
+          "positive": 46.3,
+          "neutral": 2.9,
+          "negative": 50.8,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.8,
+          "neutral": null,
+          "negative": 54.4,
+          "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/diciembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/noviembre-2025-ranking-presidentes-de-sudamerica/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "cbglobaldata.com",
+        "celag.org",
+        "semana.com"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "CIT2",
+      "pollster": "Centro de Investigación Territorial",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "¿Aprueba o desaprueba la labor que viene desarrollando[NOMBRE] como Presidenta de la República?",
+      "method": null,
+      "search_from": "2026-02-10",
+      "last_marginal_date": "2026-02-09",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-18",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 55.0,
+          "neutral": null,
+          "negative": 30.8,
+          "source": "https://www.citopinion.pe/encuesta-intencion-de-voto-y-aprobacion-gubernamental-noviembre-2025/?utm_source=chatgpt.com"
+        },
+        {
+          "date": "2025-12-09",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 40.7,
+          "neutral": null,
+          "negative": 41.1,
+          "source": "https://www.citopinion.pe/encuesta-nacional-de-intencion-de-voto-diciembre-2025/"
+        },
+        {
+          "date": "2026-01-20",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 57.9,
+          "source": "https://www.citopinion.pe/encuesta-nacional-de-intencion-de-voto-y-aprobacion-gubernamental-enero-2025/?utm_source=chatgpt.com"
+        },
+        {
+          "date": "2026-02-09",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 26.5,
+          "neutral": null,
+          "negative": 64.3,
+          "source": "file:///C:/Users/gngel/Downloads/Presentacion-EN-Febrero-V10-UL-1%20(2).pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.citopinion.pe/encuesta-nacional-de-intencion-de-voto-y-aprobacion-gubernamental-enero-2025/?utm_source=chatgpt.com",
+        "https://www.citopinion.pe/encuesta-nacional-de-intencion-de-voto-diciembre-2025/",
+        "https://www.citopinion.pe/encuesta-intencion-de-voto-y-aprobacion-gubernamental-noviembre-2025/?utm_source=chatgpt.com",
+        "https://www.citopinion.pe/encuesta-intencion-de-voto-y-aprobacion-gubernamental-octubre-2025/?utm_source=chatgpt.com",
+        "https://www.citopinion.pe/encuesta-nacional-urbano-rural-septiembre-2025/"
+      ],
+      "known_source_domains": [
+        "citopinion.pe"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "CPILIMA",
+      "pollster": "CPI/Compañía Peruana de Investigación y Mercado (Gestión, Lima)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "En términos generales, Ud. ¿aprueba o desaprueba la gestión que viene realizando el Presidente [NOMBRE] en lo que va de su gestión?",
+      "method": null,
+      "search_from": "2026-01-21",
+      "last_marginal_date": "2026-01-20",
+      "typical_interval_days": 51.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.027
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-12-11",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 39.5,
+          "neutral": null,
+          "negative": 47.6,
+          "source": "https://cpi.pe/wp-content/uploads/2026/02/ENERO-2-INFORME-OPINION-PUBLICA.pdf"
+        },
+        {
+          "date": "2025-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": 16.7,
+          "negative": 31.4,
+          "source": "https://cpi.pe/wp-content/uploads/2026/02/ENERO-2-INFORME-OPINION-PUBLICA.pdf"
+        },
+        {
+          "date": "2026-01-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.3,
+          "neutral": 15.4,
+          "negative": 40.4,
+          "source": "https://cpi.pe/wp-content/uploads/2026/02/ENERO-2-INFORME-OPINION-PUBLICA.pdf"
+        },
+        {
+          "date": "2026-01-20",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 39.5,
+          "neutral": 12.9,
+          "negative": 47.6,
+          "source": "https://cpi.pe/wp-content/uploads/2026/02/ENERO-2-INFORME-OPINION-PUBLICA.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://cpi.pe/wp-content/uploads/2026/02/ENERO-2-INFORME-OPINION-PUBLICA.pdf",
+        "https://cpi.pe/images/upload/paginaweb/archivo/23/OP_DICIEMBRE%202021_versi%C3%B3n2.pdf",
+        "http://www.cpi.pe/images/upload/paginaweb/archivo/23/ESTUDIO%20DE%20OPINI%C3%93N%20P%C3%9ABLICA%20setiembre%20RPP.pdf",
+        "https://cpi.pe/images/upload/paginaweb/archivo/23/Encuesta_Nac_06_08_Agos2021.pdf",
+        "https://cpi.pe/images/upload/paginaweb/archivo/23/ENCUESTA%20CPI%20ENERO%202021.pdf"
+      ],
+      "known_source_domains": [
+        "cpi.pe",
+        "cpi.com.pe"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "CPINAC",
+      "pollster": "CPI/Compañía Peruana de Investigación y Mercado (Gestión, National)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "En términos generales, Ud. ¿aprueba o desaprueba la gestión que viene realizando el Presidente [NOMBRE] en lo que va de su gestión?",
+      "method": null,
+      "search_from": "2026-02-16",
+      "last_marginal_date": "2026-02-15",
+      "typical_interval_days": 84.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-23",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 2.4,
+          "neutral": null,
+          "negative": 95.9,
+          "source": "https://cpi.pe/images/upload/paginaweb/archivo/23/ENCUESTA%20DE%20OPINIÓN%20PÚBLICA%20MAYO%202025.pdf"
+        },
+        {
+          "date": "2025-07-24",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 2.1,
+          "neutral": null,
+          "negative": 97.0,
+          "source": "https://cpi.pe/images/upload/paginaweb/archivo/23/Opinión%20pública%20nacional%20julio%202025[1].pdf"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 39.5,
+          "neutral": null,
+          "negative": 47.6,
+          "source": "https://cpi.pe/wp-content/uploads/2026/02/ENERO-2-INFORME-OPINION-PUBLICA.pdf"
+        },
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": 1300,
+          "positive": 26.9,
+          "neutral": null,
+          "negative": 59.4,
+          "source": "https://cpi.pe/wp-content/uploads/2026/02/FEBRERO-INFORME-OPINION-PUBLICA.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://cpi.pe/wp-content/uploads/2026/02/FEBRERO-INFORME-OPINION-PUBLICA.pdf",
+        "https://cpi.pe/wp-content/uploads/2026/02/ENERO-2-INFORME-OPINION-PUBLICA.pdf",
+        "https://cpi.pe/images/upload/paginaweb/archivo/23/Opinión%20pública%20nacional%20julio%202025[1].pdf",
+        "https://cpi.pe/images/upload/paginaweb/archivo/23/ENCUESTA%20DE%20OPINIÓN%20PÚBLICA%20MAYO%202025.pdf",
+        "https://cpi.pe/images/upload/paginaweb/archivo/23/CPI%20-%20OP%20Inseguridad%20ciudadana%20feb%202024.pdf"
+      ],
+      "known_source_domains": [
+        "cpi.pe",
+        "andina.pe"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "DATUMINTL",
+      "pollster": "Datum International (Labor, National)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "¿Aprueba o desaprueba la labor pública que viene desarrollando [NOMBRE]como Presidente de la República?",
+      "method": null,
+      "search_from": "2026-11-20",
+      "last_marginal_date": "2026-11-19",
+      "typical_interval_days": 36.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.979,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.datum.com.pe/new_web_files/files/opinion/567-1025%20-%20Encuesta%20DATUM%20-%20Febrero%202026%20-%20Informe%20POPULARIDAD_260216085329.pdf"
+        },
+        {
+          "date": "2026-08-07",
+          "date_precision": "day",
+          "sample_size": 1205,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": 24.0,
+          "source": "https://datum.com.pe/new_web_files/files/opinion/567-1025%20-%20Encuesta%20EC%20AGOSTO%202026%20%2805%20al%2007%20Agosto%29%20-%20Informe%20POPULARIDAD%20%2B%20COYUNTURA_260810041018.pdf"
+        },
+        {
+          "date": "2026-09-15",
+          "date_precision": "day",
+          "sample_size": 1204,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://datum.com.pe/new_web_files/files/opinion/567-1025%20-%20Encuesta%20MEDIO%20(11%20al%2015%20Setiembre)%20-%20Informe%20POPULARIDAD%20%2B%20COYUNTURA_260919010248.pdf"
+        },
+        {
+          "date": "2026-11-19",
+          "date_precision": "day",
+          "sample_size": 1205,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://datum.com.pe/new_web_files/files/opinion/587v3%20-%201225%20-%20Encuesta%20MEDIO%20-%20Informe%20Noviembre%20PUBLICADO%20Nov_261123060101.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://datum.com.pe/new_web_files/files/opinion/587v3%20-%201225%20-%20Encuesta%20MEDIO%20-%20Informe%20Noviembre%20PUBLICADO%20Nov_261123060101.pdf",
+        "https://datum.com.pe/new_web_files/files/opinion/567-1025%20-%20Encuesta%20MEDIO%20(11%20al%2015%20Setiembre)%20-%20Informe%20POPULARIDAD%20%2B%20COYUNTURA_260919010248.pdf",
+        "https://datum.com.pe/new_web_files/files/opinion/567-1025%20-%20Encuesta%20EC%20AGOSTO%202026%20%2805%20al%2007%20Agosto%29%20-%20Informe%20POPULARIDAD%20%2B%20COYUNTURA_260810041018.pdf",
+        "https://www.datum.com.pe/new_web_files/files/opinion/567-1025%20-%20Encuesta%20DATUM%20-%20Febrero%202026%20-%20Informe%20POPULARIDAD_260216085329.pdf",
+        "https://www.datum.com.pe/new_web_files/files/pdf/510a-0125%20-%20Encuesta%20DATUM%20-%20Octubre%202025%20-%20Informe%20POPULARIDAD%20v1_251015022227.pdf"
+      ],
+      "known_source_domains": [
+        "datum.com.pe",
+        "admin.datum.com.pe",
+        "encuestas.com.pe",
+        "elcomercio.pe",
+        "gestion.pe"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "IEP",
+      "pollster": "Instituto de Estudios Público (Conduciendo)",
+      "office": "executive",
+      "question_type": "Conduciendo",
+      "question_wording": "¿Usted aprueba o desaprueba la forma como [NAME] está conduciendo su gobierno?",
+      "method": null,
+      "search_from": "2026-11-08",
+      "last_marginal_date": "2026-11-07",
+      "typical_interval_days": 59.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-02-18",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 21.0,
+          "neutral": null,
+          "negative": 67.0,
+          "source": "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/02/IEP-Informe-de-opinion-febrero-2026-informe-completo.pdf"
+        },
+        {
+          "date": "2026-03-11",
+          "date_precision": "day",
+          "sample_size": 1207,
+          "positive": 13.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/03/IEP-Informe-de-opinion-marzo-2026-informe-completo.pdf"
+        },
+        {
+          "date": "2026-09-10",
+          "date_precision": "day",
+          "sample_size": 1202,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/09/IEP-Informe-de-opinion-septiembre-2026-informe-completo.pdf"
+        },
+        {
+          "date": "2026-11-07",
+          "date_precision": "day",
+          "sample_size": 1210,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/11/IEP-Informe-de-opinion-noviembre-2026-informe-completo.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/11/IEP-Informe-de-opinion-noviembre-2026-informe-completo.pdf",
+        "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/09/IEP-Informe-de-opinion-septiembre-2026-informe-completo.pdf",
+        "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/03/IEP-Informe-de-opinion-marzo-2026-informe-completo.pdf",
+        "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/02/IEP-Informe-de-opinion-febrero-2026-informe-completo.pdf",
+        "https://estudiosdeopinion.iep.org.pe/wp-content/uploads/2026/01/IEP-Informe-de-opinion-enero-2026-informe-completo.pdf"
+      ],
+      "known_source_domains": [
+        "iep.org.pe",
+        "estudiosdeopinion.iep.org.pe",
+        "larepublica.pe",
+        "elcomercio.pe"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "IMAMARKAPP",
+      "pollster": "IMA Estudios de Marketing (Gestión, Lima and Callao)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o desaprueba la gestión del Presidente [NOMBRE]? Aprueba totalmente, arpueba medianamente, desprueba medianamente, desprueba totalmente",
+      "method": null,
+      "search_from": "2025-07-26",
+      "last_marginal_date": "2025-07-25",
+      "typical_interval_days": 117.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.031
+      },
+      "recent_marginals": [
+        {
+          "date": "2015-10-03",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 13.8,
+          "neutral": null,
+          "negative": 78.4,
+          "source": "http://www.ima-mark.com.pe/blog/sondeo-de-opinion-publica-lima-y-callao-octubre-2015"
+        },
+        {
+          "date": "2015-12-10",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 9.2,
+          "neutral": null,
+          "negative": 85.6,
+          "source": "http://www.ima-mark.com.pe/blog/sondeo-de-opini√≥n-p√∫blica-diciembre-2015"
+        },
+        {
+          "date": "2016-02-19",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 11.4,
+          "neutral": null,
+          "negative": 87.4,
+          "source": "http://www.ima-mark.com.pe/blog/sondeo-de-opinion-p√∫blica-febrero-2016-en-lima-y-callao"
+        },
+        {
+          "date": "2025-07-25",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 2.5,
+          "neutral": null,
+          "negative": 97.5,
+          "source": "https://iep.org.pe/noticias/columna-decepcion-normalizada-por-patricia-zarate/"
+        }
+      ],
+      "known_source_urls": [
+        "https://iep.org.pe/noticias/columna-decepcion-normalizada-por-patricia-zarate/",
+        "http://www.ima-mark.com.pe/blog/sondeo-de-opinion-p√∫blica-febrero-2016-en-lima-y-callao",
+        "http://www.ima-mark.com.pe/blog/sondeo-de-opini√≥n-p√∫blica-diciembre-2015",
+        "http://www.ima-mark.com.pe/blog/sondeo-de-opinion-publica-lima-y-callao-octubre-2015",
+        "http://www.ima-mark.com.pe/blog/sondeo-de-opini√≥n-publica-julio-2015-lima-y-callao"
+      ],
+      "known_source_domains": [
+        "weblogs.elearning.ubc.ca",
+        "ima-mark.com.pe",
+        "scribd.com",
+        "angus-reid.com",
+        "iep.org.pe"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "IPSOS-APOYONAC",
+      "pollster": "IPSOS/Apoyo Opinión y Mercado (Gestión, National)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Aprueba o desaprueba la gestión de [NOMBRE]?/En general, ¿diría que aprueba o desaprueba la gestión de…? (%)",
+      "method": null,
+      "search_from": "2026-03-16",
+      "last_marginal_date": "2026-03-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Informe%20Encue[…]20Gesti%C3%B3n%20P%C3%BAblica%20al%206%20de%20marzo%202026.pdf"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Informe%20Encue[…]20Gesti%C3%B3n%20P%C3%BAblica%20al%206%20de%20marzo%202026.pdf"
+        },
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Informe%20Encue[…]20Gesti%C3%B3n%20P%C3%BAblica%20al%206%20de%20marzo%202026.pdf"
+        },
+        {
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 14.0,
+          "neutral": null,
+          "negative": 67.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Informe%20Encue[…]20Gesti%C3%B3n%20P%C3%BAblica%20al%206%20de%20marzo%202026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-03/Informe%20Encue[…]20Gesti%C3%B3n%20P%C3%BAblica%20al%206%20de%20marzo%202026.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-08/25-001803INF_V1_31Jul25%20%28IO%20JULIO%29.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-02/Opinión%20Data_Febrero%202025.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-01/25-001803INF_V1_29Ene25%20%28IO%20ENERO%202025%29.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2024-12/Opinión%20Data%20-Noviembre%202024.pdf"
+      ],
+      "known_source_domains": [
+        "ipsos.com",
+        "elcomercio.pe"
+      ]
+    },
+    {
+      "country_key": "Peru",
+      "series": "IPSOS-PERU21-NATIONAL",
+      "pollster": "IPSOS-PERU21-NATIONAL",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-06",
+      "last_marginal_date": "2026-11-05",
+      "typical_interval_days": 29.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.25
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-06",
+          "date_precision": "day",
+          "sample_size": 1205,
+          "positive": 57.0,
+          "neutral": 18.0,
+          "negative": 25.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-08/Ipsos%20Per%C3%BA21%20-%20Encuesta%20-%20Gesti%C3%B3n%20P%C3%BAblica%20%20al%2006%20de%20agosto%20de%202026.pdf"
+        },
+        {
+          "date": "2026-09-04",
+          "date_precision": "day",
+          "sample_size": 1176,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/INFORME%20P21%20-%20APROBACI%C3%93N%20DE%20AUTORIDADES.pdf"
+        },
+        {
+          "date": "2026-10-08",
+          "date_precision": "day",
+          "sample_size": 1212,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-10/Ipsos%20Per%C3%BA21%20-%20Encuesta%20%20Gesti%C3%B3n%20P%C3%BAblica.pdf"
+        },
+        {
+          "date": "2026-11-05",
+          "date_precision": "day",
+          "sample_size": 1210,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-11/Gesti%C3%B3n%20P%C3%BAblica%20al%2006%20de%20noviembre%20de%202026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-11/Gesti%C3%B3n%20P%C3%BAblica%20al%2006%20de%20noviembre%20de%202026.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-10/Ipsos%20Per%C3%BA21%20-%20Encuesta%20%20Gesti%C3%B3n%20P%C3%BAblica.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/INFORME%20P21%20-%20APROBACI%C3%93N%20DE%20AUTORIDADES.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-08/Ipsos%20Per%C3%BA21%20-%20Encuesta%20-%20Gesti%C3%B3n%20P%C3%BAblica%20%20al%2006%20de%20agosto%20de%202026.pdf"
+      ],
+      "known_source_domains": [
+        "ipsos.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Peru",
+      "series": "APOYOLC",
+      "pollster": "APOYOLC",
+      "last_marginal_date": "2007-12-15",
+      "why_not_requested": "dormant: last marginal 2007-12-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "ATLASINTELAPP",
+      "pollster": "Atlas Intel Approval",
+      "last_marginal_date": "2026-11-27",
+      "why_not_requested": "not due: 18 days since last, next expected after 619"
+    },
+    {
+      "country_key": "Peru",
+      "series": "ATLASINTELIMG",
+      "pollster": "Atlas Intel Image",
+      "last_marginal_date": "2021-04-04",
+      "why_not_requested": "dormant: last marginal 2021-04-04"
+    },
+    {
+      "country_key": "Peru",
+      "series": "CA",
+      "pollster": "CA",
+      "last_marginal_date": "2003-07-05",
+      "why_not_requested": "dormant: last marginal 2003-07-05"
+    },
+    {
+      "country_key": "Peru",
+      "series": "CIMAAPYAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "CIMAAPYDES",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "CIT",
+      "pollster": "Centro de Investigación Territorial",
+      "last_marginal_date": "2024-03-15",
+      "why_not_requested": "dormant: last marginal 2024-03-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2011-05-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Peru",
+      "series": "DATUMLC",
+      "pollster": "Datum International (Labor, Lima and Callao)",
+      "last_marginal_date": "2020-10-05",
+      "why_not_requested": "dormant: last marginal 2020-10-05"
+    },
+    {
+      "country_key": "Peru",
+      "series": "DATUMLCJC",
+      "pollster": "Datum International (Labor, Lima and Callao) Carrion",
+      "last_marginal_date": "1993-07-15",
+      "why_not_requested": "dormant: last marginal 1993-07-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "DATUMURB",
+      "pollster": "Datum International (Labor, National Urban)",
+      "last_marginal_date": "2020-05-21",
+      "why_not_requested": "dormant: last marginal 2020-05-21"
+    },
+    {
+      "country_key": "Peru",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-23",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Peru",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-23",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Peru",
+      "series": "GFKAPR",
+      "pollster": "GfK (Approve Conduciendo)",
+      "last_marginal_date": "2018-09-19",
+      "why_not_requested": "dormant: last marginal 2018-09-19"
+    },
+    {
+      "country_key": "Peru",
+      "series": "GFKEVAL",
+      "pollster": "GfK (Evaluate Conduciendo)",
+      "last_marginal_date": "2013-05-15",
+      "why_not_requested": "dormant: last marginal 2013-05-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "IDICE",
+      "pollster": "Idice del Perú Encuestas de Opinión (Gestión)",
+      "last_marginal_date": "2015-10-15",
+      "why_not_requested": "dormant: last marginal 2015-10-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "IMASEN",
+      "pollster": "Imasen (Gestión, Lima and Callao)",
+      "last_marginal_date": "2004-08-15",
+      "why_not_requested": "dormant: last marginal 2004-08-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "IPSOS-APOYOURB",
+      "pollster": "IPSOS/Apoyo Opinión y Mercado (Gestión, Urban)",
+      "last_marginal_date": "2020-09-12",
+      "why_not_requested": "dormant: last marginal 2020-09-12"
+    },
+    {
+      "country_key": "Peru",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2021-03-26",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Peru",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2023-03-25",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Peru",
+      "series": "PUCPLIMA",
+      "pollster": "Instituto de Opinión Pública Pontificia Universidad Católica del Perú (Gestión, Lima)",
+      "last_marginal_date": "2009-11-15",
+      "why_not_requested": "dormant: last marginal 2009-11-15"
+    },
+    {
+      "country_key": "Peru",
+      "series": "PUCPNAC",
+      "pollster": "Instituto de Opinión Pública Pontificia Universidad Católica del Perú (Gestión, National)",
+      "last_marginal_date": "2011-06-30",
+      "why_not_requested": "dormant: last marginal 2011-06-30"
+    },
+    {
+      "country_key": "Peru",
+      "series": "ULIMA3LC",
+      "pollster": "Grupo de Opinión Pública de la Universidad de Lima (Gobierno, Lima and Callao)",
+      "last_marginal_date": "2006-03-26",
+      "why_not_requested": "dormant: last marginal 2006-03-26"
+    },
+    {
+      "country_key": "Peru",
+      "series": "ULIMALC",
+      "pollster": "Grupo de Opinión Pública de la Universidad de Lima (Gestión, Lima and Callao)",
+      "last_marginal_date": "2010-03-21",
+      "why_not_requested": "dormant: last marginal 2010-03-21"
+    },
+    {
+      "country_key": "Peru",
+      "series": "ULIMANAC",
+      "pollster": "Grupo de Opinión Pública de la Universidad de Lima (Gobierno, National)",
+      "last_marginal_date": "2006-02-26",
+      "why_not_requested": "dormant: last marginal 2006-02-26"
+    },
+    {
+      "country_key": "Peru",
+      "series": "VOXPOPULI",
+      "pollster": "Vox Populi (Gestión)",
+      "last_marginal_date": "2014-09-07",
+      "why_not_requested": "dormant: last marginal 2014-09-07"
+    }
+  ]
+}

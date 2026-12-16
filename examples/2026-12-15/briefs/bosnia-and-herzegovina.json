@@ -1,0 +1,98 @@
+{
+  "brief_version": 1,
+  "country": "Bosnia and Herzegovina",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Bosnia and Herzegovina_GOV": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "Bosnia and Herzegovina_GOV",
+      "series": "IRIGovPerf",
+      "pollster": "International Republican Institute Govt Performance",
+      "office": "government",
+      "question_type": null,
+      "question_wording": "How would you rate the performance of the government of our country?",
+      "method": null,
+      "search_from": "2025-07-08",
+      "last_marginal_date": "2025-07-07",
+      "typical_interval_days": 491.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-03-03",
+          "date_precision": "day",
+          "sample_size": 1225,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 68.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-03-03",
+          "date_precision": "day",
+          "sample_size": 1225,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 68.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-07",
+          "date_precision": "day",
+          "sample_size": 1219,
+          "positive": 13.0,
+          "neutral": null,
+          "negative": 84.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-07",
+          "date_precision": "day",
+          "sample_size": 1219,
+          "positive": 13.0,
+          "neutral": null,
+          "negative": 84.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Bosnia and Herzegovina_GOV",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "GALLUPWORLD_LDR",
+      "last_marginal_date": "2025-09-21",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Bosnia and Herzegovina_GOV",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-11-21",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Bosnia and Herzegovina_PM",
+      "series": "IRIPMTrust",
+      "pollster": "International Republican Institute PM Office Trust",
+      "last_marginal_date": "2022-02-16",
+      "why_not_requested": "dormant: last marginal 2022-02-16"
+    },
+    {
+      "country_key": "Bosnia and Herzegovina_PRES",
+      "series": "IRIPresTrust",
+      "pollster": "International Republican Institute Pres Office Trust",
+      "last_marginal_date": "2022-02-16",
+      "why_not_requested": "dormant: last marginal 2022-02-16"
+    }
+  ]
+}

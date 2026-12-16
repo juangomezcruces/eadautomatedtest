@@ -1,0 +1,413 @@
+{
+  "brief_version": 1,
+  "country": "Philippines",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Philippines": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Philippines",
+      "series": "IRI",
+      "pollster": "International Republican Institute - National Survey",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "How would you rate the performance of…?",
+      "method": null,
+      "search_from": "2025-05-06",
+      "last_marginal_date": "2025-05-05",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-05",
+          "date_precision": "day",
+          "sample_size": 200,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "pdf: PHI-2025-NS-01-Slidedeck-Public-Release"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Philippines",
+      "series": "OCTA",
+      "pollster": "OCTA Resarch - \"Tugon ng Masa\" Survey",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "I have here names of some of our government officials and other organizations. Could you please tell us your opinion of their performance in the past 3 months? Using this board could you tell us whether you are satisfied or dissatisfied or you have never read, heard, or watch anything about him/her?",
+      "method": null,
+      "search_from": "2025-04-06",
+      "last_marginal_date": "2025-04-05",
+      "typical_interval_days": 190.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.833,
+        "share_with_neutral": 0.167
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-10-04",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 65.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.philstar.com/headlines/2024/01/03/2323075/honeymoon-period-over-satisfaction-marcos-sara-down"
+        },
+        {
+          "date": "2023-12-14",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 71.0,
+          "neutral": 20.0,
+          "negative": 9.0,
+          "source": "https://mb.com.ph/2024/2/6/marcos-duterte-trust-approval-ratings-up-in-q4-2023-octa"
+        },
+        {
+          "date": "2024-09-07",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": 12.0,
+          "source": "https://www.pna.gov.ph/articles/1236838"
+        },
+        {
+          "date": "2025-04-05",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 59.0,
+          "neutral": null,
+          "negative": 20.0,
+          "source": "https://mb.com.ph/2025/4/29/president-marcos-still-most-trusted-approved-gov-t-official-octa"
+        }
+      ],
+      "known_source_urls": [
+        "https://mb.com.ph/2025/4/29/president-marcos-still-most-trusted-approved-gov-t-official-octa",
+        "https://www.pna.gov.ph/articles/1236838",
+        "https://mb.com.ph/2024/2/6/marcos-duterte-trust-approval-ratings-up-in-q4-2023-octa",
+        "https://www.philstar.com/headlines/2024/01/03/2323075/honeymoon-period-over-satisfaction-marcos-sara-down",
+        "https://mb.com.ph/2023/4/18/marcos-duterte-maintain-majority-approval-trust-ratings-in-march-2023-octa-survey"
+      ],
+      "known_source_domains": [
+        "mb.com.ph",
+        "philstar.com",
+        "pna.gov.ph"
+      ]
+    },
+    {
+      "country_key": "Philippines",
+      "series": "PUBLICUSASIA",
+      "pollster": "PUBLiCUS Asia",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "How would you rate the overall performance of the following over the past twelve months? Strongly approve, approve, neither, disapprove, strongly disappprove.",
+      "method": "Purposive sample from online research panel.",
+      "search_from": "2025-03-21",
+      "last_marginal_date": "2025-03-20",
+      "typical_interval_days": 92.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.632,
+        "share_with_neutral": 0.474
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-19",
+          "date_precision": "day",
+          "sample_size": 1507,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.publicusasia.com/posts/press%20release/low-ratings-persist-for-govt-officials-institutions-pahayag"
+        },
+        {
+          "date": "2024-09-19",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.publicusasia.com/posts/press%20release/government-officials-institutions-ratings-continue-to-drop-pahayag"
+        },
+        {
+          "date": "2024-12-03",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 38.0,
+          "source": "https://www.publicusasia.com/posts/press%20release/approval-trust-ratings-down-2"
+        },
+        {
+          "date": "2025-03-20",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 19.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://www.publicusasia.com/posts/press%20release/pbbm-hs-romualdezs-rating-nosedive-vp-duterte-regains-approval-trust"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.publicusasia.com/posts/press%20release/pbbm-hs-romualdezs-rating-nosedive-vp-duterte-regains-approval-trust",
+        "https://www.publicusasia.com/posts/press%20release/approval-trust-ratings-down-2",
+        "https://www.publicusasia.com/posts/press%20release/government-officials-institutions-ratings-continue-to-drop-pahayag",
+        "https://www.publicusasia.com/posts/press%20release/low-ratings-persist-for-govt-officials-institutions-pahayag",
+        "https://www.publicusasia.com/posts/press%20release/approval,-trust-ratings-of-government-officials,-institutions-dips-further-pahayag-survey"
+      ],
+      "known_source_domains": [
+        "publicusasia.com",
+        "mb.com.ph"
+      ]
+    },
+    {
+      "country_key": "Philippines",
+      "series": "PULSEASIA",
+      "pollster": "Pulse Asia Executive Approval rating",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Mayroon ako ritong mga pangalan ng ilang mga opisyal ng ating pamahalaan. Pakisabi ninyo ang inyong opinyon tungkol sa pagganap nila ng kanilang tungkulin nitong huling tatlong buwan ng kanilang panunungkulan.Sa pamamagitan po ng board na ito (SHOW RATING BOARD), kayo ba ay TALAGANG APROBADO, APROBADO, MAAARING APROBADO AT MAAARING HINDI APROBADO, HINDI APROBADO, o TALAGANG HINDI APROBADO kay (NAME) sa kanyang pagganap bilang (POSITION) o wala pa kayong nabasa o narinig na kahit na ano tungkol sa kanya kahit na kailan?",
+      "method": null,
+      "search_from": "2025-05-10",
+      "last_marginal_date": "2025-05-09",
+      "typical_interval_days": 51.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.816,
+        "share_with_neutral": 0.145
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-26",
+          "date_precision": "day",
+          "sample_size": 2400,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://pulseasia.ph/wp-content/uploads/2025/05/PB-February-2025-General-Report.pdf"
+        },
+        {
+          "date": "2025-03-29",
+          "date_precision": "day",
+          "sample_size": 2400,
+          "positive": 25.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://pulseasia.ph/wp-content/uploads/2025/05/UB-March-2025-General-Report.pdf"
+        },
+        {
+          "date": "2025-04-24",
+          "date_precision": "day",
+          "sample_size": 2400,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://pulseasia.ph/wp-content/uploads/2025/05/PB-April-2025-General-Report.pdf"
+        },
+        {
+          "date": "2025-05-09",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://pulseasia.ph/wp-content/uploads/2025/05/PB-May-2025-General-Report.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://pulseasia.ph/wp-content/uploads/2025/05/PB-May-2025-General-Report.pdf",
+        "https://pulseasia.ph/wp-content/uploads/2025/05/PB-April-2025-General-Report.pdf",
+        "https://pulseasia.ph/wp-content/uploads/2025/05/UB-March-2025-General-Report.pdf",
+        "https://pulseasia.ph/wp-content/uploads/2025/05/PB-February-2025-General-Report.pdf",
+        "https://pulseasia.ph/wp-content/uploads/2025/05/PB-January-2025-General-Report.pdf"
+      ],
+      "known_source_domains": [
+        "pulseasia.ph",
+        "newsinfo.inquirer.net",
+        "angus-reid.com",
+        "ellentordesillas.com",
+        "philstar.com"
+      ]
+    },
+    {
+      "country_key": "Philippines",
+      "series": "RP_MDF",
+      "pollster": "RP-Mission and Development Foundation",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Job Performance -- Approve or Disapprove",
+      "method": null,
+      "search_from": "2025-09-06",
+      "last_marginal_date": "2025-09-05",
+      "typical_interval_days": 759.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.333,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-07-10",
+          "date_precision": "day",
+          "sample_size": 3500,
+          "positive": 77.0,
+          "neutral": null,
+          "negative": 18.0,
+          "source": "https://rpmd.ph/"
+        },
+        {
+          "date": "2022-03-22",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://rpmd.ph/"
+        },
+        {
+          "date": "2025-09-05",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 70.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.manilatimes.net/2025/09/13/news/national/marcos-keeps-high-ratings-in-survey/2183634"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.manilatimes.net/2025/09/13/news/national/marcos-keeps-high-ratings-in-survey/2183634",
+        "https://rpmd.ph/"
+      ],
+      "known_source_domains": [
+        "rpmd.ph",
+        "manilatimes.net"
+      ]
+    },
+    {
+      "country_key": "Philippines",
+      "series": "SWS",
+      "pollster": "Social Weather Stations",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "Please tell me how satisfied or dissatisfied you are in the performance of [NAME] as President of the Philippines: Very Satisfied, Somewhat Satisfied, Undecided if Satisfied or Dissatisfied, Somewhat Dissatisfied, Very Dissatisfied",
+      "method": null,
+      "search_from": "2025-12-01",
+      "last_marginal_date": "2025-11-30",
+      "typical_interval_days": 112.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.141
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-18",
+          "date_precision": "day",
+          "sample_size": 2160,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20250115124925"
+        },
+        {
+          "date": "2025-06-29",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 46.0,
+          "neutral": 19.0,
+          "negative": 36.0,
+          "source": "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20250930190641"
+        },
+        {
+          "date": "2025-09-30",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 39.0,
+          "neutral": 17.0,
+          "negative": 44.0,
+          "source": "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20260203182501"
+        },
+        {
+          "date": "2025-11-30",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 40.0,
+          "neutral": 17.0,
+          "negative": 43.0,
+          "source": "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20260203182501"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20260203182501",
+        "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20250930190641",
+        "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20250115124925",
+        "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20240801212714",
+        "https://www.sws.org.ph/swsmain/artcldisppage/?artcsyscode=ART-20240314101158"
+      ],
+      "known_source_domains": [
+        "sws.org.ph",
+        "angus-reid.com",
+        "gmanetwork.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Philippines",
+      "series": "ASIANBAROMETER",
+      "pollster": "Asian Barometer",
+      "last_marginal_date": "2018-12-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Philippines",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2010-06-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Philippines",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Philippines",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Philippines",
+      "series": "IBON",
+      "pollster": "Ibon",
+      "last_marginal_date": "2015-05-23",
+      "why_not_requested": "dormant: last marginal 2015-05-23"
+    },
+    {
+      "country_key": "Philippines",
+      "series": "WRNumero",
+      "pollster": "WR Numero",
+      "last_marginal_date": "2024-09-23",
+      "why_not_requested": "dormant: last marginal 2024-09-23"
+    }
+  ]
+}

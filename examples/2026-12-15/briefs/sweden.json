@@ -1,0 +1,184 @@
+{
+  "brief_version": 1,
+  "country": "Sweden",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Sweden": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Sweden",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Approval Tracker",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.096
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.0,
+          "neutral": 10.0,
+          "negative": 55.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.0,
+          "neutral": 12.0,
+          "negative": 53.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh20",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Sweden",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "\"Do you approve or disapprove of the government's record to date?\"",
+      "method": null,
+      "search_from": "2024-12-18",
+      "last_marginal_date": "2024-12-17",
+      "typical_interval_days": 32.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-16",
+          "date_precision": "day",
+          "sample_size": 1011,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Oct24.pdf"
+        },
+        {
+          "date": "2024-10-24",
+          "date_precision": "day",
+          "sample_size": 1007,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Oct24.pdf"
+        },
+        {
+          "date": "2024-11-25",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec24.pdf"
+        },
+        {
+          "date": "2024-12-17",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec24.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec24.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Oct24.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Aug24_lEbyhNM.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Jul24.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Jun24.pdf"
+      ],
+      "known_source_domains": [
+        "d3nkl3psvxxpe9.cloudfront.net",
+        "docs.cdn.yougov.com",
+        "d25d2506sfb94s.cloudfront.net"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Sweden",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2006-11-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Sweden",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-27",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Sweden",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-08",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Sweden",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-06-08",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Sweden",
+      "series": "SOM",
+      "pollster": "Som Government Approval",
+      "last_marginal_date": "2020-11-15",
+      "why_not_requested": "dormant: last marginal 2020-11-15"
+    }
+  ]
+}

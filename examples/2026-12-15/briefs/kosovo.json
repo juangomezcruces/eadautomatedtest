@@ -1,0 +1,140 @@
+{
+  "brief_version": 1,
+  "country": "Kosovo",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Kosovo_Gov": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "Kosovo_Gov",
+      "series": "IRI-Performance",
+      "pollster": "International Republican Institute",
+      "office": "government",
+      "question_type": "Performance",
+      "question_wording": "How would you rate the performance of the national government?",
+      "method": null,
+      "search_from": "2025-06-26",
+      "last_marginal_date": "2025-06-25",
+      "typical_interval_days": 357.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.25
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-03-13",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 56.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-03-04",
+          "date_precision": "day",
+          "sample_size": 1203,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-05-27",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 70.0,
+          "neutral": 1.0,
+          "negative": 30.0,
+          "source": "Pdf: 2024-Kosovo-National-Poll"
+        },
+        {
+          "date": "2025-06-25",
+          "date_precision": "day",
+          "sample_size": 1164,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Kosovo_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-25",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Kosovo_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-25",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Kosovo_Gov",
+      "series": "NDIGovTrust",
+      "pollster": "National Democratic Institute Government Trustworthiness",
+      "last_marginal_date": "2021-05-06",
+      "why_not_requested": "dormant: last marginal 2021-05-06"
+    },
+    {
+      "country_key": "Kosovo_Gov",
+      "series": "UNDP Public Pulse_GOV",
+      "pollster": "UNDP Public Pulse Satisfaction Executive Cabinet",
+      "last_marginal_date": "2018-11-15",
+      "why_not_requested": "dormant: last marginal 2018-11-15"
+    },
+    {
+      "country_key": "Kosovo_PM",
+      "series": "IRIPMTrust",
+      "pollster": "International Republican Institute PM Office Trust",
+      "last_marginal_date": "2024-05-27",
+      "why_not_requested": "dormant: last marginal 2024-05-27"
+    },
+    {
+      "country_key": "Kosovo_PM",
+      "series": "UNDP Public Pulse_GOV",
+      "pollster": "UNDP Public Pulse_GOV",
+      "last_marginal_date": "2021-11-15",
+      "why_not_requested": "dormant: last marginal 2021-11-15"
+    },
+    {
+      "country_key": "Kosovo_PM",
+      "series": "UNDP Public Pulse_PM",
+      "pollster": "UNDP Public Pulse Satisfaction Prime Minister",
+      "last_marginal_date": "2024-05-07",
+      "why_not_requested": "dormant: last marginal 2024-05-07"
+    },
+    {
+      "country_key": "Kosovo_Pres",
+      "series": "IRIPresFav",
+      "pollster": "International Republican Institute Pres Office Favorability",
+      "last_marginal_date": "2024-05-27",
+      "why_not_requested": "dormant: last marginal 2024-05-27"
+    },
+    {
+      "country_key": "Kosovo_Pres",
+      "series": "NDIPresTrust",
+      "pollster": "National Democratic Institute President Trustworthiness",
+      "last_marginal_date": "2021-05-06",
+      "why_not_requested": "dormant: last marginal 2021-05-06"
+    },
+    {
+      "country_key": "Kosovo_Pres",
+      "series": "UNDP Public Pulse_Pres",
+      "pollster": "UNDP Public Pulse Satisfaction President",
+      "last_marginal_date": "2024-05-07",
+      "why_not_requested": "dormant: last marginal 2024-05-07"
+    }
+  ]
+}

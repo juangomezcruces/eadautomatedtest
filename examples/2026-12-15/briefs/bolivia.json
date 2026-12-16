@@ -1,0 +1,437 @@
+{
+  "brief_version": 1,
+  "country": "Bolivia",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Bolivia": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Bolivia",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2026-11-10",
+      "last_marginal_date": "2026-11-09",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.414
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-10",
+          "date_precision": "day",
+          "sample_size": 3793,
+          "positive": 50.5,
+          "neutral": 4.6,
+          "negative": 44.9,
+          "source": "https://cbglobaldata.com/agosto-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-09-11",
+          "date_precision": "day",
+          "sample_size": 3778,
+          "positive": 41.6,
+          "neutral": 4.8,
+          "negative": 53.6,
+          "source": "https://cbglobaldata.com/septiembre-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-10-08",
+          "date_precision": "day",
+          "sample_size": 2775,
+          "positive": 41.1,
+          "neutral": 5.4,
+          "negative": 53.5,
+          "source": "https://cbglobaldata.com/octubre-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-11-09",
+          "date_precision": "day",
+          "sample_size": 2768,
+          "positive": 40.2,
+          "neutral": 4.2,
+          "negative": 55.6,
+          "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/octubre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/septiembre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/agosto-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/julio-2026-ranking-presidentes-de-latinoamerica/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "cbglobaldata.com"
+      ]
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CIDGALLUPAPP",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-16",
+      "last_marginal_date": "2025-02-15",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/cidgallup/status/1800299573899915483?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1800299573899915483%7Ctwgr%5E3428fba7bc76f7d4d9a0fcd3abf73945689f0322%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Felsalvadorinenglish.com%2F2024%2F06%2F11%2Fnayib-bukele-begins-second-term-with-strong-92-approval-rating%2F"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/cidgallup/status/1800299573899915483?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1800299573899915483%7Ctwgr%5E3428fba7bc76f7d4d9a0fcd3abf73945689f0322%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Felsalvadorinenglish.com%2F2024%2F06%2F11%2Fnayib-bukele-begins-second-term-with-strong-92-approval-rating%2F"
+      ],
+      "known_source_domains": [
+        "x.com"
+      ]
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "DIAGNOSIS",
+      "pollster": "Diagnosis (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Aprueba o desaprueba la Gestión del Presidente [nombre]?",
+      "method": null,
+      "search_from": "2025-03-28",
+      "last_marginal_date": "2025-03-27",
+      "typical_interval_days": 45.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.643,
+        "share_with_neutral": 0.607
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-05-05",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 34.0,
+          "neutral": 14.0,
+          "negative": 52.0,
+          "source": "https://informes.diagnosisestudios.com/58-24-aprobacion-del-presidente-16"
+        },
+        {
+          "date": "2024-06-23",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 28.0,
+          "neutral": 17.0,
+          "negative": 55.0,
+          "source": "https://informes.diagnosisestudios.com/58-24-aprobacion-del-presidente-16"
+        },
+        {
+          "date": "2024-09-22",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 22.0,
+          "neutral": 21.0,
+          "negative": 57.0,
+          "source": "https://informes.diagnosisestudios.com/69-24-aprobacion-de-la-gestion-del-presidente"
+        },
+        {
+          "date": "2025-03-27",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 15.0,
+          "neutral": 18.0,
+          "negative": 57.0,
+          "source": "https://correodelsur.com/politica/20250403/encuesta-arce-registra-una-aprobacion-del-17-y-evo-tiene-la-peor-imagen-negativa.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://correodelsur.com/politica/20250403/encuesta-arce-registra-una-aprobacion-del-17-y-evo-tiene-la-peor-imagen-negativa.html",
+        "https://informes.diagnosisestudios.com/69-24-aprobacion-de-la-gestion-del-presidente",
+        "https://informes.diagnosisestudios.com/58-24-aprobacion-del-presidente-16",
+        "https://informes.diagnosisestudios.com/27-24-aprobacion-de-la-gestion-del-presidente-14",
+        "https://informes.diagnosisestudios.com/13-24-aprobacion-del-presidente-14"
+      ],
+      "known_source_domains": [
+        "informes.diagnosisestudios.com",
+        "correodelsur.com"
+      ]
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "DIAGNOSIS_OPINION",
+      "pollster": "Diagnosis (Opinón)",
+      "office": "executive",
+      "question_type": "Opinón",
+      "question_wording": "¿Tiene usted una opinión positiva o negativa de [nombre]?",
+      "method": null,
+      "search_from": "2025-03-28",
+      "last_marginal_date": "2025-03-27",
+      "typical_interval_days": 56.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.286,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-12-15",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://informes.diagnosisestudios.com/153-23-la-opinion-publica-el-2023"
+        },
+        {
+          "date": "2024-01-21",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 34.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "https://informes.diagnosisestudios.com/10-24-favorabilidad-de-lideres-politicos-10"
+        },
+        {
+          "date": "2024-04-07",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 36.0,
+          "source": "https://informes.diagnosisestudios.com/40-24-favorabilidad-de-lideres-11#slide-5022"
+        },
+        {
+          "date": "2025-03-27",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 67.0,
+          "source": "https://correodelsur.com/politica/20250403/encuesta-arce-registra-una-aprobacion-del-17-y-evo-tiene-la-peor-imagen-negativa.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://correodelsur.com/politica/20250403/encuesta-arce-registra-una-aprobacion-del-17-y-evo-tiene-la-peor-imagen-negativa.html",
+        "https://informes.diagnosisestudios.com/40-24-favorabilidad-de-lideres-11#slide-5022",
+        "https://informes.diagnosisestudios.com/10-24-favorabilidad-de-lideres-politicos-10",
+        "https://informes.diagnosisestudios.com/153-23-la-opinion-publica-el-2023",
+        "https://informes.diagnosisestudios.com/118-23-intencion-de-voto-10"
+      ],
+      "known_source_domains": [
+        "informes.diagnosisestudios.com",
+        "correodelsur.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Bolivia",
+      "series": "CAPTURA",
+      "pollster": "Captura (Gestión)",
+      "last_marginal_date": "2017-10-02",
+      "why_not_requested": "dormant: last marginal 2017-10-02"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "CIESMORI",
+      "pollster": "CiesMori (Gestión)",
+      "last_marginal_date": "2019-06-15",
+      "why_not_requested": "dormant: last marginal 2019-06-15"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "CIMAAPOYOAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-03-15",
+      "why_not_requested": "dormant: last marginal 2011-03-15"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "CIMAAPOYODESMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño",
+      "last_marginal_date": "2011-03-15",
+      "why_not_requested": "dormant: last marginal 2011-03-15"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "CULTURAINTERACTIVAGES",
+      "pollster": "Cultura Interactiva/Research & Métrics Consulting (internet)",
+      "last_marginal_date": "2023-01-09",
+      "why_not_requested": "dormant: last marginal 2023-01-09"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "DATASIETE",
+      "pollster": "Data Siete (Gestión)",
+      "last_marginal_date": "2015-02-15",
+      "why_not_requested": "dormant: last marginal 2015-02-15"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "EQUIPOS_MORI",
+      "pollster": "Equipos MORI (Gestión)",
+      "last_marginal_date": "2018-01-18",
+      "why_not_requested": "dormant: last marginal 2018-01-18"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "GREENBERG_APP",
+      "pollster": "Greenberg, Quinlan & Rosner (approval)",
+      "last_marginal_date": "2009-07-30",
+      "why_not_requested": "dormant: last marginal 2009-07-30"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "GREENBERG_FAV",
+      "pollster": "Greenberg, Quinlan & Rosner (favorable)",
+      "last_marginal_date": "2003-07-21",
+      "why_not_requested": "dormant: last marginal 2003-07-21"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "GREENBERG_JOB",
+      "pollster": "Greenberg, Quinlan & Rosner (job rating)",
+      "last_marginal_date": "2002-11-13",
+      "why_not_requested": "dormant: last marginal 2002-11-13"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "IPSOS_APOYO",
+      "pollster": "IPSOS Apoyo (Gestión)",
+      "last_marginal_date": "2020-11-26",
+      "why_not_requested": "dormant: last marginal 2020-11-26"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "IPSOS_CALLOMNIBUS",
+      "pollster": "IPSOS Call Omnibus - Eje Troncal (Gestión)",
+      "last_marginal_date": "2020-07-29",
+      "why_not_requested": "dormant: last marginal 2020-07-29"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "IPSOS_CIESMORI",
+      "pollster": "IPSOS-CIESMORI (merged 2022)",
+      "last_marginal_date": "2026-11-25",
+      "why_not_requested": "not due: 20 days since last, next expected after 21"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2026-05-03",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2024-09-22",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "MERCADOSMUESTRAS",
+      "pollster": "Mercados y Muestras (Gestión)",
+      "last_marginal_date": "2020-08-11",
+      "why_not_requested": "dormant: last marginal 2020-08-11"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "MORAYARAUJO",
+      "pollster": "Mora y Araujo",
+      "last_marginal_date": "2007-12-05",
+      "why_not_requested": "dormant: last marginal 2007-12-05"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "QSOCIALNOW",
+      "pollster": "Q Social Now",
+      "last_marginal_date": "2021-02-21",
+      "why_not_requested": "dormant: last marginal 2021-02-21"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "RADIOFIDES",
+      "pollster": "Radio Fides",
+      "last_marginal_date": "2011-02-13",
+      "why_not_requested": "dormant: last marginal 2011-02-13"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "RADIOFIDESTRUST",
+      "pollster": "Radio Fides",
+      "last_marginal_date": "2012-04-29",
+      "why_not_requested": "dormant: last marginal 2012-04-29"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "REDATB",
+      "pollster": "Red ATB Q Social Now (Gestión)",
+      "last_marginal_date": "2021-11-08",
+      "why_not_requested": "dormant: last marginal 2021-11-08"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "TALCUAL",
+      "pollster": "Tal Cual (Gestión)",
+      "last_marginal_date": "2019-05-15",
+      "why_not_requested": "dormant: last marginal 2019-05-15"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "TALCUALFAV",
+      "pollster": "Tal Cual (Opinión)",
+      "last_marginal_date": "2016-10-25",
+      "why_not_requested": "dormant: last marginal 2016-10-25"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "UNIVERSIDADES",
+      "pollster": "Carreras de Derecho UMSA, UMSS y UAGRM (Gestión)",
+      "last_marginal_date": "2009-08-12",
+      "why_not_requested": "dormant: last marginal 2009-08-12"
+    },
+    {
+      "country_key": "Bolivia",
+      "series": "USFASIS",
+      "pollster": "USFASIS",
+      "last_marginal_date": "2004-01-15",
+      "why_not_requested": "dormant: last marginal 2004-01-15"
+    }
+  ]
+}

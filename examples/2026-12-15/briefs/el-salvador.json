@@ -1,0 +1,624 @@
+{
+  "brief_version": 1,
+  "country": "El Salvador",
+  "as_of": "2026-12-15",
+  "offices": {
+    "El Salvador": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)",
+    "El Savador": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "El Salvador",
+      "series": "CIDGALLUP",
+      "pollster": "CID-Gallup (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "¿Diría que ha desempeñado sus labores muy bien, algo bien, ni bien ni mal, algo mal o muy mal?",
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": 126.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.881,
+        "share_with_neutral": 0.72
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-01-27",
+          "date_precision": "day",
+          "sample_size": 1202,
+          "positive": 90.0,
+          "neutral": null,
+          "negative": 4.0,
+          "source": "https://www.calameo.com/read/00648062789a4ac1f695e?page=5"
+        },
+        {
+          "date": "2023-06-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 90.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 89.0,
+          "neutral": 7.0,
+          "negative": 4.0,
+          "source": "https://x.com/cidgallup/status/1839665645341810749"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 83.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/cidgallup/status/1839665645341810749",
+        "https://www.calameo.com/read/00648062789a4ac1f695e?page=5",
+        "https://espectador.online/presidente-ceren-evaluado-negativamente-segun-encuesta-cid-gallup/",
+        "https://issuu.com/ultimahorasv1/docs/estudio_de_opinio_n_pu_blica__104_e",
+        "http://agn.com.gt/2016/03/cid-gallup-presidente-morales-el-mejor-evaluado/"
+      ],
+      "known_source_domains": [
+        "calameo.com",
+        "issuu.com",
+        "compolitica.com",
+        "diarioextra.com",
+        "agn.com.gt"
+      ]
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CID-Gallup (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o desaprueba la gestión del Presidente?",
+      "method": null,
+      "search_from": "2025-09-16",
+      "last_marginal_date": "2025-09-15",
+      "typical_interval_days": 122.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.685,
+        "share_with_neutral": 0.019
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-05-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 92.0,
+          "neutral": null,
+          "negative": 6.0,
+          "source": "https://x.com/cidgallup/status/1800299573899915483?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1800299573899915483%7Ctwgr%5E3428fba7bc76f7d4d9a0fcd3abf73945689f0322%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Felsalvadorinenglish.com%2F2024%2F06%2F11%2Fnayib-bukele-begins-second-term-with-strong-92-approval-rating%2F"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 90.0,
+          "neutral": null,
+          "negative": 5.0,
+          "source": "https://x.com/El_SalvadorINFO/status/1861835885567672521"
+        },
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 91.0,
+          "neutral": null,
+          "negative": 6.0,
+          "source": "https://x.com/El_SalvadorINFO/status/1861835885567672522"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 87.0,
+          "neutral": null,
+          "negative": 8.0,
+          "source": "https://x.com/Frentea_Frente/status/1965771377602122026"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/Frentea_Frente/status/1965771377602122026",
+        "https://x.com/El_SalvadorINFO/status/1861835885567672522",
+        "https://x.com/El_SalvadorINFO/status/1861835885567672521",
+        "https://x.com/cidgallup/status/1800299573899915483?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1800299573899915483%7Ctwgr%5E3428fba7bc76f7d4d9a0fcd3abf73945689f0322%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Felsalvadorinenglish.com%2F2024%2F06%2F11%2Fnayib-bukele-begins-second-term-with-strong-92-approval-rating%2F",
+        "https://twitter.com/AmericaElige/status/1727480866866356250"
+      ],
+      "known_source_domains": [
+        "laprensagrafica.com",
+        "x.com",
+        "cidgallup.com",
+        "twitter.com",
+        "angus-reid.com"
+      ]
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "CIDGALLUPFAV",
+      "pollster": "CID-Gallup (Opinión)",
+      "office": "executive",
+      "question_type": "Opinión",
+      "question_wording": "¿Tiene usted una opinión favorable o desfavorable del presidente [NOMBRE]?",
+      "method": null,
+      "search_from": "2025-05-16",
+      "last_marginal_date": "2025-05-15",
+      "typical_interval_days": 128.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.75,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-09-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 90.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 93.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://twitter.com/cidgallup/status/1766098255899742260/photo/1"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 89.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/cidgallup/status/1852496127800528997"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 86.0,
+          "neutral": null,
+          "negative": 10.0,
+          "source": "https://www.youtube.com/watch?v=iJNpEKOhDCs"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.youtube.com/watch?v=iJNpEKOhDCs",
+        "https://x.com/cidgallup/status/1852496127800528997",
+        "https://twitter.com/cidgallup/status/1766098255899742260/photo/1",
+        "https://es.slideshare.net/CIDGallup/nayib-bukele-y-ernesto-muyshondt-las-personalidades-con-mejor-imagen-a-nivel-nacional",
+        "https://www.laprensagrafica.com/elsalvador/Bukele-con-91--de-aprobacion-segun-encuesta-de-enero-de-Cid-Gallup-20200116-0225.html"
+      ],
+      "known_source_domains": [
+        "lh4.ggpht.com",
+        "laprensagrafica.com",
+        "diariocolatino.com",
+        "centralamericadata.com",
+        "diario1.com"
+      ]
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "LPGDATOS",
+      "pollster": "LPGDatos (Trabajo)",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "¿Usted aprueba o desaprueba el trabajo que ha realizado [NOMBRE} como presidente hasta el momento?",
+      "method": null,
+      "search_from": "2026-01-26",
+      "last_marginal_date": "2026-01-25",
+      "typical_interval_days": 110.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.614,
+        "share_with_neutral": 0.018
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-02-15",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 91.0,
+          "neutral": null,
+          "negative": 6.9,
+          "source": "https://www.laprensagrafica.com/lpgdatos/LPG-Datos--Bukele-arranca-2023-con-91--de-aprobacion-20230314-0090.html"
+        },
+        {
+          "date": "2023-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 80.8,
+          "neutral": null,
+          "negative": null,
+          "source": "https://twitter.com/contra_punto/status/1671304454380068865"
+        },
+        {
+          "date": "2025-05-20",
+          "date_precision": "day",
+          "sample_size": 1518,
+          "positive": 85.2,
+          "neutral": null,
+          "negative": 10.8,
+          "source": "https://www.laprensagrafica.com/Bukele-cierra-sexto-ano-con-85.2--de-aprobacion-l202506010002.html"
+        },
+        {
+          "date": "2026-01-25",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 91.9,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.laprensagrafica.com/elsalvador/bukele-cierra-el-2025-con-aumento-en-aprobacion-20260204-0105.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.laprensagrafica.com/elsalvador/bukele-cierra-el-2025-con-aumento-en-aprobacion-20260204-0105.html",
+        "https://www.laprensagrafica.com/Bukele-cierra-sexto-ano-con-85.2--de-aprobacion-l202506010002.html",
+        "https://twitter.com/contra_punto/status/1671304454380068865",
+        "https://www.laprensagrafica.com/lpgdatos/LPG-Datos--Bukele-arranca-2023-con-91--de-aprobacion-20230314-0090.html",
+        "https://www.laprensagrafica.com/lpgdatos/LPG-Datos--Bukele-cierra-su-tercer-ano-con-87--de-aprobacion-20220531-0082.html"
+      ],
+      "known_source_domains": [
+        "laprensagrafica.com",
+        "angus-reid.com",
+        "infolatam.com",
+        "centralamericadata.com",
+        "transparenciaactiva.gob.sv"
+      ]
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "M&R",
+      "pollster": "M&R Consultores-Panóptico de Opinión Pública (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Agrada v. Desagrada",
+      "method": null,
+      "search_from": "2025-11-06",
+      "last_marginal_date": "2025-11-05",
+      "typical_interval_days": 117.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.333,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-12-21",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 86.6,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.myrconsultores.com/mr-pop-centroamerica-y-paises-circundantes/?fbclid=IwAR0mYwV-sPObEDAF7y34lQFSJF3Fd5tpdekK1WkAhJc-RlIIF_r8jXkIwDo"
+        },
+        {
+          "date": "2024-09-26",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 83.9,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.myrconsultores.com/aprobacion-gestion-de-gobiernos-de-las-americas-2do-cuatrimestre-2024/"
+        },
+        {
+          "date": "2025-07-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 87.1,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.myrconsultores.com/aprobacion-gestion-de-gobiernos-de-las-americas-10ma-ola-2025/"
+        },
+        {
+          "date": "2025-11-05",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 88.3,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.myrconsultores.com/coyuntura-yaprobacion-gestion-de-gobiernos-11va-ola/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.myrconsultores.com/coyuntura-yaprobacion-gestion-de-gobiernos-11va-ola/",
+        "https://www.myrconsultores.com/aprobacion-gestion-de-gobiernos-de-las-americas-10ma-ola-2025/",
+        "https://www.myrconsultores.com/aprobacion-gestion-de-gobiernos-de-las-americas-2do-cuatrimestre-2024/",
+        "https://www.myrconsultores.com/mr-pop-centroamerica-y-paises-circundantes/?fbclid=IwAR0mYwV-sPObEDAF7y34lQFSJF3Fd5tpdekK1WkAhJc-RlIIF_r8jXkIwDo"
+      ],
+      "known_source_domains": [
+        "myrconsultores.com"
+      ]
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "TRESEARCH",
+      "pollster": "TResearch",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-04-16",
+      "last_marginal_date": "2025-04-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.625,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 92.9,
+          "neutral": null,
+          "negative": 5.3,
+          "source": "https://www.calameo.com/read/006480627c1ecb591bded?page=6"
+        },
+        {
+          "date": "2024-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 95.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/lanoticiasv/status/1768283575621681543?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1768283575621681543%7Ctwgr%5E82733391a8b6801f93ea8d8de227fe451dadcf53%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Felsalvadorinenglish.com%2F2024%2F03%2F14%2Fpresident-nayib-bukeles-high-approval-soars-after-reelection-victory%2F"
+        },
+        {
+          "date": "2024-07-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 93.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.mitofsky.mx/post/ranking-mitofsky-de-aprobacion-de-mandatarios-en-america-y-el-mundo-julio-2024"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 91.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.mitofsky.mx/post/ranking-mitofsky-de-aprobacion-de-mandatarios-en-america-y-el-mundo-julio-2024",
+        "https://x.com/lanoticiasv/status/1768283575621681543?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1768283575621681543%7Ctwgr%5E82733391a8b6801f93ea8d8de227fe451dadcf53%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Felsalvadorinenglish.com%2F2024%2F03%2F14%2Fpresident-nayib-bukeles-high-approval-soars-after-reelection-victory%2F",
+        "https://www.calameo.com/read/006480627c1ecb591bded?page=6",
+        "https://www.contrapunto.com.sv/buekele-mejor-evaluado-de-latam-y-goes-aprobado-por-el-93/",
+        "https://twitter.com/RealTimeDataOk/status/1473709034725326848/photo/1"
+      ],
+      "known_source_domains": [
+        "calameo.com",
+        "twitter.com",
+        "contrapunto.com.sv",
+        "x.com",
+        "mitofsky.mx"
+      ]
+    },
+    {
+      "country_key": "El Savador",
+      "series": "CIDGALLUP",
+      "pollster": "CIDGALLUP",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-05-16",
+      "last_marginal_date": "2025-05-15",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 84.0,
+          "neutral": null,
+          "negative": 5.0,
+          "source": "https://www.youtube.com/watch?v=iJNpEKOhDCs"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.youtube.com/watch?v=iJNpEKOhDCs"
+      ],
+      "known_source_domains": [
+        "youtube.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "El Salvador",
+      "series": "BORGEYASOCGES",
+      "pollster": "Borge y Asociados (Gestión)",
+      "last_marginal_date": "2023-07-26",
+      "why_not_requested": "dormant: last marginal 2023-07-26"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "CIESCA_CENTROAMERICA",
+      "pollster": "CIESCA_CENTROAMERICA",
+      "last_marginal_date": "2023-05-15",
+      "why_not_requested": "dormant: last marginal 2023-05-15"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "CIMABORGEAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "CIMABORGEDESEM",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "CIOPS",
+      "pollster": "CIOPS",
+      "last_marginal_date": "2010-04-18",
+      "why_not_requested": "dormant: last marginal 2010-04-18"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "DISRUPTIVA",
+      "pollster": "Disruptiva (Opinion)",
+      "last_marginal_date": "2024-01-08",
+      "why_not_requested": "dormant: last marginal 2024-01-08"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "FUNDAUNGO",
+      "pollster": "Fundacion Manuel Ungo",
+      "last_marginal_date": "2024-01-17",
+      "why_not_requested": "dormant: last marginal 2024-01-17"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-17",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-17",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "IUDOPACT",
+      "pollster": "Instituto Universitario de Opinión Pública UCA (Actuación)",
+      "last_marginal_date": "2004-09-15",
+      "why_not_requested": "dormant: last marginal 2004-09-15"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "IUDOPAPP",
+      "pollster": "Instituto Universitario de Opinión Pública UCA (Approve)",
+      "last_marginal_date": "2024-06-20",
+      "why_not_requested": "dormant: last marginal 2024-06-20"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "IUDOPDES",
+      "pollster": "Instituto Universitario de Opinión Pública UCA (Desempeño)",
+      "last_marginal_date": "2024-06-20",
+      "why_not_requested": "dormant: last marginal 2024-06-20"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "IUDOPGES",
+      "pollster": "Instituto Universitario de Opinión Pública UCA (Gestión)",
+      "last_marginal_date": "2018-05-01",
+      "why_not_requested": "dormant: last marginal 2018-05-01"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "IUDOPGOB",
+      "pollster": "Instituto Universitario de Opinión Pública UCA (Gobernar)",
+      "last_marginal_date": "2019-05-07",
+      "why_not_requested": "dormant: last marginal 2019-05-07"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "IUDOPHAC3",
+      "pollster": "Instituto Universitario de Opinión Pública UCA 3 (Haciendo)",
+      "last_marginal_date": "2020-06-13",
+      "why_not_requested": "dormant: last marginal 2020-06-13"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "IUDOPHAC4",
+      "pollster": "Instituto Universitario de Opinión Pública UCA 4 (Haciendo)",
+      "last_marginal_date": "2024-06-20",
+      "why_not_requested": "dormant: last marginal 2024-06-20"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "JABESPERF",
+      "pollster": "Jabes-JBS (Desempeño)",
+      "last_marginal_date": "2009-12-30",
+      "why_not_requested": "dormant: last marginal 2009-12-30"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "JABESSAT",
+      "pollster": "Jabes-JBS (Gobierno)",
+      "last_marginal_date": "2011-10-15",
+      "why_not_requested": "dormant: last marginal 2011-10-15"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2021-06-04",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2024-10-09",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "MITOFSKY",
+      "pollster": "Mitofsky (Gobernar)",
+      "last_marginal_date": "2018-01-15",
+      "why_not_requested": "dormant: last marginal 2018-01-15"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "RIVERA",
+      "pollster": "RIVERA",
+      "last_marginal_date": "2003-05-22",
+      "why_not_requested": "dormant: last marginal 2003-05-22"
+    },
+    {
+      "country_key": "El Salvador",
+      "series": "STATISTA",
+      "pollster": "Statista",
+      "last_marginal_date": "2024-06-15",
+      "why_not_requested": "dormant: last marginal 2024-06-15"
+    }
+  ]
+}

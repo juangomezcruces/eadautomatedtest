@@ -1,0 +1,1111 @@
+{
+  "brief_version": 1,
+  "country": "Chile",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Chile": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Chile",
+      "series": "ACTIVA",
+      "pollster": "Activa Research",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "\"Independientemente de tu posición política, ¿apruebas o desapruebas la forma en que Sebastián Piñera está conduciendo su Gobierno?\"",
+      "method": null,
+      "search_from": "2026-03-14",
+      "last_marginal_date": "2026-03-13",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.917
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-29",
+          "date_precision": "day",
+          "sample_size": 1403,
+          "positive": 29.8,
+          "neutral": 12.8,
+          "negative": 57.4,
+          "source": "https://chile.activasite.com/wp-content/uploads/2025/12/251009_PULSO_CIUDADANO_DICIEMBRE_25_1230_V4.pdf"
+        },
+        {
+          "date": "2026-01-29",
+          "date_precision": "day",
+          "sample_size": 1054,
+          "positive": 30.4,
+          "neutral": 11.2,
+          "negative": 58.4,
+          "source": "https://chile.activasite.com/estudios/pulso-ciudadano-enero-2026-boric-kast/"
+        },
+        {
+          "date": "2026-02-27",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 31.3,
+          "neutral": 11.9,
+          "negative": 56.9,
+          "source": "https://chile.activasite.com/estudios/pulso-ciudadano-febrero-2026-el-presidente-gabriel-boric-termina-con-una-aprobacion-de-un-313/"
+        },
+        {
+          "date": "2026-03-13",
+          "date_precision": "day",
+          "sample_size": 1024,
+          "positive": 47.5,
+          "neutral": null,
+          "negative": 26.5,
+          "source": "https://chile.activasite.com/estudios/pulso-ciudadano-1a-quincena-marzo-2026-el-presidente-jose-antonio-kast-debuta-con-una-aprobacion-de-un-475/"
+        }
+      ],
+      "known_source_urls": [
+        "https://chile.activasite.com/estudios/pulso-ciudadano-1a-quincena-marzo-2026-el-presidente-jose-antonio-kast-debuta-con-una-aprobacion-de-un-475/",
+        "https://chile.activasite.com/estudios/pulso-ciudadano-febrero-2026-el-presidente-gabriel-boric-termina-con-una-aprobacion-de-un-313/",
+        "https://chile.activasite.com/estudios/pulso-ciudadano-enero-2026-boric-kast/",
+        "https://chile.activasite.com/wp-content/uploads/2025/12/251009_PULSO_CIUDADANO_DICIEMBRE_25_1230_V4.pdf",
+        "https://chile.activasite.com/wp-content/uploads/2025/12/251008_PULSO_CIUDADANO_NOVIEMBRE_1129_V1.pdf"
+      ],
+      "known_source_domains": [
+        "chile.activasite.com",
+        "es.wikipedia.org"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "ATLASINTEL_GOV",
+      "pollster": "Instituto Atlas Político (Evaluacion)",
+      "office": "executive",
+      "question_type": "Evaluation",
+      "question_wording": "¿Cual es tu evaluación del gobierno de [NAME]? Excelente/Bueno, Regular, Malo/Muy Malo",
+      "method": null,
+      "search_from": "2026-03-25",
+      "last_marginal_date": "2026-03-24",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.917
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 5536,
+          "positive": 28.7,
+          "neutral": 18.4,
+          "negative": 52.9,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-december-2025-2025-12-18"
+        },
+        {
+          "date": "2026-01-20",
+          "date_precision": "day",
+          "sample_size": 3813,
+          "positive": 32.7,
+          "neutral": 12.8,
+          "negative": 54.5,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-january-2026-2026-01-22"
+        },
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 4422,
+          "positive": 29.7,
+          "neutral": 15.4,
+          "negative": 54.9,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-february-2026-2026-02-26"
+        },
+        {
+          "date": "2026-03-24",
+          "date_precision": "day",
+          "sample_size": 6852,
+          "positive": 55.4,
+          "neutral": null,
+          "negative": 43.6,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-march-2026-2026-03-26"
+        }
+      ],
+      "known_source_urls": [
+        "https://atlasintel.org/poll/latam-pulse-chile-march-2026-2026-03-26",
+        "https://atlasintel.org/poll/latam-pulse-chile-february-2026-2026-02-26",
+        "https://atlasintel.org/poll/latam-pulse-chile-january-2026-2026-01-22",
+        "https://atlasintel.org/poll/latam-pulse-chile-december-2025-2025-12-18",
+        "https://atlasintel.org/poll/latam-pulse-chile-november-2025-2025-12-02"
+      ],
+      "known_source_domains": [
+        "atlasintel.org",
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "ATLASINTEL_IMG",
+      "pollster": "Instituto Atlas Político (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen positiva o negativa de los siguientes políticos?",
+      "method": null,
+      "search_from": "2026-02-25",
+      "last_marginal_date": "2026-02-24",
+      "typical_interval_days": 32.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-27",
+          "date_precision": "day",
+          "sample_size": 9012,
+          "positive": 35.0,
+          "neutral": 2.0,
+          "negative": 64.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-november-2025-2025-12-02"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 5536,
+          "positive": 38.0,
+          "neutral": 3.0,
+          "negative": 59.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-december-2025-2025-12-18"
+        },
+        {
+          "date": "2026-01-20",
+          "date_precision": "day",
+          "sample_size": 3813,
+          "positive": 38.0,
+          "neutral": 2.0,
+          "negative": 60.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-january-2026-2026-01-22"
+        },
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 4422,
+          "positive": 36.0,
+          "neutral": 3.0,
+          "negative": 61.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-chile-february-2026-2026-02-26"
+        }
+      ],
+      "known_source_urls": [
+        "https://atlasintel.org/poll/latam-pulse-chile-february-2026-2026-02-26",
+        "https://atlasintel.org/poll/latam-pulse-chile-january-2026-2026-01-22",
+        "https://atlasintel.org/poll/latam-pulse-chile-december-2025-2025-12-18",
+        "https://atlasintel.org/poll/latam-pulse-chile-november-2025-2025-12-02",
+        "https://atlasintel.org/poll/latam-pulse-chile-october-2025-2025-10-24"
+      ],
+      "known_source_domains": [
+        "atlasintel.org",
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "Black & White 2",
+      "pollster": "Black & White",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-02",
+      "last_marginal_date": "2026-10-01",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.833,
+        "share_with_neutral": 0.833
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-03-06",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 28.0,
+          "neutral": 1.0,
+          "negative": 59.0,
+          "source": "tresquintos.cl"
+        },
+        {
+          "date": "2024-03-13",
+          "date_precision": "day",
+          "sample_size": 853,
+          "positive": 32.0,
+          "neutral": 1.0,
+          "negative": 58.0,
+          "source": "tresquintos.cl"
+        },
+        {
+          "date": "2026-03-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": null,
+          "source": "El Ciudadano / SWAY"
+        },
+        {
+          "date": "2026-10-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 24.0,
+          "neutral": null,
+          "negative": null,
+          "source": "El Ciudadano / SWAY"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Chile",
+      "series": "Black & White 3",
+      "pollster": "Black & White (Approval)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Independiente de su posición política. ¿Ud. aprueba o desaprueba la forma en que el presidente Boric está conduciendo su gobierno?",
+      "method": null,
+      "search_from": "2026-03-05",
+      "last_marginal_date": "2026-03-04",
+      "typical_interval_days": 7.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 30.0,
+          "neutral": 6.0,
+          "negative": 55.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-01-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": 6.0,
+          "negative": 56.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-01-22",
+          "date_precision": "day",
+          "sample_size": 1271,
+          "positive": 37.0,
+          "neutral": 7.0,
+          "negative": 55.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-03-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 34.0,
+          "neutral": 12.0,
+          "negative": 54.0,
+          "source": "https://www.eldinamo.cl/politica/2026/03/06/encuesta-black-white-aprobacion-a-gestion-del-presidente-boric-llega-a-34/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.eldinamo.cl/politica/2026/03/06/encuesta-black-white-aprobacion-a-gestion-del-presidente-boric-llega-a-34/"
+      ],
+      "known_source_domains": [
+        "eldinamo.cl"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "CADEM",
+      "pollster": "CADEM (Conduciendo)",
+      "office": "executive",
+      "question_type": "Conduciendo",
+      "question_wording": "Independiente de su posición política, ¿Usted aprueba o desaprueba la forma como [nombre]está conduciendo su gobierno? Aprueba, ni aprueba ni desaprueba, desaprueba",
+      "method": null,
+      "search_from": "2026-03-07",
+      "last_marginal_date": "2026-03-06",
+      "typical_interval_days": 8.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.833
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-23",
+          "date_precision": "day",
+          "sample_size": 703,
+          "positive": 34.0,
+          "neutral": 2.0,
+          "negative": 59.0,
+          "source": "https://cadem.cl/estudios/solo-al-42-le-gusto-el-gabinete-elegido-por-el-presidente-kast-y-es-el-de-conocimiento-mas-bajo-desde-bachelet-ii/"
+        },
+        {
+          "date": "2026-02-06",
+          "date_precision": "day",
+          "sample_size": 705,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.scribd.com/document/994790329/CADEM-Febrero"
+        },
+        {
+          "date": "2026-02-13",
+          "date_precision": "day",
+          "sample_size": 710,
+          "positive": 33.0,
+          "neutral": 4.0,
+          "negative": 59.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-03-06",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.t13.cl/noticia/politica/ultima-cadem-gobierno-boric-37-aprueba-gestion-52-cree-le-ira-muy-bien-kast-8-3-2026"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.t13.cl/noticia/politica/ultima-cadem-gobierno-boric-37-aprueba-gestion-52-cree-le-ira-muy-bien-kast-8-3-2026",
+        "https://www.scribd.com/document/994790329/CADEM-Febrero",
+        "https://cadem.cl/estudios/solo-al-42-le-gusto-el-gabinete-elegido-por-el-presidente-kast-y-es-el-de-conocimiento-mas-bajo-desde-bachelet-ii/",
+        "https://cadem.cl/estudios/52-piensa-que-el-2026-sera-mejor-que-el-2025-28-puntos-mas-que-el-ano-pasado/",
+        "https://cadem.cl/estudios/jose-antonio-kast-33-y-donald-trump-33-son-los-personajes-mas-relevantes-del-2025-para-los-chilenos/"
+      ],
+      "known_source_domains": [
+        "cadem.cl",
+        "es.wikipedia.org",
+        "biobiochile.cl",
+        "colegioabogados.cl",
+        "scribd.com"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2026-11-10",
+      "last_marginal_date": "2026-11-09",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.667
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-10",
+          "date_precision": "day",
+          "sample_size": 4047,
+          "positive": 47.7,
+          "neutral": 2.6,
+          "negative": 49.7,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-11",
+          "date_precision": "day",
+          "sample_size": 4038,
+          "positive": 42.9,
+          "neutral": 4.6,
+          "negative": 52.5,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-10-08",
+          "date_precision": "day",
+          "sample_size": 3059,
+          "positive": 38.8,
+          "neutral": 4.4,
+          "negative": 56.8,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-11-09",
+          "date_precision": "day",
+          "sample_size": 3065,
+          "positive": 33.5,
+          "neutral": 3.8,
+          "negative": 62.7,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/diciembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/noviembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/octubre-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "cbglobaldata.com",
+        "semana.com"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "CEP",
+      "pollster": "CEP/Centro de Estudios Públicos (Conduciendo)",
+      "office": "executive",
+      "question_type": "Conduciendo",
+      "question_wording": "Independientemente de su posición política, ¿Ud. aprueba o desaprueba la forma como Michelle Bachelet está conduciendo su gobierno? Aprueba la forma en que el presidente conduce su gobierno v. No aprueba ni desaprueba la forma en que el presidente conduce su gobierno v. Desaprueba la forma en que el presidente conduce el gobierno",
+      "method": null,
+      "search_from": "2026-05-28",
+      "last_marginal_date": "2026-05-27",
+      "typical_interval_days": 168.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.667
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-14",
+          "date_precision": "day",
+          "sample_size": 1493,
+          "positive": 22.0,
+          "neutral": 8.0,
+          "negative": 66.0,
+          "source": "https://static.cepchile.cl/uploads/cepchile/2025/05/07-144852_hgoj_CEP93_VF_anexos.pdf"
+        },
+        {
+          "date": "2025-06-18",
+          "date_precision": "day",
+          "sample_size": 1507,
+          "positive": 23.0,
+          "neutral": 8.0,
+          "negative": 66.0,
+          "source": "https://www.cepchile.cl/encuesta/encuesta-cep-n-94-mayo-junio-2025-issp-orientaciones-laborales/"
+        },
+        {
+          "date": "2025-10-17",
+          "date_precision": "day",
+          "sample_size": 1217,
+          "positive": 28.0,
+          "neutral": 7.0,
+          "negative": 62.0,
+          "source": "https://www.cepchile.cl/encuesta/encuesta-cep-n-95-septiembre-octubre-2025/"
+        },
+        {
+          "date": "2026-05-27",
+          "date_precision": "day",
+          "sample_size": 1466,
+          "positive": 34.0,
+          "neutral": 14.0,
+          "negative": 52.0,
+          "source": "CEP"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cepchile.cl/encuesta/encuesta-cep-n-95-septiembre-octubre-2025/",
+        "https://www.cepchile.cl/encuesta/encuesta-cep-n-94-mayo-junio-2025-issp-orientaciones-laborales/",
+        "https://static.cepchile.cl/uploads/cepchile/2025/05/07-144852_hgoj_CEP93_VF_anexos.pdf",
+        "https://static.cepchile.cl/uploads/cepchile/2024/10/20-204558_lez9_PPT-CEP-92_ANEXOS_20112024.pdf",
+        "https://www.cepchile.cl/encuesta/encuesta-cep-n-91/"
+      ],
+      "known_source_domains": [
+        "cepchile.cl",
+        "static.cepchile.cl",
+        "angus-reid.com",
+        "web.vrserver2.cl",
+        "es.wikipedia.org"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "CERC",
+      "pollster": "CERC/CERC-MORI -Centro de Estudios de la Realidad Contemporánea (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o no aprueba la gestión del gobierno que encabeza el/la presidente/a [nombre]?",
+      "method": null,
+      "search_from": "2025-03-07",
+      "last_marginal_date": "2025-03-06",
+      "typical_interval_days": 170.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.167
+      },
+      "recent_marginals": [
+        {
+          "date": "2018-04-16",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 38.0,
+          "source": "http://morichile.cl/wp-content/uploads/2018/04/INFORME_DE_PRENSA_ABRIL_2018-1.pdf"
+        },
+        {
+          "date": "2019-05-19",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "http://morichile.cl/wp-content/uploads/2019/05/INFORME_BAROMETRO_DE_LAPOLiTICA_2019.pdf"
+        },
+        {
+          "date": "2023-02-26",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 25.0,
+          "neutral": 14.0,
+          "negative": 61.0,
+          "source": "http://morichile.cl/category/encuestas-publicaciones/barometro-de-la-politica/"
+        },
+        {
+          "date": "2025-03-06",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 25.0,
+          "neutral": 15.0,
+          "negative": 60.0,
+          "source": "http://morichile.cl/category/encuestas-publicaciones/barometro-de-la-politica/"
+        }
+      ],
+      "known_source_urls": [
+        "http://morichile.cl/category/encuestas-publicaciones/barometro-de-la-politica/",
+        "http://morichile.cl/wp-content/uploads/2019/05/INFORME_BAROMETRO_DE_LAPOLiTICA_2019.pdf",
+        "http://morichile.cl/wp-content/uploads/2018/04/INFORME_DE_PRENSA_ABRIL_2018-1.pdf",
+        "http://morichile.cl/wp-content/uploads/2017/10/INFORME-DE-PRENSA-BAROMETRO-POL-SET-20171.pdf",
+        "http://morichile.cl/wp-content/uploads/2017/06/INFORME_BAROMETRO_POLITICA_JUNIO_2017.pdf"
+      ],
+      "known_source_domains": [
+        "morichile.cl",
+        "angus-reid.com",
+        "elmostrador.cl",
+        "cerc.cl",
+        "emol.com"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "DATAINFLUYE",
+      "pollster": "Data Influye (Conduciendo)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Y actualmente, e independiente de su posición política, ¿Ud. aprueba o desaprueba la forma como Sebastián Piñera está conduciendo su Gobierno?",
+      "method": null,
+      "search_from": "2026-11-16",
+      "last_marginal_date": "2026-11-15",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.917,
+        "share_with_neutral": 0.833
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-25",
+          "date_precision": "day",
+          "sample_size": 952,
+          "positive": 36.0,
+          "neutral": 2.0,
+          "negative": 61.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-21",
+          "date_precision": "day",
+          "sample_size": 1216,
+          "positive": 25.0,
+          "neutral": 13.0,
+          "negative": 62.0,
+          "source": "https://www.cnnchile.com/pais/data-influye-aprobacion-de-kast-cae-11-puntos-y-llega-a-25-mientras-desaprobacion-alcanza-62/"
+        },
+        {
+          "date": "2026-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 25.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://interferencia.cl/articulos/pese-triunfo-del-rechazo-y-derrota-constitucional-boric-tenia-mayor-aprobacion-que-kast-al"
+        },
+        {
+          "date": "2026-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 20.0,
+          "neutral": null,
+          "negative": 70.0,
+          "source": "https://www.cnnchile.com/pais/data-influye-aprobacion-de-kast-cae-al-20-y-desaprobacion-alcanza-su-nivel-mas-alto-desde-el-inicio-del-gobierno/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnchile.com/pais/data-influye-aprobacion-de-kast-cae-al-20-y-desaprobacion-alcanza-su-nivel-mas-alto-desde-el-inicio-del-gobierno/",
+        "https://interferencia.cl/articulos/pese-triunfo-del-rechazo-y-derrota-constitucional-boric-tenia-mayor-aprobacion-que-kast-al",
+        "https://www.cnnchile.com/pais/data-influye-aprobacion-de-kast-cae-11-puntos-y-llega-a-25-mientras-desaprobacion-alcanza-62/",
+        "https://www.paneltuinfluyes.com/e/marzo-2026?",
+        "https://www.paneltuinfluyes.com/e/enero-2026?"
+      ],
+      "known_source_domains": [
+        "paneltuinfluyes.com",
+        "tuinfluyes.com",
+        "es.wikipedia.org",
+        "cnnchile.com",
+        "datainfluye.cl"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "FEEDBACK",
+      "pollster": "Feedback (Conduciendo)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Independiente de su posición política, ¿Ud. aprueba o desaprueba la forma como Sebastián Piñera está conduciendo el Gobierno? Aprueba, no aprueba ni desaprueba, desaprueba",
+      "method": null,
+      "search_from": "2025-10-23",
+      "last_marginal_date": "2025-10-22",
+      "typical_interval_days": 69.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-17",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 28.0,
+          "neutral": 25.0,
+          "negative": 46.0,
+          "source": "https://static1.squarespace.com/static/621d4958e9a71e162e576945/t/675d914fae9aed701dd789ea/1734185302167/Informe+Encuesta+Feedback+UDP+J%C3%B3venes+2024+VF.pdf"
+        },
+        {
+          "date": "2025-04-08",
+          "date_precision": "day",
+          "sample_size": 2292,
+          "positive": 29.0,
+          "neutral": 12.0,
+          "negative": 59.0,
+          "source": "https://static1.squarespace.com/static/621d4958e9a71e162e576945/t/67f7eafc8d823e41a650ff5c/1744300803255/Encuesta+Feedback+Abril+2025+Versi%C3%B3n+RRSS.pdf"
+        },
+        {
+          "date": "2025-08-08",
+          "date_precision": "day",
+          "sample_size": 2670,
+          "positive": 30.0,
+          "neutral": 7.0,
+          "negative": 63.0,
+          "source": "https://www.feedbackresearch.cl/encuesta-feedback-agosto-2025"
+        },
+        {
+          "date": "2025-10-22",
+          "date_precision": "day",
+          "sample_size": 3252,
+          "positive": 31.9,
+          "neutral": 6.0,
+          "negative": 61.9,
+          "source": "https://www.feedbackresearch.cl/radiografia-pais-2025"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.feedbackresearch.cl/radiografia-pais-2025",
+        "https://www.feedbackresearch.cl/encuesta-feedback-agosto-2025",
+        "https://static1.squarespace.com/static/621d4958e9a71e162e576945/t/67f7eafc8d823e41a650ff5c/1744300803255/Encuesta+Feedback+Abril+2025+Versi%C3%B3n+RRSS.pdf",
+        "https://static1.squarespace.com/static/621d4958e9a71e162e576945/t/675d914fae9aed701dd789ea/1734185302167/Informe+Encuesta+Feedback+UDP+J%C3%B3venes+2024+VF.pdf",
+        "https://static1.squarespace.com/static/621d4958e9a71e162e576945/t/672e382d09e20c0b5af31923/1731082289798/Encuesta+Feedback+RM+Noviembre+2024.pdf"
+      ],
+      "known_source_domains": [
+        "static1.squarespace.com",
+        "feedbackresearch.cl",
+        "aimchile.cl",
+        "es.wikipedia.org"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "Signos",
+      "pollster": "Signos - Approval (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Independiente de su posición política, usted aprueba o desaprueba la gestión del presidente Boric?",
+      "method": null,
+      "search_from": "2025-05-25",
+      "last_marginal_date": "2025-05-24",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-27",
+          "date_precision": "day",
+          "sample_size": 1278,
+          "positive": 33.7,
+          "neutral": 11.4,
+          "negative": 54.9,
+          "source": "https://media-front.elmostrador.cl/2025/01/Encuesta-Nacional-Signos-27-de-enero-de-2025-18.pdf"
+        },
+        {
+          "date": "2025-02-14",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 34.2,
+          "neutral": 10.1,
+          "negative": 55.7,
+          "source": "https://media-front.elmostrador.cl/2025/02/Encuesta-Nacional-Signos-15-de-febrero-2025.pdf"
+        },
+        {
+          "date": "2025-02-25",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 34.2,
+          "neutral": 10.1,
+          "negative": 55.7,
+          "source": "https://media-front.elmostrador.cl/2025/02/Encuesta-Nacional-Signos-15-de-febrero-2025.pdf"
+        },
+        {
+          "date": "2025-05-24",
+          "date_precision": "day",
+          "sample_size": 1122,
+          "positive": 31.9,
+          "neutral": 7.3,
+          "negative": 60.8,
+          "source": "https://media-front.elmostrador.cl/2024/05/Encuesta-Signos-24-de-mayo-de-2024-1.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://media-front.elmostrador.cl/2024/05/Encuesta-Signos-24-de-mayo-de-2024-1.pdf",
+        "https://media-front.elmostrador.cl/2025/02/Encuesta-Nacional-Signos-15-de-febrero-2025.pdf",
+        "https://media-front.elmostrador.cl/2025/01/Encuesta-Nacional-Signos-27-de-enero-de-2025-18.pdf",
+        "https://x.com/DesenfoqueCL/status/1882162114061828361",
+        "https://media-front.elmostrador.cl/2024/07/Encuesta-Signos-26-de-julio-de-2024.pdf"
+      ],
+      "known_source_domains": [
+        "media-front.elmostrador.cl",
+        "x.com"
+      ]
+    },
+    {
+      "country_key": "Chile",
+      "series": "Signos_EVAL",
+      "pollster": "Signos - Evaluate (Gestión)",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": "Como evalua la gestión del presidente Boric? Muy/Bien, Mas o menos, Mal/Muy",
+      "method": null,
+      "search_from": "2025-10-30",
+      "last_marginal_date": "2025-10-29",
+      "typical_interval_days": 22.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-14",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 30.4,
+          "neutral": 25.4,
+          "negative": 44.3,
+          "source": "https://media-front.elmostrador.cl/2025/09/Encuesta-Signos-Nacional-15-de-septiembre-de-2025.pdf"
+        },
+        {
+          "date": "2025-10-04",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 31.6,
+          "neutral": 22.4,
+          "negative": 46.1,
+          "source": "https://media-front.elmostrador.cl/2025/10/Encuesta-Signos-Naconal-6-de-octubre-de-2025.pdf"
+        },
+        {
+          "date": "2025-10-29",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 32.4,
+          "neutral": 19.7,
+          "negative": 47.9,
+          "source": "https://g5noticias.cl/2025/10/31/encuesta-signos-jara-y-kast-a-segunda-vuelta/"
+        }
+      ],
+      "known_source_urls": [
+        "https://g5noticias.cl/2025/10/31/encuesta-signos-jara-y-kast-a-segunda-vuelta/",
+        "https://media-front.elmostrador.cl/2025/10/Encuesta-Signos-Naconal-6-de-octubre-de-2025.pdf",
+        "https://media-front.elmostrador.cl/2025/09/Encuesta-Signos-Nacional-15-de-septiembre-de-2025.pdf"
+      ],
+      "known_source_domains": [
+        "media-front.elmostrador.cl",
+        "g5noticias.cl"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Chile",
+      "series": "ADIMARK",
+      "pollster": "Adimark GfK (Conducting)",
+      "last_marginal_date": "2019-01-02",
+      "why_not_requested": "dormant: last marginal 2019-01-02"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ATLASINTEL_DES",
+      "pollster": "Instituto Atlas Político (Desempeño)",
+      "last_marginal_date": "2026-11-27",
+      "why_not_requested": "not due: 18 days since last, next expected after 21"
+    },
+    {
+      "country_key": "Chile",
+      "series": "CADEM_ONLINE_2026",
+      "pollster": "CADEM_ONLINE_2026",
+      "last_marginal_date": "2026-12-04",
+      "why_not_requested": "not due: 11 days since last, next expected after 21"
+    },
+    {
+      "country_key": "Chile",
+      "series": "CIMAAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Chile",
+      "series": "CIMADESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Chile",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2017-12-15",
+      "why_not_requested": "dormant: last marginal 2017-12-15"
+    },
+    {
+      "country_key": "Chile",
+      "series": "CRITERIA",
+      "pollster": "Criteria Research (Conduciendo)",
+      "last_marginal_date": "2026-12-04",
+      "why_not_requested": "not due: 11 days since last, next expected after 21"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ELMERCURIOOPINA",
+      "pollster": "El Mercurio-Opina Estudios de Mercado (Nombre)",
+      "last_marginal_date": "2010-03-10",
+      "why_not_requested": "dormant: last marginal 2010-03-10"
+    },
+    {
+      "country_key": "Chile",
+      "series": "FUNDFUTURO",
+      "pollster": "Fundación Futuro",
+      "last_marginal_date": "2006-04-10",
+      "why_not_requested": "dormant: last marginal 2006-04-10"
+    },
+    {
+      "country_key": "Chile",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-26",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Chile",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-26",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Chile",
+      "series": "GIROPAIS",
+      "pollster": "Giro País - Subjectiva (Gestión)",
+      "last_marginal_date": "2011-11-15",
+      "why_not_requested": "dormant: last marginal 2011-11-15"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ICCOM",
+      "pollster": "ICCOM Investigación de Mercado (Conduciendo)",
+      "last_marginal_date": "2013-01-03",
+      "why_not_requested": "dormant: last marginal 2013-01-03"
+    },
+    {
+      "country_key": "Chile",
+      "series": "IMAGINACCION",
+      "pollster": "Imaginacción (Conduciendo)",
+      "last_marginal_date": "2009-10-31",
+      "why_not_requested": "dormant: last marginal 2009-10-31"
+    },
+    {
+      "country_key": "Chile",
+      "series": "IPSOSMORICON",
+      "pollster": "IPSOS-MORI (Conduciendo)",
+      "last_marginal_date": "2012-07-15",
+      "why_not_requested": "dormant: last marginal 2012-07-15"
+    },
+    {
+      "country_key": "Chile",
+      "series": "IPSOSMORIDES",
+      "pollster": "IPSOS-MORI (Desempeño)",
+      "last_marginal_date": "2011-10-31",
+      "why_not_requested": "dormant: last marginal 2011-10-31"
+    },
+    {
+      "country_key": "Chile",
+      "series": "IPSOSMORIMAN",
+      "pollster": "IPSOS-MORI (Manejando)",
+      "last_marginal_date": "2011-10-31",
+      "why_not_requested": "dormant: last marginal 2011-10-31"
+    },
+    {
+      "country_key": "Chile",
+      "series": "IPSOSPARTOPP",
+      "pollster": "IPSOSPARTOPP",
+      "last_marginal_date": "2013-06-13",
+      "why_not_requested": "dormant: last marginal 2013-06-13"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ISUCIMA",
+      "pollster": "Instituto de Sociologia de la Universidad Católica de Chile (Imagen)",
+      "last_marginal_date": "2014-02-27",
+      "why_not_requested": "dormant: last marginal 2014-02-27"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ISUCMONTH",
+      "pollster": "Instituto de Sociologia de la Universidad Católica de Chile (Conduciendo)",
+      "last_marginal_date": "2014-02-27",
+      "why_not_requested": "dormant: last marginal 2014-02-27"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ISUCPANEL",
+      "pollster": "Instituto de Sociologia de la Universidad Católica de Chile (Conduciendo)",
+      "last_marginal_date": "2013-10-04",
+      "why_not_requested": "dormant: last marginal 2013-10-04"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ISUCPANELFAV",
+      "pollster": "Instituto de Sociologia de la Universidad Católica de Chile (Imagen)",
+      "last_marginal_date": "2013-10-04",
+      "why_not_requested": "dormant: last marginal 2013-10-04"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ISUCSPEC",
+      "pollster": "Instituto de Sociologia de la Universidad Católica de Chile (Conduciendo)",
+      "last_marginal_date": "2013-03-13",
+      "why_not_requested": "dormant: last marginal 2013-03-13"
+    },
+    {
+      "country_key": "Chile",
+      "series": "ISUCSPECFAV",
+      "pollster": "ISUCSPECFAV",
+      "last_marginal_date": "2013-03-13",
+      "why_not_requested": "dormant: last marginal 2013-03-13"
+    },
+    {
+      "country_key": "Chile",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2026-06-06",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Chile",
+      "series": "LATERCERA",
+      "pollster": "La Tercera (Gestión)",
+      "last_marginal_date": "2024-11-10",
+      "why_not_requested": "dormant: last marginal 2024-11-10"
+    },
+    {
+      "country_key": "Chile",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2024-09-13",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Chile",
+      "series": "LabEstudios",
+      "pollster": "LabEstudios",
+      "last_marginal_date": "2021-06-14",
+      "why_not_requested": "dormant: last marginal 2021-06-14"
+    },
+    {
+      "country_key": "Chile",
+      "series": "Panel Ciudadano",
+      "pollster": "Panel Ciudadano",
+      "last_marginal_date": "2024-07-11",
+      "why_not_requested": "dormant: last marginal 2024-07-11"
+    },
+    {
+      "country_key": "Chile",
+      "series": "Pulso Ciudadano — approval",
+      "pollster": "Pulso Ciudadano — approval",
+      "last_marginal_date": "2026-10-01",
+      "why_not_requested": "not due: 75 days since last, next expected after 120"
+    },
+    {
+      "country_key": "Chile",
+      "series": "Research",
+      "pollster": "Research",
+      "last_marginal_date": "2023-10-18",
+      "why_not_requested": "dormant: last marginal 2023-10-18"
+    },
+    {
+      "country_key": "Chile",
+      "series": "Studio Publico",
+      "pollster": "Studio Publico",
+      "last_marginal_date": "2023-04-03",
+      "why_not_requested": "dormant: last marginal 2023-04-03"
+    },
+    {
+      "country_key": "Chile",
+      "series": "UDD",
+      "pollster": "Universidad de Desarrollo (Gestión)",
+      "last_marginal_date": "2023-06-14",
+      "why_not_requested": "dormant: last marginal 2023-06-14"
+    },
+    {
+      "country_key": "Chile",
+      "series": "UDP",
+      "pollster": "Universidad Diego Portales (Desempeño)",
+      "last_marginal_date": "2015-10-20",
+      "why_not_requested": "dormant: last marginal 2015-10-20"
+    }
+  ]
+}

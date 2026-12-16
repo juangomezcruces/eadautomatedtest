@@ -1,0 +1,254 @@
+{
+  "brief_version": 1,
+  "country": "Czech Republic",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Czech Republic": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)",
+    "Czech Republic_PM": "Prime Minister (head of government)",
+    "Czechia": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Czech Republic",
+      "series": "MorningConsult",
+      "pollster": "MorningConsult",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-07-15",
+      "last_marginal_date": "2025-07-14",
+      "typical_interval_days": 381.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-06-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 23.0,
+          "neutral": null,
+          "negative": 72.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-01-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 19.0,
+          "neutral": null,
+          "negative": 74.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Czech Republic_PM",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Approval Tracker",
+      "office": "prime_minister",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 35.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.107
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-09",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 17.0,
+          "neutral": 8.0,
+          "negative": 75.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 19.0,
+          "neutral": 7.0,
+          "negative": 74.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 22.0,
+          "neutral": 7.0,
+          "negative": 71.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 60.0,
+          "neutral": 11.0,
+          "negative": 29.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/NOUh26",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://pro.morningconsult.com/trackers/global-leader-approval",
+        "https://archive.ph/f9Y4k"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "archive.ph",
+        "morningconsult.com",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Czechia",
+      "series": "MorningConsult",
+      "pollster": "MorningConsult",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-07-11",
+      "last_marginal_date": "2025-07-10",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-07-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Czech Republic",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-06-30",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "CSES",
+      "pollster": "The Comparative Study of Electoral Systems",
+      "last_marginal_date": "2010-05-30",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "CVVMSATISFGOVT",
+      "pollster": "Centrum pro výzkum veřejného mínění, Satisfied w/Government",
+      "last_marginal_date": "2021-09-20",
+      "why_not_requested": "dormant: last marginal 2021-09-20"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "CVVMTRUSTGOV",
+      "pollster": "CVVMTRUSTGOV",
+      "last_marginal_date": "2022-08-15",
+      "why_not_requested": "dormant: last marginal 2022-08-15"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-23",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-30",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2020-11-28",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "PEW",
+      "pollster": "The PEW Global Attitudes Project approve/disapprove",
+      "last_marginal_date": "2009-09-14",
+      "why_not_requested": "dormant: last marginal 2009-09-14"
+    },
+    {
+      "country_key": "Czech Republic_Gov",
+      "series": "STEMTRENDSGOVT",
+      "pollster": "STEM, assessment of Govt LAST YEAR'S performance",
+      "last_marginal_date": "2018-01-15",
+      "why_not_requested": "dormant: last marginal 2018-01-15"
+    },
+    {
+      "country_key": "Czech Republic_PM",
+      "series": "CVVMSATISFPM",
+      "pollster": "CVVMSATISFPM",
+      "last_marginal_date": "2022-05-09",
+      "why_not_requested": "dormant: last marginal 2022-05-09"
+    },
+    {
+      "country_key": "Czech Republic_PM",
+      "series": "STEMTRENDSPM",
+      "pollster": "STEM, assessment of PM LAST YEAR'S performance",
+      "last_marginal_date": "2021-09-20",
+      "why_not_requested": "dormant: last marginal 2021-09-20"
+    },
+    {
+      "country_key": "Czech Republic_Pres",
+      "series": "CVVMTRUSTPRES",
+      "pollster": "Centrum pro výzkum veřejného mínění, Trust in President",
+      "last_marginal_date": "2022-03-15",
+      "why_not_requested": "dormant: last marginal 2022-03-15"
+    },
+    {
+      "country_key": "Czech Republic_Pres",
+      "series": "STEMTRENDSPRES",
+      "pollster": "STEM, assessment of Pres LAST YEAR'S performance",
+      "last_marginal_date": "2019-02-06",
+      "why_not_requested": "dormant: last marginal 2019-02-06"
+    }
+  ]
+}

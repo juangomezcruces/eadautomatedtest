@@ -1,0 +1,281 @@
+{
+  "brief_version": 1,
+  "country": "Venezuela",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Venezuela": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Venezuela",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2025-08-23",
+      "last_marginal_date": "2025-08-22",
+      "typical_interval_days": 33.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-22",
+          "date_precision": "day",
+          "sample_size": 1075,
+          "positive": 29.1,
+          "neutral": null,
+          "negative": 68.5,
+          "source": "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": 1116,
+          "positive": 29.5,
+          "neutral": null,
+          "negative": 66.4,
+          "source": "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-07-25",
+          "date_precision": "day",
+          "sample_size": 1037,
+          "positive": 28.1,
+          "neutral": null,
+          "negative": 67.8,
+          "source": "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-08-22",
+          "date_precision": "day",
+          "sample_size": 1034,
+          "positive": 23.2,
+          "neutral": null,
+          "negative": 73.0,
+          "source": "https://cbconsultoraop.com/agosto-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbconsultoraop.com/agosto-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/",
+        "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/",
+        "https://cbconsultoraop.com/abril-2025-ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Venezuela",
+      "series": "C21",
+      "pollster": "Consultores 21 (Gobierno)",
+      "last_marginal_date": "2023-03-09",
+      "why_not_requested": "dormant: last marginal 2023-03-09"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "CECAS",
+      "pollster": "CECAS",
+      "last_marginal_date": "2004-03-15",
+      "why_not_requested": "dormant: last marginal 2004-03-15"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CIDGALLUP (Gestión)",
+      "last_marginal_date": "2023-09-15",
+      "why_not_requested": "dormant: last marginal 2023-09-15"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "CIMAAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "CIMAGES",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "DATANALISIS",
+      "pollster": "Datanálisis (Labor)",
+      "last_marginal_date": "2021-08-15",
+      "why_not_requested": "dormant: last marginal 2021-08-15"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "DATINCORP",
+      "pollster": "Datincorp (Gestión)",
+      "last_marginal_date": "2024-02-25",
+      "why_not_requested": "dormant: last marginal 2024-02-25"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "DATOS",
+      "pollster": "Datos, C.A. (Labor)",
+      "last_marginal_date": "2014-03-02",
+      "why_not_requested": "dormant: last marginal 2014-03-02"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "DOXA",
+      "pollster": "Doxa, C.A.",
+      "last_marginal_date": "2007-12-15",
+      "why_not_requested": "dormant: last marginal 2007-12-15"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "ECOANALITICA",
+      "pollster": "Ecoanalítica, C.A. (Gestión)",
+      "last_marginal_date": "2009-02-06",
+      "why_not_requested": "dormant: last marginal 2009-02-06"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "EVANSMCD",
+      "pollster": "Evans/McDonough Company, Inc. (Gestión)",
+      "last_marginal_date": "2006-11-03",
+      "why_not_requested": "dormant: last marginal 2006-11-03"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-04",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-06-04",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "GISXXIDES",
+      "pollster": "GisXXI/Grupo Nacional de Investigaciones Sociales del Siglo XX (Desempeño)",
+      "last_marginal_date": "2013-01-23",
+      "why_not_requested": "dormant: last marginal 2013-01-23"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "GISXXIGES",
+      "pollster": "GisXXI/Grupo Nacional de Investigaciones Sociales del Siglo XX (Gestión)",
+      "last_marginal_date": "2011-01-15",
+      "why_not_requested": "dormant: last marginal 2011-01-15"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "GQRR",
+      "pollster": "Greenberg Quinlan Rosner Research (Gestión)",
+      "last_marginal_date": "2004-03-22",
+      "why_not_requested": "dormant: last marginal 2004-03-22"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "HERCON",
+      "pollster": "Hercon Consultores (Gestión)",
+      "last_marginal_date": "2024-05-03",
+      "why_not_requested": "dormant: last marginal 2024-05-03"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "HINTERLACES",
+      "pollster": "Hinterlaces (Gestión)",
+      "last_marginal_date": "2018-06-09",
+      "why_not_requested": "dormant: last marginal 2018-06-09"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "HINTERLACESAGRADO",
+      "pollster": "Hinterlaces (Agradar)",
+      "last_marginal_date": "2015-02-07",
+      "why_not_requested": "dormant: last marginal 2015-02-07"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "ICS",
+      "pollster": "ICS/International Consulting Service (Gestión)",
+      "last_marginal_date": "2014-10-26",
+      "why_not_requested": "dormant: last marginal 2014-10-26"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "IVADGES",
+      "pollster": "IVADGES",
+      "last_marginal_date": "2018-02-05",
+      "why_not_requested": "dormant: last marginal 2018-02-05"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "KELLER",
+      "pollster": "Alfredo Kelly y Asociados (Agradar)",
+      "last_marginal_date": "2016-11-19",
+      "why_not_requested": "dormant: last marginal 2016-11-19"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2016-01-28",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2023-04-01",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "MERCANALISIS",
+      "pollster": "Mercanálisis (Gestión)",
+      "last_marginal_date": "2003-09-28",
+      "why_not_requested": "dormant: last marginal 2003-09-28"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "POLINOMICS",
+      "pollster": "Polinomics (Agradar)",
+      "last_marginal_date": "2013-07-30",
+      "why_not_requested": "dormant: last marginal 2013-07-30"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "VARIANZASGESTION",
+      "pollster": "VARIANZASGESTION",
+      "last_marginal_date": "2013-07-06",
+      "why_not_requested": "dormant: last marginal 2013-07-06"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "VARIANZASPERFILIMAG",
+      "pollster": "Varianzas (Imagen)",
+      "last_marginal_date": "2013-07-06",
+      "why_not_requested": "dormant: last marginal 2013-07-06"
+    },
+    {
+      "country_key": "Venezuela",
+      "series": "ZOGBY",
+      "pollster": "ZOGBY",
+      "last_marginal_date": "2004-11-26",
+      "why_not_requested": "dormant: last marginal 2004-11-26"
+    }
+  ]
+}

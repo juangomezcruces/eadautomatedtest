@@ -1,0 +1,99 @@
+{
+  "brief_version": 1,
+  "country": "Nigeria",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Nigeria": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Nigeria",
+      "series": "NOIPOLLS",
+      "pollster": "NOI Polls",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "Do you approve or disapprove the performance of [___] over the past one month?",
+      "method": null,
+      "search_from": "2026-10-16",
+      "last_marginal_date": "2026-10-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.745,
+        "share_with_neutral": 0.717
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-07-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 54.0,
+          "neutral": 5.0,
+          "negative": 41.0,
+          "source": "https://www.noi-polls.com/post/approval-rating-rises-first-time-this-year"
+        },
+        {
+          "date": "2026-08-15",
+          "date_precision": "day",
+          "sample_size": 1103,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://www.noi-polls.com/post/approval-rating-drops-to-49-after-july-peak"
+        },
+        {
+          "date": "2026-09-15",
+          "date_precision": "day",
+          "sample_size": 1033,
+          "positive": 41.0,
+          "neutral": 7.0,
+          "negative": 52.0,
+          "source": "https://www.noi-polls.com/post/governance-approval-rating-continues-downward-slide-in-2nd-straight-month"
+        },
+        {
+          "date": "2026-10-15",
+          "date_precision": "day",
+          "sample_size": 1107,
+          "positive": 41.0,
+          "neutral": 5.0,
+          "negative": 54.0,
+          "source": "https://www.noi-polls.com/post/governance-approval-rating-plateaus-at-41-for-2nd-straight-month"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.noi-polls.com/post/governance-approval-rating-plateaus-at-41-for-2nd-straight-month",
+        "https://www.noi-polls.com/post/governance-approval-rating-continues-downward-slide-in-2nd-straight-month",
+        "https://www.noi-polls.com/post/approval-rating-drops-to-49-after-july-peak",
+        "https://www.noi-polls.com/post/approval-rating-rises-first-time-this-year",
+        "https://www.noi-polls.com/post/governance-approval-rating-flattens-at-36-in-june"
+      ],
+      "known_source_domains": [
+        "noi-polls.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Nigeria",
+      "series": "AFROBAROMETER",
+      "pollster": "Afrobarometer",
+      "last_marginal_date": "2024-07-17",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Nigeria",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-10-02",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Nigeria",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-10-02",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    }
+  ]
+}

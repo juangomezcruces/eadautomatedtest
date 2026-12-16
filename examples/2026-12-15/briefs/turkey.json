@@ -1,0 +1,719 @@
+{
+  "brief_version": 1,
+  "country": "Turkey",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Turkey": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)",
+    "Turkey_PM": "Prime Minister (head of government)",
+    "Turkey_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Turkey",
+      "series": "metropoll",
+      "pollster": "metropoll",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-06-26",
+      "last_marginal_date": "2026-06-25",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-25",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.5,
+          "neutral": 4.5,
+          "negative": 51.0,
+          "source": "https://www.turkiyetoday.com/nation/poll-shows-erdogan-approval-at-445-across-turkiye-3223820"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.turkiyetoday.com/nation/poll-shows-erdogan-approval-at-445-across-turkiye-3223820"
+      ],
+      "known_source_domains": [
+        "turkiyetoday.com"
+      ]
+    },
+    {
+      "country_key": "Turkey",
+      "series": "morning_consult",
+      "pollster": "morning_consult",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-08",
+      "last_marginal_date": "2025-10-07",
+      "typical_interval_days": 89.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-07-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": 17.0,
+          "negative": 50.0,
+          "source": "https://www.business-standard.com/india-news/pm-modi-tops-global-approval-rankings-trump-and-western-leaders-trail-125072600717_1.html"
+        },
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.0,
+          "neutral": 15.0,
+          "negative": 50.0,
+          "source": "https://data.ddhq.io/polls/2025/11/13/Morning%20Consult-National"
+        }
+      ],
+      "known_source_urls": [
+        "https://data.ddhq.io/polls/2025/11/13/Morning%20Consult-National",
+        "https://www.business-standard.com/india-news/pm-modi-tops-global-approval-rankings-trump-and-western-leaders-trail-125072600717_1.html"
+      ],
+      "known_source_domains": [
+        "business-standard.com",
+        "data.ddhq.io"
+      ]
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "ASAL_AKPVotePreference",
+      "pollster": "ASAL_AKPVotePreference",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-16",
+      "last_marginal_date": "2026-11-15",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-15",
+          "date_precision": "day",
+          "sample_size": 2005,
+          "positive": 29.7,
+          "neutral": null,
+          "negative": null,
+          "source": "ASAL / Turkish Minute"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "ASAL_EarlyElectionSupport",
+      "pollster": "ASAL_EarlyElectionSupport",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": 2005,
+          "positive": 58.5,
+          "neutral": 9.5,
+          "negative": 32.0,
+          "source": "ASAL / 12punto"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "ASAL_EconomicManagementTrust",
+      "pollster": "ASAL_EconomicManagementTrust",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": 2005,
+          "positive": null,
+          "neutral": null,
+          "negative": 73.4,
+          "source": "ASAL / 12punto"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "ASAL_ErdoganPresidentialPreference",
+      "pollster": "ASAL_ErdoganPresidentialPreference",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 34.4,
+          "neutral": null,
+          "negative": null,
+          "source": "ASAL / 12punto"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "ASAL_FundCrisisAccountabilityBelief",
+      "pollster": "ASAL_FundCrisisAccountabilityBelief",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": 2005,
+          "positive": null,
+          "neutral": null,
+          "negative": 65.8,
+          "source": "ASAL / 12punto"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "ASAL_NoPartyCanSolveProblems",
+      "pollster": "ASAL_NoPartyCanSolveProblems",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": 2005,
+          "positive": 35.4,
+          "neutral": null,
+          "negative": 36.2,
+          "source": "ASAL / 12punto"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "ASAL_OppositionCanGovern",
+      "pollster": "ASAL_OppositionCanGovern",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-02",
+      "last_marginal_date": "2026-11-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-01",
+          "date_precision": "day",
+          "sample_size": 2005,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 51.6,
+          "source": "ASAL / 12punto"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "MetroPOLL_Erdogan",
+      "pollster": "MetroPOLL_Erdogan",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-06-26",
+      "last_marginal_date": "2026-06-25",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-25",
+          "date_precision": "day",
+          "sample_size": 1165,
+          "positive": 44.5,
+          "neutral": 4.5,
+          "negative": 51.0,
+          "source": "Türkiye Today / MetroPOLL"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "MetroPOLL_ErdoganVsYavas",
+      "pollster": "MetroPOLL_ErdoganVsYavas",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-07-02",
+      "last_marginal_date": "2026-07-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-07-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 34.6,
+          "neutral": null,
+          "negative": 51.8,
+          "source": "Le Monde"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "MorningConsult_Erdogan",
+      "pollster": "MorningConsult_Erdogan",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-03-09",
+      "last_marginal_date": "2026-03-08",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-03-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 40.0,
+          "neutral": 13.0,
+          "negative": 47.0,
+          "source": "Morning Consult tracker snapshot"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "SpectrumHouse_ErdoganPerformance",
+      "pollster": "SpectrumHouse_ErdoganPerformance",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-06-02",
+      "last_marginal_date": "2026-06-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-01",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": 21.2,
+          "negative": 33.8,
+          "source": "Spectrum House survey report"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Turkey_Pres",
+      "series": "METROPOLL_PRES",
+      "pollster": "Metropoll Liderlerin Görev Onayı (Leaders' Job Approval)",
+      "office": "president",
+      "question_type": "Approval",
+      "question_wording": "Considering in general, are you approving or disapproving the way R. Tayyip Erdogan is handling his job as Prime Minister/President / Genel olarak düşündüğünüzde R. Tayyip Erdoğan'ın Başbakanlık/Cumhurbaşkanlığı Görevini Yapış Tarzını Onaylıyor musunuz?",
+      "method": "Telephone",
+      "search_from": "2025-04-16",
+      "last_marginal_date": "2025-04-15",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.123
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 33.4,
+          "source": "https://x.com/ozersencar1/status/1914252060372984051/photo/15"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 39.9,
+          "neutral": null,
+          "negative": 40.4,
+          "source": "https://x.com/ozersencar1/status/1914252060372984051/photo/16"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.8,
+          "neutral": null,
+          "negative": 35.0,
+          "source": "https://x.com/ozersencar1/status/1914252060372984051/photo/17"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.9,
+          "neutral": null,
+          "negative": 41.5,
+          "source": "https://x.com/ozersencar1/status/1914252060372984051/photo/18"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/ozersencar1/status/1914252060372984051/photo/18",
+        "https://x.com/ozersencar1/status/1914252060372984051/photo/17",
+        "https://x.com/ozersencar1/status/1914252060372984051/photo/16",
+        "https://x.com/ozersencar1/status/1914252060372984051/photo/15",
+        "https://x.com/ozersencar1/status/1914252060372984051/photo/14"
+      ],
+      "known_source_domains": [
+        "x.com",
+        "twitter.com"
+      ]
+    },
+    {
+      "country_key": "Turkey_Pres",
+      "series": "MorningConsult",
+      "pollster": "MorningConsult",
+      "office": "president",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 29.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.125
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 35.0,
+          "neutral": 15.0,
+          "negative": 50.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 34.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 38.0,
+          "neutral": 13.0,
+          "negative": 49.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh22",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "archive.ph",
+        "pro.morningconsult.com",
+        "statista.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Turkey",
+      "series": "pew_favorability",
+      "pollster": "pew_favorability",
+      "last_marginal_date": "2024-03-11",
+      "why_not_requested": "dormant: last marginal 2024-03-11"
+    },
+    {
+      "country_key": "Turkey_Gov",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2018-09-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Turkey_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-20",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Turkey_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-20",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Turkey_Gov",
+      "series": "GENAR",
+      "pollster": "Genar (success of government)",
+      "last_marginal_date": "2011-01-15",
+      "why_not_requested": "dormant: last marginal 2011-01-15"
+    },
+    {
+      "country_key": "Turkey_Gov",
+      "series": "GENARSATISFACTION",
+      "pollster": "Genar (satisfaction with government)",
+      "last_marginal_date": "2013-04-06",
+      "why_not_requested": "dormant: last marginal 2013-04-06"
+    },
+    {
+      "country_key": "Turkey_Gov",
+      "series": "PEWGOVINFLUENCE",
+      "pollster": "Pew Research Center (Government influence)",
+      "last_marginal_date": "2014-05-16",
+      "why_not_requested": "dormant: last marginal 2014-05-16"
+    },
+    {
+      "country_key": "Turkey_Gov",
+      "series": "Saros",
+      "pollster": "Saros",
+      "last_marginal_date": "2021-04-15",
+      "why_not_requested": "dormant: last marginal 2021-04-15"
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "A&G",
+      "pollster": "A and G Research Company",
+      "last_marginal_date": "2008-11-15",
+      "why_not_requested": "dormant: last marginal 2008-11-15"
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "GALLUPAPPROVAL",
+      "pollster": "Gallup",
+      "last_marginal_date": "2014-06-24",
+      "why_not_requested": "dormant: last marginal 2014-06-24"
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "KONSENSUS",
+      "pollster": "KONSENSUS",
+      "last_marginal_date": "2018-01-30",
+      "why_not_requested": "dormant: last marginal 2018-01-30"
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "MAK",
+      "pollster": "Mak Hükümet başarısı (success of government)",
+      "last_marginal_date": "2016-09-02",
+      "why_not_requested": "dormant: last marginal 2016-09-02"
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "METROPOLL_PM",
+      "pollster": "Metropoll Liderlerin Görev Onayı (Leaders' Job Approval)",
+      "last_marginal_date": "2017-09-15",
+      "why_not_requested": "dormant: last marginal 2017-09-15"
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "PEWPMFAVOURABILITY",
+      "pollster": "Pew Research Center (Prime Minister favorability)",
+      "last_marginal_date": "2014-05-16",
+      "why_not_requested": "dormant: last marginal 2014-05-16"
+    },
+    {
+      "country_key": "Turkey_PM",
+      "series": "PEWPMINFLUENCE",
+      "pollster": "Pew Research Center (Prime Minister influence)",
+      "last_marginal_date": "2014-05-16",
+      "why_not_requested": "dormant: last marginal 2014-05-16"
+    },
+    {
+      "country_key": "Turkey_Pres",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2014-12-15",
+      "why_not_requested": "dormant: last marginal 2014-12-15"
+    },
+    {
+      "country_key": "Turkey_Pres",
+      "series": "KONSENSUS_Perf",
+      "pollster": "KONSENSUS_Perf",
+      "last_marginal_date": "2021-01-30",
+      "why_not_requested": "dormant: last marginal 2021-01-30"
+    },
+    {
+      "country_key": "Turkey_Pres",
+      "series": "PEWPRESFAVORABILITY",
+      "pollster": "PEWPRESFAVORABILITY",
+      "last_marginal_date": "2024-10-16",
+      "why_not_requested": "dormant: last marginal 2024-10-16"
+    },
+    {
+      "country_key": "Turkey_Pres",
+      "series": "Saros",
+      "pollster": "Saros",
+      "last_marginal_date": "2021-04-15",
+      "why_not_requested": "dormant: last marginal 2021-04-15"
+    },
+    {
+      "country_key": "Turkey_Pres",
+      "series": "TURKIYERAPORU",
+      "pollster": "Türkiye Raporu (success of the leader)",
+      "last_marginal_date": "2022-05-15",
+      "why_not_requested": "dormant: last marginal 2022-05-15"
+    },
+    {
+      "country_key": "Türkiye",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2023-12-07",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    }
+  ]
+}

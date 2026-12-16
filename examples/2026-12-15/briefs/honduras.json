@@ -1,0 +1,396 @@
+{
+  "brief_version": 1,
+  "country": "Honduras",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Honduras": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Honduras",
+      "series": "CIDGALLUP",
+      "pollster": "CID-Gallup (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "¿Diría que ha desempeñado sus labores muy bien, algo bien, ni bien ni mal, algo mal o muy mal?",
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": 130.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.899,
+        "share_with_neutral": 0.862
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-06-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://twitter.com/cidgallup/status/1671191591552266247/photo/1"
+        },
+        {
+          "date": "2023-09-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.laprensa.hn/fotogalerias/honduras/honduras-encuesta-cid-gallup-presidenta-xiomara-castro-posicion-nivel-aprobacion-gestion-presidencial-EL15962152#image-1"
+        },
+        {
+          "date": "2024-05-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.facebook.com/photo.php?fbid=1204664991667925&id=100063733068678&set=a.328340972633669"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.facebook.com/photo.php?fbid=1204664991667925&id=100063733068678&set=a.328340972633669",
+        "https://www.laprensa.hn/fotogalerias/honduras/honduras-encuesta-cid-gallup-presidenta-xiomara-castro-posicion-nivel-aprobacion-gestion-presidencial-EL15962152#image-1",
+        "https://twitter.com/cidgallup/status/1671191591552266247/photo/1",
+        "https://www.laprensa.hn/premium/49-hondurenos-no-tiene-preferencia-ningun-partido-politico-encuesta-cid-gallup-HK11828197",
+        "https://cedatos.com/2021/09/09/cedatos-opinion-aprobacion-a-mandatarios-de-30-paises/"
+      ],
+      "known_source_domains": [
+        "laprensa.hn",
+        "angus-reid.com",
+        "pressreader.com",
+        "cidgallup.com",
+        "canal15.com.ni"
+      ]
+    },
+    {
+      "country_key": "Honduras",
+      "series": "ICNAPP",
+      "pollster": "ICN Analytics (Trabajo)",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "En general, ¿usted aprueba o desaprueba el trabajo de Nasry Asfura como presidente de Honduras? Apruebo mucho, apruebo algo, ni apruebo ni desapruebo, desapruebo algo, desapruebo mucho",
+      "method": null,
+      "search_from": "2026-05-03",
+      "last_marginal_date": "2026-05-02",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-05-02",
+          "date_precision": "day",
+          "sample_size": 1568,
+          "positive": 44.55,
+          "neutral": 13.7,
+          "negative": 44.79,
+          "source": "https://icndigital.com/100-dias-gobierno-asfura-6-de-cada-10-encuestados-ven-peor-rumbode-revela-sondeo-icn-analytics/"
+        }
+      ],
+      "known_source_urls": [
+        "https://icndigital.com/100-dias-gobierno-asfura-6-de-cada-10-encuestados-ven-peor-rumbode-revela-sondeo-icn-analytics/"
+      ],
+      "known_source_domains": [
+        "icndigital.com"
+      ]
+    },
+    {
+      "country_key": "Honduras",
+      "series": "PARADIGMAGES",
+      "pollster": "Paradigma (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "Aprueba o desaprueba usted la Gestión del Presidente [NAME]?",
+      "method": null,
+      "search_from": "2025-05-18",
+      "last_marginal_date": "2025-05-17",
+      "typical_interval_days": 71.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.944,
+        "share_with_neutral": 0.778
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-16",
+          "date_precision": "day",
+          "sample_size": 2684,
+          "positive": 17.4,
+          "neutral": 34.3,
+          "negative": 48.3,
+          "source": "https://www.facebook.com/photo.php?fbid=1122234639912169&id=100063769313574&set=a.453323670136606"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": 2297,
+          "positive": 13.2,
+          "neutral": null,
+          "negative": 53.1,
+          "source": "https://paradigma.hn/el-53-1-de-los-hondurenos-califican-de-mala-y-muy-mala-la-gestion-de-la-presidenta-xiomara-castro-a-sus-36-meses-de-gobierno-y-quintin-soriano-con-un-74-1-se-posiciona-como-el-candidato-favorito-del/"
+        },
+        {
+          "date": "2025-04-05",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 17.7,
+          "neutral": 32.7,
+          "negative": 49.6,
+          "source": "https://paradigma.hn/salvador-nasralla-lidera-intencion-de-voto-para-las-elecciones-segun-el-estudio-108-de-la-encuestadora-paradigma-mientras-que-la-gestion-de-xiomara-castro-recibe-dura-evaluacion/"
+        },
+        {
+          "date": "2025-05-17",
+          "date_precision": "day",
+          "sample_size": 1650,
+          "positive": 17.0,
+          "neutral": 37.8,
+          "negative": 45.2,
+          "source": "https://paradigma.hn/el-42-5-de-los-hondurenos-califican-de-mala-y-muy-mala-la-gestion-de-xiomara-castro-a-40-meses-de-mandato-segun-encuestadora-paradigma/"
+        }
+      ],
+      "known_source_urls": [
+        "https://paradigma.hn/el-42-5-de-los-hondurenos-califican-de-mala-y-muy-mala-la-gestion-de-xiomara-castro-a-40-meses-de-mandato-segun-encuestadora-paradigma/",
+        "https://paradigma.hn/salvador-nasralla-lidera-intencion-de-voto-para-las-elecciones-segun-el-estudio-108-de-la-encuestadora-paradigma-mientras-que-la-gestion-de-xiomara-castro-recibe-dura-evaluacion/",
+        "https://paradigma.hn/el-53-1-de-los-hondurenos-califican-de-mala-y-muy-mala-la-gestion-de-la-presidenta-xiomara-castro-a-sus-36-meses-de-gobierno-y-quintin-soriano-con-un-74-1-se-posiciona-como-el-candidato-favorito-del/",
+        "https://www.facebook.com/photo.php?fbid=1122234639912169&id=100063769313574&set=a.453323670136606",
+        "https://paradigma.hn/el-54-8-de-los-hondurenos-califica-entre-mala-y-muy-mala-la-gestion-de-la-presidenta-xiomara-castro-a-sus-32-meses-de-gobierno-segun-estudio-103-de-la-encuestadora-paradigma/"
+      ],
+      "known_source_domains": [
+        "paradigma.hn",
+        "issuu.com",
+        "facebook.com"
+      ]
+    },
+    {
+      "country_key": "Honduras",
+      "series": "TRESEARCH",
+      "pollster": "TResearch",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-31",
+      "last_marginal_date": "2025-10-30",
+      "typical_interval_days": 190.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.222,
+        "share_with_neutral": 0.111
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 55.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 64.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-10-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 55.6,
+          "neutral": 37.6,
+          "negative": 6.8,
+          "source": "https://www.tresearch.mx/post/honduras-rixi-moncada-lidera-con-50-puntos"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.tresearch.mx/post/honduras-rixi-moncada-lidera-con-50-puntos",
+        "https://twitter.com/RealTimeDataOk/status/1473709034725326848/photo/1"
+      ],
+      "known_source_domains": [
+        "twitter.com",
+        "tresearch.mx"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Honduras",
+      "series": "BORGEYASOCIADOS2",
+      "pollster": "Borge y Asociados (Trabajo)",
+      "last_marginal_date": "2013-11-15",
+      "why_not_requested": "dormant: last marginal 2013-11-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "BORGEYASOCIADOS3",
+      "pollster": "Borge y Asociados (Trabajo)",
+      "last_marginal_date": "2020-06-20",
+      "why_not_requested": "dormant: last marginal 2020-06-20"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "BORGEYASOCIADOSFAV",
+      "pollster": "Borge y Asociados (Opinión)",
+      "last_marginal_date": "2016-07-07",
+      "why_not_requested": "dormant: last marginal 2016-07-07"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "BORGEYASOCIADOSGESTION",
+      "pollster": "BORGEYASOCIADOSGESTION",
+      "last_marginal_date": "2023-09-07",
+      "why_not_requested": "dormant: last marginal 2023-09-07"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "CESPAD",
+      "pollster": "Centro de Estudio para la Democracia (Gestión)",
+      "last_marginal_date": "2021-10-20",
+      "why_not_requested": "dormant: last marginal 2021-10-20"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CID-Gallup (Gestión)",
+      "last_marginal_date": "2024-05-15",
+      "why_not_requested": "dormant: last marginal 2024-05-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "CIDGALLUPFAV",
+      "pollster": "CID-Gallup (Opinión)",
+      "last_marginal_date": "2024-01-15",
+      "why_not_requested": "dormant: last marginal 2024-01-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "CIMAAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "CIMADESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "CRITERIO",
+      "pollster": "CRITERIO",
+      "last_marginal_date": "2024-06-15",
+      "why_not_requested": "dormant: last marginal 2024-06-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "ERIC",
+      "pollster": "Equipo de Reflexión, Investigación y Comunicación (ERIC) de la Compañía de Jesús",
+      "last_marginal_date": "2020-02-12",
+      "why_not_requested": "dormant: last marginal 2020-02-12"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-13",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-13",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "INFO50DESEMP",
+      "pollster": "INFO 50 (Desempeño)",
+      "last_marginal_date": "2015-09-15",
+      "why_not_requested": "dormant: last marginal 2015-09-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "INFO50FAV",
+      "pollster": "INFO 50 (Opinión)",
+      "last_marginal_date": "2015-09-15",
+      "why_not_requested": "dormant: last marginal 2015-09-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "INFO50GOB",
+      "pollster": "INFO 50 (Gobierno)",
+      "last_marginal_date": "2015-09-15",
+      "why_not_requested": "dormant: last marginal 2015-09-15"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2023-08-09",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2024-10-09",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "M&R",
+      "pollster": "M&R Consultores-Panóptico de Opinión Pública (Imagen)",
+      "last_marginal_date": "2022-12-12",
+      "why_not_requested": "dormant: last marginal 2022-12-12"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "PARADIGMA",
+      "pollster": "Paradigma (Opinión)",
+      "last_marginal_date": "2018-12-10",
+      "why_not_requested": "dormant: last marginal 2018-12-10"
+    },
+    {
+      "country_key": "Honduras",
+      "series": "STATISTA",
+      "pollster": "STATISTA",
+      "last_marginal_date": "2024-07-01",
+      "why_not_requested": "dormant: last marginal 2024-07-01"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "brief_version": 1,
+  "country": "Ghana",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Ghana": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Ghana",
+      "series": "GlobalInfoAnalytics",
+      "pollster": "Global Info Analytics",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove the job the president is doing? Approve, Disapprove, No Opinion",
+      "method": null,
+      "search_from": "2025-06-28",
+      "last_marginal_date": "2025-06-27",
+      "typical_interval_days": 90.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.938
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-07-02",
+          "date_precision": "day",
+          "sample_size": 7931,
+          "positive": 35.0,
+          "neutral": 5.0,
+          "negative": 60.0,
+          "source": "https://ghanabattlegroundpolls.com/admin/uploads/Polling%20Report-July.pdf"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 84.0,
+          "neutral": null,
+          "negative": 9.0,
+          "source": "https://x.com/gnattv_ghana/status/1886471792274833628/photo/1"
+        },
+        {
+          "date": "2025-04-01",
+          "date_precision": "day",
+          "sample_size": 7915,
+          "positive": 66.0,
+          "neutral": 11.0,
+          "negative": 23.0,
+          "source": "https://globalinfoanalytics.com/2025-april-report"
+        },
+        {
+          "date": "2025-06-27",
+          "date_precision": "day",
+          "sample_size": 10493,
+          "positive": 73.0,
+          "neutral": 8.0,
+          "negative": 19.0,
+          "source": "https://globalinfoanalytics.com/2025-july-report"
+        }
+      ],
+      "known_source_urls": [
+        "https://globalinfoanalytics.com/2025-july-report",
+        "https://globalinfoanalytics.com/2025-april-report",
+        "https://x.com/gnattv_ghana/status/1886471792274833628/photo/1",
+        "https://ghanabattlegroundpolls.com/admin/uploads/Polling%20Report-July.pdf",
+        "https://ghanabattlegroundpolls.com/admin/uploads/Part%20One-Polling%20Report-April%202024-Governance%20-%20Performance.pdf"
+      ],
+      "known_source_domains": [
+        "globalinfoanalytics.com",
+        "ghanabattlegroundpolls.com",
+        "onedrive.live.com",
+        "x.com"
+      ]
+    },
+    {
+      "country_key": "Ghana",
+      "series": "Institute of Economic Affairs",
+      "pollster": "Institute of Economic Affairs",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-12-21",
+      "last_marginal_date": "2025-12-20",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-20",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 67.8,
+          "neutral": 9.7,
+          "negative": 22.5,
+          "source": "https://www.graphic.com.gh/images/2026/June/10/IEA_President_Approval_Rating_May_2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.graphic.com.gh/images/2026/June/10/IEA_President_Approval_Rating_May_2026.pdf"
+      ],
+      "known_source_domains": [
+        "graphic.com.gh"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Ghana",
+      "series": "AFROBAROMETER",
+      "pollster": "Afrobarometer",
+      "last_marginal_date": "2024-02-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Ghana",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-10-23",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Ghana",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-10-23",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    }
+  ]
+}

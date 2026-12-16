@@ -1,0 +1,667 @@
+{
+  "brief_version": 1,
+  "country": "Ecuador",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Ecuador": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Ecuador",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2026-03-16",
+      "last_marginal_date": "2026-03-15",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-16",
+          "date_precision": "day",
+          "sample_size": 1080,
+          "positive": 40.8,
+          "neutral": null,
+          "negative": 56.9,
+          "source": "https://cbglobaldata.com/noviembre-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-12-13",
+          "date_precision": "day",
+          "sample_size": 1094,
+          "positive": 39.4,
+          "neutral": null,
+          "negative": 57.5,
+          "source": "https://cbglobaldata.com/diciembre-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": 2179,
+          "positive": 36.8,
+          "neutral": null,
+          "negative": 59.8,
+          "source": "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "sample_size": 2170,
+          "positive": 33.5,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/diciembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/noviembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/octubre-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "cbglobaldata.com",
+        "x.com"
+      ]
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CEDATOS",
+      "pollster": "CEDATOS (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o desaprueba la gestión que ha realizado hasta el momento el Presidente de  la República, [name]?",
+      "method": null,
+      "search_from": "2025-11-06",
+      "last_marginal_date": "2025-11-05",
+      "typical_interval_days": 33.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.641,
+        "share_with_neutral": 0.068
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-26",
+          "date_precision": "day",
+          "sample_size": 1700,
+          "positive": 55.4,
+          "neutral": null,
+          "negative": 40.7,
+          "source": "https://cedatos.com/2025/08/31/cedatos-boletin-de-prensa-ultimo-estudio-nacional-de-cedatos-a-100-dias-de-gobierno-nacional-evalua-la-gestion-de-las-autoridades-nacionales-legislativas-y-conocimiento-y-apoyo-a-la-consulta-popul/"
+        },
+        {
+          "date": "2025-09-25",
+          "date_precision": "day",
+          "sample_size": 3400,
+          "positive": 51.6,
+          "neutral": null,
+          "negative": 43.2,
+          "source": "https://cedatos.com/2025/09/26/cedatos-boletin-de-prensa-26-septiembre-2025/"
+        },
+        {
+          "date": "2025-10-24",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.3,
+          "neutral": null,
+          "negative": 46.3,
+          "source": "https://cedatos.com/2025/11/06/cedatos-boletin-de-prensa-gestion-autoridades-convocatoria-referendum-y-consulta-asamblea-constituyente-estudio-nacional-cerrado-al-5-de-noviembre-de-2025/"
+        },
+        {
+          "date": "2025-11-05",
+          "date_precision": "day",
+          "sample_size": 2640,
+          "positive": 55.5,
+          "neutral": null,
+          "negative": 41.3,
+          "source": "https://cedatos.com/2025/11/06/cedatos-boletin-de-prensa-gestion-autoridades-convocatoria-referendum-y-consulta-asamblea-constituyente-estudio-nacional-cerrado-al-5-de-noviembre-de-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cedatos.com/2025/11/06/cedatos-boletin-de-prensa-gestion-autoridades-convocatoria-referendum-y-consulta-asamblea-constituyente-estudio-nacional-cerrado-al-5-de-noviembre-de-2025/",
+        "https://cedatos.com/2025/09/26/cedatos-boletin-de-prensa-26-septiembre-2025/",
+        "https://cedatos.com/2025/08/31/cedatos-boletin-de-prensa-ultimo-estudio-nacional-de-cedatos-a-100-dias-de-gobierno-nacional-evalua-la-gestion-de-las-autoridades-nacionales-legislativas-y-conocimiento-y-apoyo-a-la-consulta-popul/",
+        "https://compolitica.com/tabla-de-popularidad/",
+        "https://cedatos.com/2024/08/24/informe-opinion-ecuador-al-24-de-agosto-2024/"
+      ],
+      "known_source_domains": [
+        "cedatos.com.ec",
+        "cedatos.com",
+        "primicias.ec",
+        "cedatos.ec",
+        "lahora.com.ec"
+      ]
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CID-Gallup",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o desaprueba la gestión del Presidente?",
+      "method": null,
+      "search_from": "2025-02-11",
+      "last_marginal_date": "2025-02-10",
+      "typical_interval_days": 122.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-05-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/cidgallup/status/1800299573899915483"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/cidgallup/status/1852496127800528997"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/cidgallup/status/1889078200346583506"
+        },
+        {
+          "date": "2025-02-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://x.com/cidgallup/status/1889078200346583506"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/cidgallup/status/1889078200346583506",
+        "https://x.com/cidgallup/status/1852496127800528997",
+        "https://x.com/cidgallup/status/1800299573899915483",
+        "https://twitter.com/cidgallup/status/1766098255899742260/photo/1",
+        "https://twitter.com/cidgallup/status/1716961472167690716/photo/1"
+      ],
+      "known_source_domains": [
+        "twitter.com",
+        "x.com",
+        "slideshare.net",
+        "cidgallup.com"
+      ]
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CLICK-QG",
+      "pollster": "Click Report (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-16",
+      "last_marginal_date": "2026-01-15",
+      "typical_interval_days": 92.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.818,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-03-15",
+          "date_precision": "day",
+          "sample_size": 1900,
+          "positive": 21.71,
+          "neutral": null,
+          "negative": 79.29,
+          "source": "https://www.studocu.com/ec/document/universidad-catolica-de-santiago-de-guayaquil/derecho-i/click-report-marzo-2023/54092447"
+        },
+        {
+          "date": "2024-06-12",
+          "date_precision": "day",
+          "sample_size": 760,
+          "positive": 53.14,
+          "neutral": null,
+          "negative": null,
+          "source": "https://clickresearch.ec/click-report/"
+        },
+        {
+          "date": "2025-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 54.43,
+          "neutral": null,
+          "negative": 44.37,
+          "source": "https://www.expreso.ec/actualidad/valoracion-de-daniel-noboa-cae-y-el-pesimismo-crece-en-ecuador-segun-dos-estudios-272145.html"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.91,
+          "neutral": null,
+          "negative": 50.91,
+          "source": "https://www.expreso.ec/actualidad/valoracion-de-daniel-noboa-cae-y-el-pesimismo-crece-en-ecuador-segun-dos-estudios-272145.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.expreso.ec/actualidad/valoracion-de-daniel-noboa-cae-y-el-pesimismo-crece-en-ecuador-segun-dos-estudios-272145.html",
+        "https://clickresearch.ec/click-report/",
+        "https://www.studocu.com/ec/document/universidad-catolica-de-santiago-de-guayaquil/derecho-i/click-report-marzo-2023/54092447",
+        "https://www.eluniverso.com/noticias/politica/el-presidente-guillermo-lasso-y-la-asamblea-nacional-con-mala-nota-en-su-primer-ano-de-gestion-segun-encuesta-nota/",
+        "https://ecuadorverifica.org/wp-content/uploads/2022/04/CLICK-REPORT-MARZO-2022.pdf"
+      ],
+      "known_source_domains": [
+        "es.wikipedia.org",
+        "expreso.ec",
+        "republicadelbanano.com",
+        "ecuadorverifica.org",
+        "eluniverso.com"
+      ]
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "COMUNICALIZA",
+      "pollster": "Comuicaliza",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Como valoras a los siguientes actores politicas, instituciones, y agrupaciones politicas? Muy Bien + Bien = Aprueba vs. Muy Mal + Mal = Desaprueba",
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": 47.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-07-27",
+          "date_precision": "day",
+          "sample_size": 4816,
+          "positive": 55.6,
+          "neutral": null,
+          "negative": 33.7,
+          "source": "https://x.com/amarchante/status/1819008498107027823"
+        },
+        {
+          "date": "2024-11-12",
+          "date_precision": "day",
+          "sample_size": 4196,
+          "positive": 45.9,
+          "neutral": null,
+          "negative": 42.3,
+          "source": "https://x.com/Comunicaliza/status/1857494538526330974/photo/1"
+        },
+        {
+          "date": "2024-12-29",
+          "date_precision": "day",
+          "sample_size": 4484,
+          "positive": 53.7,
+          "neutral": null,
+          "negative": 36.3,
+          "source": "https://www.eltelegrafo.com.ec/noticias/politica/210/presidente-daniel-noboa-cerro-positiva-imagen"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 54.8,
+          "neutral": null,
+          "negative": 38.2,
+          "source": "https://x.com/Comunicaliza/status/1879575321307226437"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/Comunicaliza/status/1879575321307226437",
+        "https://www.eltelegrafo.com.ec/noticias/politica/210/presidente-daniel-noboa-cerro-positiva-imagen",
+        "https://x.com/Comunicaliza/status/1857494538526330974/photo/1",
+        "https://x.com/amarchante/status/1819008498107027823",
+        "https://x.com/AmericaElige/status/1809778251608330371"
+      ],
+      "known_source_domains": [
+        "x.com",
+        "expreso.ec",
+        "eltelegrafo.com.ec"
+      ]
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "IMASEN",
+      "pollster": "IMASEN (labor)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Aprueba o despueba usted la labor que realiza el presidente del Ecuador, [NAME]?",
+      "method": null,
+      "search_from": "2025-12-05",
+      "last_marginal_date": "2025-12-04",
+      "typical_interval_days": 61.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.4,
+          "neutral": null,
+          "negative": 40.7,
+          "source": "https://primeraplana.com.ec/503-de-ecuatorianos-desaprueba-gestion-de-noboa-segun-imasen/"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.7,
+          "neutral": null,
+          "negative": 42.3,
+          "source": "https://primeraplana.com.ec/503-de-ecuatorianos-desaprueba-gestion-de-noboa-segun-imasen/"
+        },
+        {
+          "date": "2025-08-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.8,
+          "neutral": null,
+          "negative": 44.1,
+          "source": "https://primeraplana.com.ec/503-de-ecuatorianos-desaprueba-gestion-de-noboa-segun-imasen/"
+        },
+        {
+          "date": "2025-12-04",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 44.2,
+          "neutral": null,
+          "negative": 50.3,
+          "source": "https://primeraplana.com.ec/503-de-ecuatorianos-desaprueba-gestion-de-noboa-segun-imasen/"
+        }
+      ],
+      "known_source_urls": [
+        "https://primeraplana.com.ec/503-de-ecuatorianos-desaprueba-gestion-de-noboa-segun-imasen/"
+      ],
+      "known_source_domains": [
+        "primeraplana.com.ec"
+      ]
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "MALUK",
+      "pollster": "Maluk Research (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "En una escala de 1 hasta 7. ¿Califique usted la gestión de gobierno del Presidente [NAME]? Excelente/Muy/Buena, Regular, Mala/Muy/Pesima",
+      "method": null,
+      "search_from": "2026-04-07",
+      "last_marginal_date": "2026-04-06",
+      "typical_interval_days": 32.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.885,
+        "share_with_neutral": 0.885
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-27",
+          "date_precision": "day",
+          "sample_size": 2081,
+          "positive": 29.59,
+          "neutral": 5.4,
+          "negative": 65.0,
+          "source": "https://malukresearch.com/wp-content/uploads/2026/01/ENCUESTA-NACIONAL-ENERO-2026.pdf"
+        },
+        {
+          "date": "2026-02-28",
+          "date_precision": "day",
+          "sample_size": 3025,
+          "positive": 29.52,
+          "neutral": 2.7,
+          "negative": 67.72,
+          "source": "https://malukresearch.com/wp-content/uploads/2026/03/ENCUESTA-NACIONAL-FEBRERO-2026.pdf"
+        },
+        {
+          "date": "2026-03-03",
+          "date_precision": "day",
+          "sample_size": 3023,
+          "positive": 26.69,
+          "neutral": 3.0,
+          "negative": 70.2,
+          "source": "https://malukresearch.com/wp-content/uploads/2026/03/ENCUESTA-NACIONAL-MARZO-2026.pdf"
+        },
+        {
+          "date": "2026-04-06",
+          "date_precision": "day",
+          "sample_size": 3005,
+          "positive": 27.38,
+          "neutral": 2.7,
+          "negative": 69.46,
+          "source": "https://malukresearch.com/wp-content/uploads/2026/04/ENCUESTA-NACIONAL-ABRIL-6-2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://malukresearch.com/wp-content/uploads/2026/04/ENCUESTA-NACIONAL-ABRIL-6-2026.pdf",
+        "https://malukresearch.com/wp-content/uploads/2026/03/ENCUESTA-NACIONAL-MARZO-2026.pdf",
+        "https://malukresearch.com/wp-content/uploads/2026/03/ENCUESTA-NACIONAL-FEBRERO-2026.pdf",
+        "https://malukresearch.com/wp-content/uploads/2026/01/ENCUESTA-NACIONAL-ENERO-2026.pdf",
+        "https://malukresearch.com/wp-content/uploads/2025/10/ENCUESTA-NACIONAL-MALUK-RESEARCH-OCTUBRE-2025.pdf"
+      ],
+      "known_source_domains": [
+        "malukresearch.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Ecuador",
+      "series": "ANALITIX",
+      "pollster": "Analitix (Gestión)",
+      "last_marginal_date": "2023-06-15",
+      "why_not_requested": "dormant: last marginal 2023-06-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "ATLASINTELAPP",
+      "pollster": "Atlas Intel Approval",
+      "last_marginal_date": "2021-03-31",
+      "why_not_requested": "dormant: last marginal 2021-03-31"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "ATLASINTELIMG",
+      "pollster": "Atlas Intel Image",
+      "last_marginal_date": "2021-03-31",
+      "why_not_requested": "dormant: last marginal 2021-03-31"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CEDATOS_Forma",
+      "pollster": "CEDATOS (Gobernar)",
+      "last_marginal_date": "2015-12-15",
+      "why_not_requested": "dormant: last marginal 2015-12-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CELAG",
+      "pollster": "Centro Estratégico Latinoamericano de Geopolítica",
+      "last_marginal_date": "2024-07-24",
+      "why_not_requested": "dormant: last marginal 2024-07-24"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CELAG_APP",
+      "pollster": "Centro Estratégico Latinoamericano de Geopolítica",
+      "last_marginal_date": "2020-08-01",
+      "why_not_requested": "dormant: last marginal 2020-08-01"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CELAG_APP2",
+      "pollster": "Centro Estratégico Latinoamericano de Geopolítica",
+      "last_marginal_date": "2018-11-07",
+      "why_not_requested": "dormant: last marginal 2018-11-07"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CIMACEDATOSAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CIMACEDATOSDESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CLIMASOCIAL",
+      "pollster": "Clima Social (Gestión)",
+      "last_marginal_date": "2021-12-05",
+      "why_not_requested": "dormant: last marginal 2021-12-05"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "CMS",
+      "pollster": "Consult Management Solutions (Gestión)",
+      "last_marginal_date": "2017-09-15",
+      "why_not_requested": "dormant: last marginal 2017-09-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-06",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-06",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "INFCONF_GUAYAQ",
+      "pollster": "Informe Confidencial (Gestión, Guayaquil)",
+      "last_marginal_date": "2006-07-15",
+      "why_not_requested": "dormant: last marginal 2006-07-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "INFCONF_GUAYAQ3",
+      "pollster": "Informe Confidencial (Gestión, Guayaquil)",
+      "last_marginal_date": "2017-07-29",
+      "why_not_requested": "dormant: last marginal 2017-07-29"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "INFCONF_GUAYAQ4",
+      "pollster": "Informe Confidencial (Gestión, Guayaquil)",
+      "last_marginal_date": "2017-07-15",
+      "why_not_requested": "dormant: last marginal 2017-07-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "INFCONF_QUITO",
+      "pollster": "Informe Confidencial (Gestión, Quito)",
+      "last_marginal_date": "2006-07-15",
+      "why_not_requested": "dormant: last marginal 2006-07-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "INFCONF_QUITO3",
+      "pollster": "Informe Confidencial (Gestión, Quito)",
+      "last_marginal_date": "2017-07-29",
+      "why_not_requested": "dormant: last marginal 2017-07-29"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "INFORME_CONF3",
+      "pollster": "Informe Confidencial (Gestión, National)",
+      "last_marginal_date": "2006-12-15",
+      "why_not_requested": "dormant: last marginal 2006-12-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "INFORME_CONFNAC",
+      "pollster": "Informe Confidencial (Gestión, National)",
+      "last_marginal_date": "2014-07-28",
+      "why_not_requested": "dormant: last marginal 2014-07-28"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2023-04-06",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2025-01-02",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "MARKETAGR",
+      "pollster": "Market (Agrado)",
+      "last_marginal_date": "2017-12-15",
+      "why_not_requested": "dormant: last marginal 2017-12-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "MARKETGES",
+      "pollster": "Market (Gestión)",
+      "last_marginal_date": "2017-12-15",
+      "why_not_requested": "dormant: last marginal 2017-12-15"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "OpinionPublicaSP",
+      "pollster": "Santiago Perez (Labor)",
+      "last_marginal_date": "2018-07-21",
+      "why_not_requested": "dormant: last marginal 2018-07-21"
+    },
+    {
+      "country_key": "Ecuador",
+      "series": "PdO",
+      "pollster": "Perfiles de Opinion",
+      "last_marginal_date": "2024-10-09",
+      "why_not_requested": "dormant: last marginal 2024-10-09"
+    }
+  ]
+}

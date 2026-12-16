@@ -1,0 +1,182 @@
+{
+  "brief_version": 1,
+  "country": "Hong Kong",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Hong Kong": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Hong Kong",
+      "series": "CUHK",
+      "pollster": "Chinese University of Hong Kong",
+      "office": "executive",
+      "question_type": "Rating",
+      "question_wording": "Please use a scale of 0-100 to rate your extent of support to the Chief Executive [name], with 0 indicating absolutely not supportive, 100 indicating absolutely supportive and 50 indicating half-half. How would you rate the Chief Executive?",
+      "method": null,
+      "search_from": "2025-05-21",
+      "last_marginal_date": "2025-05-20",
+      "typical_interval_days": 77.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.031,
+        "share_with_neutral": 0.031
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-08-12",
+          "date_precision": "day",
+          "sample_size": 708,
+          "positive": 26.6,
+          "neutral": 41.2,
+          "negative": 29.5,
+          "source": "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-August-2024-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/"
+        },
+        {
+          "date": "2024-10-25",
+          "date_precision": "day",
+          "sample_size": 711,
+          "positive": 24.0,
+          "neutral": 46.4,
+          "negative": 27.7,
+          "source": "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-October-2024-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/"
+        },
+        {
+          "date": "2025-03-11",
+          "date_precision": "day",
+          "sample_size": 711,
+          "positive": 13.5,
+          "neutral": 41.0,
+          "negative": 43.7,
+          "source": "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-may-2025-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/"
+        },
+        {
+          "date": "2025-05-20",
+          "date_precision": "day",
+          "sample_size": 702,
+          "positive": 19.4,
+          "neutral": 40.3,
+          "negative": 38.2,
+          "source": "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-may-2025-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-may-2025-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/",
+        "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-October-2024-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/",
+        "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-August-2024-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/",
+        "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hksar-governments-popularity-in-may-2024-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/",
+        "https://www.cpr.cuhk.edu.hk/en/press/survey-findings-on-hong-kong-governments-popularity-in-march-2024-released-by-hong-kong-institute-of-asia-pacific-studies-at-cuhk/"
+      ],
+      "known_source_domains": [
+        "cpr.cuhk.edu.hk"
+      ]
+    },
+    {
+      "country_key": "Hong Kong",
+      "series": "PODRI",
+      "pollster": "Path of Democracy Research Institute; formerly known as Path of Democracy",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "What is your level of satisfaction with the current HKSAR government?",
+      "method": null,
+      "search_from": "2025-06-24",
+      "last_marginal_date": "2025-06-23",
+      "typical_interval_days": 186.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-15",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 44.4,
+          "neutral": 15.4,
+          "negative": 39.0,
+          "source": "https://podresearch.hk/uploads/file/202504/1037c99780e7de834c76f3658b7db4ab.pdf"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 42.3,
+          "neutral": 15.5,
+          "negative": 40.9,
+          "source": "https://podresearch.hk/uploads/file/202510/15c4378345e82a02577fba3947d159f6.pdf"
+        },
+        {
+          "date": "2025-06-23",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 40.3,
+          "neutral": 13.3,
+          "negative": 45.1,
+          "source": "https://podresearch.hk/article/1261"
+        }
+      ],
+      "known_source_urls": [
+        "https://podresearch.hk/article/1261",
+        "https://podresearch.hk/uploads/file/202510/15c4378345e82a02577fba3947d159f6.pdf",
+        "https://podresearch.hk/uploads/file/202504/1037c99780e7de834c76f3658b7db4ab.pdf"
+      ],
+      "known_source_domains": [
+        "podresearch.hk"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Hong Kong",
+      "series": "ASIANBAROMETER",
+      "pollster": "Asian Barometer",
+      "last_marginal_date": "2016-03-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Hong Kong",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2015-11-15",
+      "why_not_requested": "dormant: last marginal 2015-11-15"
+    },
+    {
+      "country_key": "Hong Kong",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2016-09-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Hong Kong",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Hong Kong",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Hong Kong",
+      "series": "PORI",
+      "pollster": "Public Opinion Research Institute; formerly Known as Hong Kong Public Opinion Program (HKPOP)",
+      "last_marginal_date": "2023-03-20",
+      "why_not_requested": "dormant: last marginal 2023-03-20"
+    },
+    {
+      "country_key": "Hong Kong",
+      "series": "PORI_GOV",
+      "pollster": "Public Opinion Research Institute(PORI); formerly Known as Hong Kong Public Opinion Program (HKPOP)",
+      "last_marginal_date": "2023-01-18",
+      "why_not_requested": "dormant: last marginal 2023-01-18"
+    }
+  ]
+}

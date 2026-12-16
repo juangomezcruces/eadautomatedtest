@@ -1,0 +1,306 @@
+{
+  "brief_version": 1,
+  "country": "Dominican Republic",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Dominican Republic": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Dominican Republic",
+      "series": "CBGLOBAL",
+      "pollster": "CBGLOBAL",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-13",
+      "last_marginal_date": "2026-11-12",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.2,
+          "neutral": 5.3,
+          "negative": 43.5,
+          "source": "https://pollitik.slack.com/files/U0BSWFN97M0/F0CJ9C0TYLU/presidentes__ranking_latam__-_noviembre_2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://pollitik.slack.com/files/U0BSWFN97M0/F0CJ9C0TYLU/presidentes__ranking_latam__-_noviembre_2026.pdf"
+      ],
+      "known_source_domains": [
+        "pollitik.slack.com"
+      ]
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "CIDDES",
+      "pollster": "CID (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "¿Diría que ha desempeñado sus labores muy bien, algo bien, ni bien ni mal, algo mal o muy mal?",
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": 122.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.66,
+        "share_with_neutral": 0.298
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-06-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 65.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2023-09-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 58.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 69.0,
+          "neutral": null,
+          "negative": 31.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 59.0,
+          "neutral": null,
+          "negative": 41.0,
+          "source": "https://x.com/cidgallup/status/1889078200346583506?s=20"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/cidgallup/status/1889078200346583506?s=20",
+        "https://twitter.com/cidgallup/status/1580734295274303488/photo/1",
+        "https://twitter.com/cidgallup/status/1550563498517794816/photo/1",
+        "https://www.ultimasnoticias.com.do/2022/02/18/encuesta-70-de-la-poblacion-dominicana-apoya-la-gestion-del-presidente-luis-abinader/",
+        "http://agn.com.gt/2016/03/cid-gallup-presidente-morales-el-mejor-evaluado/"
+      ],
+      "known_source_domains": [
+        "ultimasnoticias.com.do",
+        "hoy.com.do",
+        "centralamericadata.com",
+        "cidgallup.com",
+        "twitter.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Dominican Republic",
+      "series": "ACD MEDIA",
+      "pollster": "ACD Media",
+      "last_marginal_date": "2024-05-08",
+      "why_not_requested": "dormant: last marginal 2024-05-08"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "CIBAO",
+      "pollster": "Centro Economico del Cibao (Desempeño)",
+      "last_marginal_date": "2023-10-15",
+      "why_not_requested": "dormant: last marginal 2023-10-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "CIDFAV",
+      "pollster": "CID (Opinión)",
+      "last_marginal_date": "2024-01-15",
+      "why_not_requested": "dormant: last marginal 2024-01-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CID-Gallup (Gestión)",
+      "last_marginal_date": "2024-05-15",
+      "why_not_requested": "dormant: last marginal 2024-05-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "CIMAS2DESM",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "CIMASIGMA2DR",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-03-15",
+      "why_not_requested": "dormant: last marginal 2011-03-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2010-05-20",
+      "why_not_requested": "dormant: last marginal 2010-05-20"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "DATACONSULTING",
+      "pollster": "Data Consulting (Gestión)",
+      "last_marginal_date": "2021-09-02",
+      "why_not_requested": "dormant: last marginal 2021-09-02"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "GALLUP-HOY2",
+      "pollster": "Encuesta de aprobación, 2 response choices (Gestión)",
+      "last_marginal_date": "2024-03-09",
+      "why_not_requested": "dormant: last marginal 2024-03-09"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "GALLUP-HOY3",
+      "pollster": "Encuesta de aprobación, 3 response choices (Gestión)",
+      "last_marginal_date": "2024-03-09",
+      "why_not_requested": "dormant: last marginal 2024-03-09"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-27",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "GREENBERG",
+      "pollster": "Greenberg Quinlan Rosner",
+      "last_marginal_date": "2024-12-04",
+      "why_not_requested": "dormant: last marginal 2024-12-04"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "HAMILTON",
+      "pollster": "Hamilton Campaigns (Gestión)",
+      "last_marginal_date": "2012-04-15",
+      "why_not_requested": "dormant: last marginal 2012-04-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "IDEAME",
+      "pollster": "Instituto Dominicano de Estudios Aplicados, Mercadeo y Encuesta",
+      "last_marginal_date": "2020-11-16",
+      "why_not_requested": "dormant: last marginal 2020-11-16"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "JDCM",
+      "pollster": "José Dorín Cabrera Mercadología (trabajo)",
+      "last_marginal_date": "2021-01-07",
+      "why_not_requested": "dormant: last marginal 2021-01-07"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "Keller",
+      "pollster": "Keller",
+      "last_marginal_date": "2008-03-31",
+      "why_not_requested": "dormant: last marginal 2008-03-31"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2021-06-01",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2023-04-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "LISTIN",
+      "pollster": "LISTIN",
+      "last_marginal_date": "2006-03-15",
+      "why_not_requested": "dormant: last marginal 2006-03-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "Latin Insights",
+      "pollster": "Encuesta de favorabilidad",
+      "last_marginal_date": "2018-05-22",
+      "why_not_requested": "dormant: last marginal 2018-05-22"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "M&R",
+      "pollster": "M&R Consultores-Panóptico de Opinión Pública (Imagen)",
+      "last_marginal_date": "2022-11-26",
+      "why_not_requested": "dormant: last marginal 2022-11-26"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "MARKPENN",
+      "pollster": "Mark Penn/Penn Shoen Berland/Penn Stagwell",
+      "last_marginal_date": "2020-05-25",
+      "why_not_requested": "dormant: last marginal 2020-05-25"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "MARKPENNFAV",
+      "pollster": "Mark Penn/Penn Shoen Berland/Penn Stagwell (Favorable)",
+      "last_marginal_date": "2023-05-15",
+      "why_not_requested": "dormant: last marginal 2023-05-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "MERCYCUANT",
+      "pollster": "Mercado y Cuantificaciones (Gestión)",
+      "last_marginal_date": "2013-12-18",
+      "why_not_requested": "dormant: last marginal 2013-12-18"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "MITOFSKY",
+      "pollster": "MITOFSKY",
+      "last_marginal_date": "2023-06-15",
+      "why_not_requested": "dormant: last marginal 2023-06-15"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "RD Elige",
+      "pollster": "RD Elige",
+      "last_marginal_date": "2024-02-02",
+      "why_not_requested": "dormant: last marginal 2024-02-02"
+    },
+    {
+      "country_key": "Dominican Republic",
+      "series": "SIGMADOS",
+      "pollster": "Sigmados (Labor)",
+      "last_marginal_date": "2020-04-10",
+      "why_not_requested": "dormant: last marginal 2020-04-10"
+    }
+  ]
+}

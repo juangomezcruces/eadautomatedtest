@@ -1,0 +1,665 @@
+{
+  "brief_version": 1,
+  "country": "Uruguay",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Uruguay": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Uruguay",
+      "series": "AGORA",
+      "pollster": "Ágora",
+      "office": "executive",
+      "question_type": "Aprobación",
+      "question_wording": "Aprueba, Regular, Desaprueba",
+      "method": null,
+      "search_from": "2025-06-08",
+      "last_marginal_date": "2025-06-07",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-07",
+          "date_precision": "day",
+          "sample_size": 1480,
+          "positive": 38.5,
+          "neutral": 28.0,
+          "negative": 28.5,
+          "source": "https://www.elobservador.com.uy/nacional/cual-es-la-aprobacion-yamandu-orsi-100-dias-asumir-zona-zona-uruguay-segun-agora-n6003110"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.elobservador.com.uy/nacional/cual-es-la-aprobacion-yamandu-orsi-100-dias-asumir-zona-zona-uruguay-segun-agora-n6003110"
+      ],
+      "known_source_domains": [
+        "elobservador.com.uy"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "CBCONSULTORES_IMG",
+      "pollster": "CBCONSULTORES_IMG",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-06-21",
+      "last_marginal_date": "2025-06-20",
+      "typical_interval_days": 36.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 59.2,
+          "neutral": null,
+          "negative": 41.7,
+          "source": "https://www.ambito.com/uruguay/yamandu-orsi-es-el-presidente-mejor-imagen-sudamerica-n6122709"
+        },
+        {
+          "date": "2025-04-16",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 51.3,
+          "neutral": null,
+          "negative": 44.5,
+          "source": "https://sanjoseahora.com.uy/2025/04/23/yamandu-orsi-es-el-presidente-con-mayor-aprobacion-de-america-del-sur-segun-consultora-argentina/"
+        },
+        {
+          "date": "2025-05-22",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 48.8,
+          "neutral": null,
+          "negative": 47.2,
+          "source": "https://www.ambito.com/uruguay/bajo-la-imagen-positiva-yamandu-orsi-paso-del-primer-al-tercer-puesto-el-ranking-presidentes-sudamericanos-n6148609"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.2,
+          "neutral": null,
+          "negative": 46.7,
+          "source": "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/",
+        "https://www.ambito.com/uruguay/bajo-la-imagen-positiva-yamandu-orsi-paso-del-primer-al-tercer-puesto-el-ranking-presidentes-sudamericanos-n6148609",
+        "https://sanjoseahora.com.uy/2025/04/23/yamandu-orsi-es-el-presidente-con-mayor-aprobacion-de-america-del-sur-segun-consultora-argentina/",
+        "https://www.ambito.com/uruguay/yamandu-orsi-es-el-presidente-mejor-imagen-sudamerica-n6122709"
+      ],
+      "known_source_domains": [
+        "ambito.com",
+        "sanjoseahora.com.uy",
+        "cbconsultoraop.com"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Image)",
+      "office": "executive",
+      "question_type": "Image",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2025-07-26",
+      "last_marginal_date": "2025-07-25",
+      "typical_interval_days": 34.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.941,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-16",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 51.3,
+          "neutral": null,
+          "negative": 44.5,
+          "source": "https://cbconsultoraop.com/abril-2025-ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais/"
+        },
+        {
+          "date": "2025-05-22",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 48.8,
+          "neutral": null,
+          "negative": 47.2,
+          "source": "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": 1101,
+          "positive": 47.2,
+          "neutral": null,
+          "negative": 46.7,
+          "source": "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-07-25",
+          "date_precision": "day",
+          "sample_size": 1082,
+          "positive": 50.3,
+          "neutral": null,
+          "negative": 47.3,
+          "source": "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/",
+        "https://cbconsultoraop.com/abril-2025-ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais/",
+        "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais-marzo-2025/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "CIFRA",
+      "pollster": "CIFRA - González y Raga asociados (Aprobación)",
+      "office": "executive",
+      "question_type": "Aprobación",
+      "question_wording": "¿Aprueba o desaprueba el desempeño del Presidente (Ej: Jose Mujica)? Aprueba/Ni aprueba ni desaprueba/Desaprueba",
+      "method": "face-to face, telephone or Internet.",
+      "search_from": "2025-11-04",
+      "last_marginal_date": "2025-11-03",
+      "typical_interval_days": 67.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.911,
+        "share_with_neutral": 0.873
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-30",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 37.0,
+          "neutral": 19.0,
+          "negative": 15.0,
+          "source": "https://www.teledoce.com/telemundo/nacionales/el-37-de-la-poblacion-aprueba-la-gestion-de-orsi-y-el-15-no-segun-encuesta-de-cifra/"
+        },
+        {
+          "date": "2025-04-19",
+          "date_precision": "day",
+          "sample_size": 1115,
+          "positive": 41.0,
+          "neutral": 15.0,
+          "negative": 18.0,
+          "source": "https://www.teledoce.com/telemundo/nacionales/el-41-de-los-uruguayos-aprueba-desempeno-de-orsi-como-presidente-segun-cifra/"
+        },
+        {
+          "date": "2025-08-22",
+          "date_precision": "day",
+          "sample_size": 1082,
+          "positive": 48.9,
+          "neutral": null,
+          "negative": 49.4,
+          "source": "https://cbconsultoraop.com/agosto-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/"
+        },
+        {
+          "date": "2025-11-03",
+          "date_precision": "day",
+          "sample_size": 801,
+          "positive": 40.0,
+          "neutral": 15.0,
+          "negative": 40.0,
+          "source": "https://www.cifra.com.uy/la-evaluacion-de-la-gestion-del-presidente-10/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cifra.com.uy/la-evaluacion-de-la-gestion-del-presidente-10/",
+        "https://cbconsultoraop.com/agosto-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/",
+        "https://www.teledoce.com/telemundo/nacionales/el-41-de-los-uruguayos-aprueba-desempeno-de-orsi-como-presidente-segun-cifra/",
+        "https://www.teledoce.com/telemundo/nacionales/el-37-de-la-poblacion-aprueba-la-gestion-de-orsi-y-el-15-no-segun-encuesta-de-cifra/",
+        "https://www.cifra.com.uy/la-evaluacion-de-la-gestion-del-presidente-5/"
+      ],
+      "known_source_domains": [
+        "cifra.com.uy",
+        "cienciassociales.edu.uy",
+        "teledoce.com",
+        "compolitica.com",
+        "elobservador.com.uy"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "CIFRASIMP",
+      "pollster": "CIFRA - González y Raga asociados (Simpatía)",
+      "office": "executive",
+      "question_type": "Simpatía",
+      "question_wording": "¿(NOMBRE DEL PRESIDENTE) le despierta simpatía o antipatía? (o ni simpatía ni antipatía)",
+      "method": "face-to face other telephone",
+      "search_from": "2025-04-20",
+      "last_marginal_date": "2025-04-19",
+      "typical_interval_days": 92.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.644,
+        "share_with_neutral": 0.254
+      },
+      "recent_marginals": [
+        {
+          "date": "2019-09-11",
+          "date_precision": "day",
+          "sample_size": 813,
+          "positive": 46.0,
+          "neutral": 21.0,
+          "negative": 22.0,
+          "source": "http://www.cifra.com.uy/index.php/2019/09/24/la-gestion-presidencial-y-la-simpatia-hacia-el-presidente/"
+        },
+        {
+          "date": "2020-07-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 64.0,
+          "neutral": 12.0,
+          "negative": 24.0,
+          "source": "https://www.teledoce.com/telemundo/nacionales/el-41-de-los-uruguayos-aprueba-desempeno-de-orsi-como-presidente-segun-cifra/"
+        },
+        {
+          "date": "2025-03-30",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 63.0,
+          "neutral": 13.0,
+          "negative": 24.0,
+          "source": "https://www.teledoce.com/telemundo/nacionales/el-37-de-la-poblacion-aprueba-la-gestion-de-orsi-y-el-15-no-segun-encuesta-de-cifra/"
+        },
+        {
+          "date": "2025-04-19",
+          "date_precision": "day",
+          "sample_size": 1115,
+          "positive": 64.0,
+          "neutral": 16.0,
+          "negative": 20.0,
+          "source": "https://www.teledoce.com/telemundo/nacionales/el-41-de-los-uruguayos-aprueba-desempeno-de-orsi-como-presidente-segun-cifra/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.teledoce.com/telemundo/nacionales/el-41-de-los-uruguayos-aprueba-desempeno-de-orsi-como-presidente-segun-cifra/",
+        "https://www.teledoce.com/telemundo/nacionales/el-37-de-la-poblacion-aprueba-la-gestion-de-orsi-y-el-15-no-segun-encuesta-de-cifra/",
+        "http://www.cifra.com.uy/index.php/2019/09/24/la-gestion-presidencial-y-la-simpatia-hacia-el-presidente/",
+        "http://www.cifra.com.uy/index.php/2019/05/28/la-gestion-presidencial-y-la-economia/",
+        "http://www.cifra.com.uy/index.php/2019/03/13/el-presidente-vazquez-al-comienzo-de-su-ultimo-ano-de-gestion/"
+      ],
+      "known_source_domains": [
+        "cienciassociales.edu.uy",
+        "cifra.com.uy",
+        "teledoce.com",
+        "espectador.com",
+        "subrayado.com.uy"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "EQUIPOSMORI",
+      "pollster": "Equipos Consultores- MORI Uruguay",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "¿Ud. aprueba o desaprueba la forma en que Tabaré Vázquez está desempeñándose como Presidente? Aprueba, Ni aprueba ni desaprueba, Deaprueba",
+      "method": "face-to-face others telephone. And cell phones too. Since 2016 mix too",
+      "search_from": "2025-12-09",
+      "last_marginal_date": "2025-12-08",
+      "typical_interval_days": 56.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.996,
+        "share_with_neutral": 0.874
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-12",
+          "date_precision": "day",
+          "sample_size": 1174,
+          "positive": 54.0,
+          "neutral": 16.0,
+          "negative": 29.0,
+          "source": "https://equipos.com.uy/noticias/Evaluacion-de-Lacalle-Pou-en-noviembre-54-Aprueba,-29-Desaprueba/304"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 41.0,
+          "neutral": 32.0,
+          "negative": 14.0,
+          "source": "https://equipos.com.uy/noticias/Evaluacion-del-desempeno-de-orsi-41-aprueba,-14-desaprueba/343?fbclid=IwY2xjawLfnThleHRuA2FlbQIxMABicmlkETFEZHdCOEk3WndNU2g2VzU4AR4toIQUqQYPR38wo88ylbmp1DikXsIs_-Upq7QUiW1Oxh0WhcnVQrIsczWZCg_aem__--gVUHruIQYFddKlRs12g"
+        },
+        {
+          "date": "2025-07-02",
+          "date_precision": "day",
+          "sample_size": 1106,
+          "positive": 44.0,
+          "neutral": 30.0,
+          "negative": 21.0,
+          "source": "https://equipos.com.uy/noticias/Evaluacion-de-yamandu-orsi-en-junio--44-aprueba,-21-desaprueba/380"
+        },
+        {
+          "date": "2025-12-08",
+          "date_precision": "day",
+          "sample_size": 1109,
+          "positive": 36.0,
+          "neutral": 25.0,
+          "negative": 36.0,
+          "source": "https://equipos.com.uy/noticias/Evaluacion-del-presidente-Orsi-36-aprueba,-36-desaprueba/458"
+        }
+      ],
+      "known_source_urls": [
+        "https://equipos.com.uy/noticias/Evaluacion-del-presidente-Orsi-36-aprueba,-36-desaprueba/458",
+        "https://equipos.com.uy/noticias/Evaluacion-de-yamandu-orsi-en-junio--44-aprueba,-21-desaprueba/380",
+        "https://equipos.com.uy/noticias/Evaluacion-del-desempeno-de-orsi-41-aprueba,-14-desaprueba/343?fbclid=IwY2xjawLfnThleHRuA2FlbQIxMABicmlkETFEZHdCOEk3WndNU2g2VzU4AR4toIQUqQYPR38wo88ylbmp1DikXsIs_-Upq7QUiW1Oxh0WhcnVQrIsczWZCg_aem__--gVUHruIQYFddKlRs12g",
+        "https://equipos.com.uy/noticias/Evaluacion-de-Lacalle-Pou-en-noviembre-54-Aprueba,-29-Desaprueba/304",
+        "https://equipos.com.uy/noticias/Evaluacion-de-Lacalle-Pou-en-Octubre-50-aprueba,-31-desaprueba/291"
+      ],
+      "known_source_domains": [
+        "equipos.com.uy"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "FACTUM",
+      "pollster": "FACTUM",
+      "office": "executive",
+      "question_type": "Actuación",
+      "question_wording": "¿Usted aprueba o desaprueba la actuación de NOMBRE APELLIDO como presidente de la República?”",
+      "method": "face-to-face since 2016 mix face and phones",
+      "search_from": "2025-10-13",
+      "last_marginal_date": "2025-10-12",
+      "typical_interval_days": 86.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.986,
+        "share_with_neutral": 0.725
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-09-06",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 50.0,
+          "neutral": 20.0,
+          "negative": 30.0,
+          "source": "https://portal.factum.uy/analisis/2023/ana230926.php"
+        },
+        {
+          "date": "2025-06-11",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 46.0,
+          "neutral": 31.0,
+          "negative": 22.0,
+          "source": "https://portal.factum.uy/analisis/2025/ana250625.php"
+        },
+        {
+          "date": "2025-08-04",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 44.0,
+          "neutral": 33.0,
+          "negative": 22.0,
+          "source": "https://portal.factum.uy/analisis/2025/ana250902.php"
+        },
+        {
+          "date": "2025-10-12",
+          "date_precision": "day",
+          "sample_size": 900,
+          "positive": 39.0,
+          "neutral": 28.0,
+          "negative": 33.0,
+          "source": "https://portal.factum.uy/analisis/2025/ana251022.php"
+        }
+      ],
+      "known_source_urls": [
+        "https://portal.factum.uy/analisis/2025/ana251022.php",
+        "https://portal.factum.uy/analisis/2025/ana250902.php",
+        "https://portal.factum.uy/analisis/2025/ana250625.php",
+        "https://portal.factum.uy/analisis/2023/ana230926.php",
+        "https://portal.factum.uy/analisis/2021/ana210715.php"
+      ],
+      "known_source_domains": [
+        "cienciassociales.edu.uy",
+        "factum.uy",
+        "portal.factum.uy",
+        "factum.edu.uy",
+        "lr21.com.uy"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "NOMADE",
+      "pollster": "Nómade (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Cómo evaluás la gestión de ... como Presidente de la República?",
+      "method": null,
+      "search_from": "2025-07-20",
+      "last_marginal_date": "2025-07-19",
+      "typical_interval_days": 85.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.933,
+        "share_with_neutral": 0.933
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-02",
+          "date_precision": "day",
+          "sample_size": 1730,
+          "positive": 37.7,
+          "neutral": 15.0,
+          "negative": 45.1,
+          "source": "https://www.nomadeconsultora.uy/post/cae-la-aprobaci%C3%B3n-de-la-gesti%C3%B3n-de-lacalle-pou"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.1,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-05-09",
+          "date_precision": "day",
+          "sample_size": 869,
+          "positive": 31.8,
+          "neutral": 36.7,
+          "negative": 22.8,
+          "source": "https://www.nomadeconsultora.uy/post/a-casi-100-d%C3%ADas-de-gobierno-31-8-de-la-poblaci%C3%B3n-aprueba-la-gesti%C3%B3n-del-presidente"
+        },
+        {
+          "date": "2025-07-19",
+          "date_precision": "day",
+          "sample_size": 863,
+          "positive": 34.8,
+          "neutral": 28.2,
+          "negative": 29.8,
+          "source": "https://www.m24.com.uy/la-participacion-internacional-de-orsi-es-ampliamente-reconocida-y-muy-bien-evaluada-segun-encuesta/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.m24.com.uy/la-participacion-internacional-de-orsi-es-ampliamente-reconocida-y-muy-bien-evaluada-segun-encuesta/",
+        "https://www.nomadeconsultora.uy/post/a-casi-100-d%C3%ADas-de-gobierno-31-8-de-la-poblaci%C3%B3n-aprueba-la-gesti%C3%B3n-del-presidente",
+        "https://www.nomadeconsultora.uy/post/cae-la-aprobaci%C3%B3n-de-la-gesti%C3%B3n-de-lacalle-pou",
+        "https://www.nomadeconsultora.uy/post/se-fortalece-la-imagen-del-presidente-y-crece-la-evaluaci%C3%B3n-positiva-de-su-gabinete",
+        "https://www.nomadeconsultora.uy/post/en-el-%C3%BAltimo-a%C3%B1o-del-gobierno-de-coalici%C3%B3n-multicolor-se-fortalece-la-imagen-del-presidente?postId=65c13bf8-8c7a-43ea-a4b3-6de14a083b33"
+      ],
+      "known_source_domains": [
+        "nomadeconsultora.uy",
+        "montevideo.com.uy",
+        "elobservador.com.uy",
+        "m24.com.uy"
+      ]
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "OPCION",
+      "pollster": "Opción Consultores (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Cómo evalúa usted la gestión del gobierno nacional encabezado por [NOMBRE]? Muy buena, buena v. ni buena ni mala v. mala, muy mala",
+      "method": "cell phones",
+      "search_from": "2025-11-16",
+      "last_marginal_date": "2025-11-15",
+      "typical_interval_days": 95.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.978,
+        "share_with_neutral": 0.978
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-24",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.0,
+          "neutral": 25.0,
+          "negative": 25.0,
+          "source": "https://www.opcion.com.uy/opinion-publica/evaluacion-de-gestion-de-gobierno-agosto-2024/"
+        },
+        {
+          "date": "2024-10-23",
+          "date_precision": "day",
+          "sample_size": 1218,
+          "positive": 50.0,
+          "neutral": 26.0,
+          "negative": 24.0,
+          "source": "https://www.opcion.com.uy/opinion-publica/evaluacion-de-gestion-de-gobierno-febrero-2025/"
+        },
+        {
+          "date": "2025-02-24",
+          "date_precision": "day",
+          "sample_size": 600,
+          "positive": 54.0,
+          "neutral": 23.0,
+          "negative": 21.0,
+          "source": "https://www.opcion.com.uy/opinion-publica/evaluacion-de-gestion-de-gobierno-febrero-2025/"
+        },
+        {
+          "date": "2025-11-15",
+          "date_precision": "day",
+          "sample_size": 816,
+          "positive": 50.0,
+          "neutral": 27.0,
+          "negative": 15.0,
+          "source": "https://www.opcion.com.uy/opinion-publica/popularidad-presidencial-setiembre-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.opcion.com.uy/opinion-publica/popularidad-presidencial-setiembre-2025/",
+        "https://www.opcion.com.uy/opinion-publica/evaluacion-de-gestion-de-gobierno-febrero-2025/",
+        "https://www.opcion.com.uy/opinion-publica/evaluacion-de-gestion-de-gobierno-agosto-2024/",
+        "https://www.opcion.com.uy/opinion-publica/aprobacion-de-gobierno-mayo-2024/",
+        "https://www.opcion.com.uy/opinion-publica/aprobacion-de-gobierno-febrero-2024/"
+      ],
+      "known_source_domains": [
+        "opcion.com.uy",
+        "cienciassociales.edu.uy",
+        "scribd.com",
+        "compolitica.com",
+        "elpais.com.uy"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Uruguay",
+      "series": "CIMAAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "CIMADESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2009-03-15",
+      "why_not_requested": "dormant: last marginal 2009-03-15"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2020-02-18",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "EQUIPOSMORIMONTEVIDEO",
+      "pollster": "Equipos Mori Uruguay (Montevideo)",
+      "last_marginal_date": "2011-05-25",
+      "why_not_requested": "dormant: last marginal 2011-05-25"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "GALLUPWORLD_LDR",
+      "last_marginal_date": "2025-09-10",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-09-10",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "GRUPORADAR",
+      "pollster": "GRUPORADAR",
+      "last_marginal_date": "2006-10-28",
+      "why_not_requested": "dormant: last marginal 2006-10-28"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "INTERCONSULT",
+      "pollster": "Interconsult Consultores",
+      "last_marginal_date": "2013-08-15",
+      "why_not_requested": "dormant: last marginal 2013-08-15"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2023-06-28",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Uruguay",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2023-03-28",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    }
+  ]
+}

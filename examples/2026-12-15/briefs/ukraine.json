@@ -1,0 +1,555 @@
+{
+  "brief_version": 1,
+  "country": "Ukraine",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Ukraine_Gov": "The national government / cabinet",
+    "Ukraine_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "RAZUMGOVTRUST",
+      "pollster": "Razumkov Centre (Govt. Trust)",
+      "office": "government",
+      "question_type": "Trust",
+      "question_wording": "Now I will name individual social institutions. To what extent do you trust them?",
+      "method": "face-to-face",
+      "search_from": "2025-03-07",
+      "last_marginal_date": "2025-03-06",
+      "typical_interval_days": 78.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-03-27",
+          "date_precision": "day",
+          "sample_size": 2020,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 65.5,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/chy-potribna-militaryzatsiia-ukrainskogo-suspilstva-stavlennia-gromadian-berezen-2024r"
+        },
+        {
+          "date": "2024-06-12",
+          "date_precision": "day",
+          "sample_size": 2016,
+          "positive": 21.6,
+          "neutral": null,
+          "negative": 72.8,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-vira-v-peremogu-cherven-2024r"
+        },
+        {
+          "date": "2024-09-26",
+          "date_precision": "day",
+          "sample_size": 2016,
+          "positive": 20.5,
+          "neutral": null,
+          "negative": 72.5,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-ta-diialnosti-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-vira-v-peremogu-veresen-2024r"
+        },
+        {
+          "date": "2025-03-06",
+          "date_precision": "day",
+          "sample_size": 2022,
+          "positive": 22.5,
+          "neutral": null,
+          "negative": 70.7,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-pid-chas-viiny-vira-v-peremogu-liutyiberezen-2025r"
+        }
+      ],
+      "known_source_urls": [
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-pid-chas-viiny-vira-v-peremogu-liutyiberezen-2025r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-ta-diialnosti-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-vira-v-peremogu-veresen-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-vira-v-peremogu-cherven-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/chy-potribna-militaryzatsiia-ukrainskogo-suspilstva-stavlennia-gromadian-berezen-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-gromadianamy-sytuatsii-v-kraini-ta-dii-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-sichen-2024r"
+      ],
+      "known_source_domains": [
+        "razumkov.org.ua"
+      ]
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "IBIF",
+      "pollster": "IBIF UKRAINE: Studying Identity & Political Behaviour in Ukraine",
+      "office": "president",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the actions of the following politicians: Volodymyr Zelensky as President?",
+      "method": "face-to-face",
+      "search_from": "2025-01-08",
+      "last_marginal_date": "2025-01-07",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-07",
+          "date_precision": "day",
+          "sample_size": 1600,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://ibifukraine.com/2025/02/19/ibif-project-survey-report-19-february-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://ibifukraine.com/2025/02/19/ibif-project-survey-report-19-february-2025/"
+      ],
+      "known_source_domains": [
+        "ibifukraine.com"
+      ]
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "IPSOS",
+      "pollster": "IPSOS (President)",
+      "office": "president",
+      "question_type": "Approval",
+      "question_wording": "How strongly do you approve or disapprove of the way President Volodymyr Zelensky is doing his job as President?",
+      "method": "Telephone",
+      "search_from": "2025-03-11",
+      "last_marginal_date": "2025-03-10",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-10",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 72.0,
+          "neutral": null,
+          "negative": 23.0,
+          "source": "https://www.economist.com/europe/2025/03/12/is-zelensky-a-disliked-dictator-or-a-popular-hero"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.economist.com/europe/2025/03/12/is-zelensky-a-disliked-dictator-or-a-popular-hero"
+      ],
+      "known_source_domains": [
+        "economist.com"
+      ]
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "KIISTRUST",
+      "pollster": "Kyiv International Institute of Sociology (Trust)",
+      "office": "president",
+      "question_type": "Trust",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-06-04",
+      "last_marginal_date": "2025-06-03",
+      "typical_interval_days": 69.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.25
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-09",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": 37.0,
+          "source": "https://www.kiis.com.ua/?lang=eng&cat=reports&id=1496&page=1"
+        },
+        {
+          "date": "2025-03-04",
+          "date_precision": "day",
+          "sample_size": 1029,
+          "positive": 67.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "https://kiis.com.ua/?lang=eng&cat=reports&id=1502&page=2"
+        },
+        {
+          "date": "2025-05-12",
+          "date_precision": "day",
+          "sample_size": 1010,
+          "positive": 74.0,
+          "neutral": null,
+          "negative": 22.0,
+          "source": "https://www.kiis.com.ua/?lang=ukr&cat=reports&id=1529&page=1"
+        },
+        {
+          "date": "2025-06-03",
+          "date_precision": "day",
+          "sample_size": 1011,
+          "positive": 65.0,
+          "neutral": null,
+          "negative": 30.0,
+          "source": "https://www.kiis.com.ua/?lang=ukr&cat=reports&id=1537&page=1&t=1"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.kiis.com.ua/?lang=ukr&cat=reports&id=1537&page=1&t=1",
+        "https://www.kiis.com.ua/?lang=ukr&cat=reports&id=1529&page=1",
+        "https://kiis.com.ua/?lang=eng&cat=reports&id=1502&page=2",
+        "https://www.kiis.com.ua/?lang=eng&cat=reports&id=1496&page=1",
+        "https://kiis.com.ua/?lang=ukr&cat=reports&id=1466&page=1"
+      ],
+      "known_source_domains": [
+        "kiis.com.ua"
+      ]
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RATINGSGROUP",
+      "pollster": "Rating Sociological Group (Trust)",
+      "office": "president",
+      "question_type": "Trust",
+      "question_wording": null,
+      "method": "Telephone",
+      "search_from": "2025-07-06",
+      "last_marginal_date": "2025-07-05",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 69.0,
+          "neutral": null,
+          "negative": 28.0,
+          "source": "https://ratinggroup.ua/files/ratinggroup/reg_files/rg_ukraine_monitoring_press_072025.pdf"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 70.0,
+          "neutral": null,
+          "negative": 28.0,
+          "source": "https://ratinggroup.ua/files/ratinggroup/reg_files/rg_ukraine_monitoring_press_072025.pdf"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": 28.0,
+          "source": "https://ratinggroup.ua/files/ratinggroup/reg_files/rg_ukraine_monitoring_press_072025.pdf"
+        },
+        {
+          "date": "2025-07-05",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 67.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "https://ratinggroup.ua/files/ratinggroup/reg_files/rg_ukraine_monitoring_press_072025.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://ratinggroup.ua/files/ratinggroup/reg_files/rg_ukraine_monitoring_press_072025.pdf",
+        "https://ratinggroup.ua/files/ratinggroup/reg_files/rg_ukraine_monitoring_leaders_cati_022025.pdf",
+        "https://ratinggroup.ua/en/research/ukraine/obschenacionalnyy_opros_ukraina_v_usloviyah_voyny_1_marta_2022.html",
+        "https://ratinggroup.ua/files/ratinggroup/reg_files/rg_ukraine_2000_022022_war_press.pdf",
+        "https://twitter.com/EuropeElects/status/1498423140854210561"
+      ],
+      "known_source_domains": [
+        "ratinggroup.ua",
+        "twitter.com"
+      ]
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RAZUMPRSUP",
+      "pollster": "Razumkov Centre (Support, 2000-2021)",
+      "office": "president",
+      "question_type": "Support",
+      "question_wording": "Як Ви оцінюєте наявні результати діяльності Володимира Зеленського на посаді Президента України? (динаміка, 2000-2021)",
+      "method": "face-to-face",
+      "search_from": "2025-05-05",
+      "last_marginal_date": "2025-05-04",
+      "typical_interval_days": 98.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-12",
+          "date_precision": "day",
+          "sample_size": 2016,
+          "positive": 49.6,
+          "neutral": 7.7,
+          "negative": 42.7,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-vira-v-peremogu-cherven-2024r"
+        },
+        {
+          "date": "2024-09-26",
+          "date_precision": "day",
+          "sample_size": 2016,
+          "positive": 48.5,
+          "neutral": 7.1,
+          "negative": 44.5,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-ta-diialnosti-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-vira-v-peremogu-veresen-2024r"
+        },
+        {
+          "date": "2025-03-06",
+          "date_precision": "day",
+          "sample_size": 2018,
+          "positive": 57.5,
+          "neutral": 7.5,
+          "negative": 35.1,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-pid-chas-viiny-vira-v-peremogu-liutyiberezen-2025r"
+        },
+        {
+          "date": "2025-05-04",
+          "date_precision": "day",
+          "sample_size": 2021,
+          "positive": 59.8,
+          "neutral": 7.1,
+          "negative": 33.1,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/chervoni-linii-ukrainy-gromadska-dumka-i-natsionalni-perekonannia-kviten-traven-2025r"
+        }
+      ],
+      "known_source_urls": [
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/chervoni-linii-ukrainy-gromadska-dumka-i-natsionalni-perekonannia-kviten-traven-2025r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-pid-chas-viiny-vira-v-peremogu-liutyiberezen-2025r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-ta-diialnosti-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-vira-v-peremogu-veresen-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-vira-v-peremogu-cherven-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-gromadianamy-sytuatsii-v-kraini-ta-dii-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-sichen-2024r"
+      ],
+      "known_source_domains": [
+        "old.razumkov.org.ua",
+        "razumkov.org.ua"
+      ]
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RAZUMPRTRUST",
+      "pollster": "Razumkov Centre (Trust Pres.)",
+      "office": "president",
+      "question_type": "Trust",
+      "question_wording": "Now I will name individual social institutions. To what extent do you trust them?",
+      "method": "face-to-face",
+      "search_from": "2025-05-05",
+      "last_marginal_date": "2025-05-04",
+      "typical_interval_days": 77.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-12",
+          "date_precision": "day",
+          "sample_size": 2016,
+          "positive": 49.6,
+          "neutral": null,
+          "negative": 42.7,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-vira-v-peremogu-cherven-2024r"
+        },
+        {
+          "date": "2024-09-26",
+          "date_precision": "day",
+          "sample_size": 2016,
+          "positive": 48.5,
+          "neutral": null,
+          "negative": 44.5,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-ta-diialnosti-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-vira-v-peremogu-veresen-2024r"
+        },
+        {
+          "date": "2025-03-06",
+          "date_precision": "day",
+          "sample_size": 2022,
+          "positive": 57.5,
+          "neutral": null,
+          "negative": 35.1,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-pid-chas-viiny-vira-v-peremogu-liutyiberezen-2025r"
+        },
+        {
+          "date": "2025-05-04",
+          "date_precision": "day",
+          "sample_size": 2021,
+          "positive": 59.8,
+          "neutral": null,
+          "negative": 33.1,
+          "source": "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-vira-v-peremogu-cherven-2024r"
+        }
+      ],
+      "known_source_urls": [
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-vira-v-peremogu-cherven-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-stavlennia-do-vyboriv-pid-chas-viiny-vira-v-peremogu-liutyiberezen-2025r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-sytuatsii-v-kraini-ta-diialnosti-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-vira-v-peremogu-veresen-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/chy-potribna-militaryzatsiia-ukrainskogo-suspilstva-stavlennia-gromadian-berezen-2024r",
+        "https://razumkov.org.ua/napriamky/sotsiologichni-doslidzhennia/otsinka-gromadianamy-sytuatsii-v-kraini-ta-dii-vlady-dovira-do-sotsialnykh-instytutiv-politykiv-posadovtsiv-ta-gromadskykh-diiachiv-sichen-2024r"
+      ],
+      "known_source_domains": [
+        "razumkov.org.ua"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "GALLUPAPP",
+      "pollster": "Gallup",
+      "last_marginal_date": "2015-06-15",
+      "why_not_requested": "dormant: last marginal 2015-06-15"
+    },
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-14",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-14",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "IRI",
+      "pollster": "IRI",
+      "last_marginal_date": "2024-09-01",
+      "why_not_requested": "dormant: last marginal 2024-09-01"
+    },
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "NDIPERF",
+      "pollster": "National Democratic Institute (Government, 2020)",
+      "last_marginal_date": "2021-08-03",
+      "why_not_requested": "dormant: last marginal 2021-08-03"
+    },
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "NDITRUST",
+      "pollster": "National Democratic Institute Trust",
+      "last_marginal_date": "2021-08-03",
+      "why_not_requested": "dormant: last marginal 2021-08-03"
+    },
+    {
+      "country_key": "Ukraine_PM",
+      "series": "INFOSAPTRUST",
+      "pollster": "INFOSAPTRUST",
+      "last_marginal_date": "2022-03-28",
+      "why_not_requested": "dormant: last marginal 2022-03-28"
+    },
+    {
+      "country_key": "Ukraine_PM",
+      "series": "IRIPM",
+      "pollster": "GfK Ukraine (Prime-minister, 2014-2018)",
+      "last_marginal_date": "2024-02-21",
+      "why_not_requested": "dormant: last marginal 2024-02-21"
+    },
+    {
+      "country_key": "Ukraine_PM",
+      "series": "NDIAFFECT",
+      "pollster": "National Democratic Institute Affect",
+      "last_marginal_date": "2019-08-08",
+      "why_not_requested": "dormant: last marginal 2019-08-08"
+    },
+    {
+      "country_key": "Ukraine_PM",
+      "series": "NDITRUST",
+      "pollster": "National Democratic Institute Trust",
+      "last_marginal_date": "2021-08-03",
+      "why_not_requested": "dormant: last marginal 2021-08-03"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "IRIPR",
+      "pollster": "IRI-GfK Ukraine (President, 2014-2018)",
+      "last_marginal_date": "2024-10-01",
+      "why_not_requested": "dormant: last marginal 2024-10-01"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "KIISAFF",
+      "pollster": "Kyiv International Institute of Sociology (Affect)",
+      "last_marginal_date": "2019-10-11",
+      "why_not_requested": "dormant: last marginal 2019-10-11"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "KIISAPP",
+      "pollster": "Kyiv International Institute of Sociology (Approve)",
+      "last_marginal_date": "2021-10-29",
+      "why_not_requested": "dormant: last marginal 2021-10-29"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "MOBILISE",
+      "pollster": "MOBILISE",
+      "last_marginal_date": "2024-01-06",
+      "why_not_requested": "dormant: last marginal 2024-01-06"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "NDIAFFECT",
+      "pollster": "National Democratic Institute Affect",
+      "last_marginal_date": "2019-08-08",
+      "why_not_requested": "dormant: last marginal 2019-08-08"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "NDIPERF",
+      "pollster": "National Democratic Institute Peformance",
+      "last_marginal_date": "2021-08-03",
+      "why_not_requested": "dormant: last marginal 2021-08-03"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "NDITRUST",
+      "pollster": "National Democratic Institute Trust",
+      "last_marginal_date": "2021-08-03",
+      "why_not_requested": "dormant: last marginal 2021-08-03"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "ORBFAV",
+      "pollster": "Opinion Research Business",
+      "last_marginal_date": "2022-04-23",
+      "why_not_requested": "dormant: last marginal 2022-04-23"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RAZUMGOVTRUST",
+      "pollster": "RAZUMGOVTRUST",
+      "last_marginal_date": "2019-03-26",
+      "why_not_requested": "dormant: last marginal 2019-03-26"
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RAZUMZELTRUST",
+      "pollster": "Razumkov Centre (Trust Zelenskyy)",
+      "last_marginal_date": "2024-06-12",
+      "why_not_requested": "dormant: last marginal 2024-06-12"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "brief_version": 1,
+  "country": "North Macedonia",
+  "as_of": "2026-12-15",
+  "offices": {
+    "North Macedonia_Gov": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "North Macedonia_Gov",
+      "series": "IRI-Performance",
+      "pollster": "International Republican Institute",
+      "office": "government",
+      "question_type": "Approval",
+      "question_wording": "How would you rate the performance of the national government?",
+      "method": null,
+      "search_from": "2025-06-20",
+      "last_marginal_date": "2025-06-19",
+      "typical_interval_days": 472.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-03-04",
+          "date_precision": "day",
+          "sample_size": 1220,
+          "positive": 28.0,
+          "neutral": null,
+          "negative": 66.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-19",
+          "date_precision": "day",
+          "sample_size": 1221,
+          "positive": 58.0,
+          "neutral": null,
+          "negative": 36.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "North Macedonia_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-05",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "North Macedonia_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-05",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "North Macedonia_Gov",
+      "series": "IRI_Trust",
+      "pollster": "International Republican Institute Trust",
+      "last_marginal_date": "2023-05-04",
+      "why_not_requested": "dormant: last marginal 2023-05-04"
+    },
+    {
+      "country_key": "North Macedonia_Gov",
+      "series": "NDI_Sat",
+      "pollster": "National Democratic Institute Satisfaction",
+      "last_marginal_date": "2021-03-15",
+      "why_not_requested": "dormant: last marginal 2021-03-15"
+    },
+    {
+      "country_key": "North Macedonia_Gov",
+      "series": "NDI_Trust",
+      "pollster": "National Democratic Institute Trust",
+      "last_marginal_date": "2021-08-15",
+      "why_not_requested": "dormant: last marginal 2021-08-15"
+    },
+    {
+      "country_key": "North Macedonia_PM",
+      "series": "INSTITUTEFORDEMOCRACY",
+      "pollster": "HOG Institute for democracy survey",
+      "last_marginal_date": "2009-09-03",
+      "why_not_requested": "dormant: last marginal 2009-09-03"
+    },
+    {
+      "country_key": "North Macedonia_PM",
+      "series": "IRI",
+      "pollster": "International Republican Institute Job",
+      "last_marginal_date": "2020-02-10",
+      "why_not_requested": "dormant: last marginal 2020-02-10"
+    },
+    {
+      "country_key": "North Macedonia_PM",
+      "series": "IRI-parliament",
+      "pollster": "International Republican Institute",
+      "last_marginal_date": "2023-05-04",
+      "why_not_requested": "dormant: last marginal 2023-05-04"
+    },
+    {
+      "country_key": "North Macedonia_PM",
+      "series": "IRI_Fav",
+      "pollster": "International Republican Institute Favorability",
+      "last_marginal_date": "2021-04-06",
+      "why_not_requested": "dormant: last marginal 2021-04-06"
+    },
+    {
+      "country_key": "North Macedonia_PM",
+      "series": "IRI_Trust",
+      "pollster": "IRI_Trust",
+      "last_marginal_date": "2022-02-18",
+      "why_not_requested": "dormant: last marginal 2022-02-18"
+    },
+    {
+      "country_key": "North Macedonia_PM",
+      "series": "NDI_App",
+      "pollster": "National Democratic Institute Job Approval",
+      "last_marginal_date": "2020-03-05",
+      "why_not_requested": "dormant: last marginal 2020-03-05"
+    },
+    {
+      "country_key": "North Macedonia_PM",
+      "series": "NDI_Sat",
+      "pollster": "National Democratic Institute Satisfaction",
+      "last_marginal_date": "2021-03-15",
+      "why_not_requested": "dormant: last marginal 2021-03-15"
+    },
+    {
+      "country_key": "North Macedonia_Pres",
+      "series": "IRI_Fav",
+      "pollster": "International Republican Institute Favorability",
+      "last_marginal_date": "2021-04-06",
+      "why_not_requested": "dormant: last marginal 2021-04-06"
+    },
+    {
+      "country_key": "North Macedonia_Pres",
+      "series": "IRI_Trust",
+      "pollster": "International Republican Institute Trust",
+      "last_marginal_date": "2022-02-18",
+      "why_not_requested": "dormant: last marginal 2022-02-18"
+    },
+    {
+      "country_key": "North Macedonia_Pres",
+      "series": "NDI_Sat",
+      "pollster": "National Democratic Institute Satisfaction",
+      "last_marginal_date": "2021-03-15",
+      "why_not_requested": "dormant: last marginal 2021-03-15"
+    },
+    {
+      "country_key": "North Macedonia_Pres",
+      "series": "NDI_Trust",
+      "pollster": "National Democratic Institute Trust",
+      "last_marginal_date": "2021-08-15",
+      "why_not_requested": "dormant: last marginal 2021-08-15"
+    }
+  ]
+}

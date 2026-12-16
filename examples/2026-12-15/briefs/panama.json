@@ -1,0 +1,287 @@
+{
+  "brief_version": 1,
+  "country": "Panama",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Panama": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Panama",
+      "series": "CIDGALLUP",
+      "pollster": "CID-Gallup (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "¿Diría que ha desempeñado sus labores muy bien, algo bien, ni bien ni mal, algo mal o muy mal?",
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": 115.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.841,
+        "share_with_neutral": 0.727
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 12.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 76.0,
+          "neutral": 16.0,
+          "negative": 8.0,
+          "source": "https://www.facebook.com/CIDGallup/posts/evaluaci%C3%B3n-presidencial-en-panam%C3%A1-1990-2024-gallup-de-panam%C3%A1seg%C3%BAn-la-%C3%BAltima-encu/1061241946033812/"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": null,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.facebook.com/CIDGallup/posts/evaluaci%C3%B3n-presidencial-en-panam%C3%A1-1990-2024-gallup-de-panam%C3%A1seg%C3%BAn-la-%C3%BAltima-encu/1061241946033812/",
+        "https://twitter.com/cidgallup/status/1671191591552266247/photo/1",
+        "https://www.panamaamerica.com.pa/politica/72-de-los-panamenos-desaprueban-gestion-de-laurentino-cortizo-1221173",
+        "https://www.panamaamerica.com.pa/politica/el-67-desaprueba-gestion-de-cortizo-18-puntos-mas-que-en-marzo-pasado-1197000",
+        "https://www.panamaamerica.com.pa/politica/se-desploma-la-evaluacion-del-gobierno-de-laurentino-cortizo-1190756"
+      ],
+      "known_source_domains": [
+        "panamaamerica.com.pa",
+        "metrolibre.com",
+        "cidgallup.com",
+        "facebook.com",
+        "centralamericadata.com"
+      ]
+    },
+    {
+      "country_key": "Panama",
+      "series": "PRODIGIOUS",
+      "pollster": "Prodigious Consulting",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": 92.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.5,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 84.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.laestrella.com.pa/panama/politica/el-739-de-los-panamenos-desaprueba-la-gestion-del-gobierno-nacional-EE14108840"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": 1521,
+          "positive": 57.2,
+          "neutral": null,
+          "negative": 38.5,
+          "source": "https://www.laestrella.com.pa/panama/politica/el-739-de-los-panamenos-desaprueba-la-gestion-del-gobierno-nacional-EE14108840"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.laestrella.com.pa/panama/politica/el-739-de-los-panamenos-desaprueba-la-gestion-del-gobierno-nacional-EE14108840"
+      ],
+      "known_source_domains": [
+        "laestrella.com.pa"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Panama",
+      "series": "BORGEYASOCFAV",
+      "pollster": "Borge y Asociados (Opinión)",
+      "last_marginal_date": "2013-01-16",
+      "why_not_requested": "dormant: last marginal 2013-01-16"
+    },
+    {
+      "country_key": "Panama",
+      "series": "BORGEYASOCGES",
+      "pollster": "Borge y Asociados (Gestión)",
+      "last_marginal_date": "2020-06-20",
+      "why_not_requested": "dormant: last marginal 2020-06-20"
+    },
+    {
+      "country_key": "Panama",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CID-Gallup (Gestión)",
+      "last_marginal_date": "2024-05-15",
+      "why_not_requested": "dormant: last marginal 2024-05-15"
+    },
+    {
+      "country_key": "Panama",
+      "series": "CIDGALLUPFAV",
+      "pollster": "CID-Gallup (Opinión)",
+      "last_marginal_date": "2022-04-15",
+      "why_not_requested": "dormant: last marginal 2022-04-15"
+    },
+    {
+      "country_key": "Panama",
+      "series": "CIMAPSMS2DESM",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Panama",
+      "series": "CIMAPSMSIGMA2",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-05-13",
+      "why_not_requested": "dormant: last marginal 2011-05-13"
+    },
+    {
+      "country_key": "Panama",
+      "series": "DATEXCOIMG",
+      "pollster": "Datexco (Imagen)",
+      "last_marginal_date": "2013-09-25",
+      "why_not_requested": "dormant: last marginal 2013-09-25"
+    },
+    {
+      "country_key": "Panama",
+      "series": "DICHTERNEIRAGES",
+      "pollster": "Dichter & Neira (Gestión)",
+      "last_marginal_date": "2017-11-19",
+      "why_not_requested": "dormant: last marginal 2017-11-19"
+    },
+    {
+      "country_key": "Panama",
+      "series": "DICHTERNEIRALAB",
+      "pollster": "Dichter & Neira (Labor)",
+      "last_marginal_date": "2016-08-21",
+      "why_not_requested": "dormant: last marginal 2016-08-21"
+    },
+    {
+      "country_key": "Panama",
+      "series": "GALLUPPANAMA",
+      "pollster": "Gallup Panama (Gestión)",
+      "last_marginal_date": "2024-04-18",
+      "why_not_requested": "dormant: last marginal 2024-04-18"
+    },
+    {
+      "country_key": "Panama",
+      "series": "GALLUPPANAMAFAV",
+      "pollster": "Gallup Panama (Opinión)",
+      "last_marginal_date": "2022-09-19",
+      "why_not_requested": "dormant: last marginal 2022-09-19"
+    },
+    {
+      "country_key": "Panama",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-03",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Panama",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-03",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Panama",
+      "series": "GISMO",
+      "pollster": "Gismo Services",
+      "last_marginal_date": "2023-04-27",
+      "why_not_requested": "dormant: last marginal 2023-04-27"
+    },
+    {
+      "country_key": "Panama",
+      "series": "IPSOS",
+      "pollster": "IPSOS",
+      "last_marginal_date": "2014-03-22",
+      "why_not_requested": "dormant: last marginal 2014-03-22"
+    },
+    {
+      "country_key": "Panama",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2021-04-18",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Panama",
+      "series": "LAPRENSA",
+      "pollster": "La Prensa/GAD3",
+      "last_marginal_date": "2021-05-10",
+      "why_not_requested": "dormant: last marginal 2021-05-10"
+    },
+    {
+      "country_key": "Panama",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2023-04-13",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Panama",
+      "series": "M&R",
+      "pollster": "M&R Consultores-Panóptico de Opinión Pública (Imagen)",
+      "last_marginal_date": "2022-12-03",
+      "why_not_requested": "dormant: last marginal 2022-12-03"
+    },
+    {
+      "country_key": "Panama",
+      "series": "PSMSIGMA2",
+      "pollster": "PSM-Sigma2 (Gestión)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Panama",
+      "series": "STRATMARK",
+      "pollster": "StratMark (Conducir)",
+      "last_marginal_date": "2018-12-15",
+      "why_not_requested": "dormant: last marginal 2018-12-15"
+    },
+    {
+      "country_key": "Panama",
+      "series": "TRESEARCH",
+      "pollster": "TRESEARCH",
+      "last_marginal_date": "2023-05-15",
+      "why_not_requested": "dormant: last marginal 2023-05-15"
+    },
+    {
+      "country_key": "Panama",
+      "series": "UNIMER",
+      "pollster": "Unimer (Gestión)",
+      "last_marginal_date": "2012-09-23",
+      "why_not_requested": "dormant: last marginal 2012-09-23"
+    }
+  ]
+}

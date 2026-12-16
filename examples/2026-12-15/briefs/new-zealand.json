@@ -1,0 +1,188 @@
+{
+  "brief_version": 1,
+  "country": "New Zealand",
+  "as_of": "2026-12-15",
+  "offices": {
+    "New Zealand": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "New Zealand",
+      "series": "FRESHWATER",
+      "pollster": "The Post - Freshwater Strategy",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-06-16",
+      "last_marginal_date": "2025-06-15",
+      "typical_interval_days": 201.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-26",
+          "date_precision": "day",
+          "sample_size": 1150,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://www.stuff.co.nz/nz-news/360507840/new-poll-delivers-hung-parliament-bad-news-christopher-luxon-preferred-pm"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 1150,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://www.stuff.co.nz/politics/360729230/jacinda-ardern-remains-most-popular-politician-luxon-slumps-new-poll"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.stuff.co.nz/politics/360729230/jacinda-ardern-remains-most-popular-politician-luxon-slumps-new-poll",
+        "https://www.stuff.co.nz/nz-news/360507840/new-poll-delivers-hung-parliament-bad-news-christopher-luxon-preferred-pm"
+      ],
+      "known_source_domains": [
+        "stuff.co.nz"
+      ]
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "KANTAR",
+      "pollster": "1News Kantar Public",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the way Jacinda Ardern is handling her job as Prime Minister?",
+      "method": null,
+      "search_from": "2025-03-30",
+      "last_marginal_date": "2025-03-29",
+      "typical_interval_days": 213.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.5,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-11-30",
+          "date_precision": "day",
+          "sample_size": 1011,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.skynews.com.au/world-news/new-zealand-pm-jacinda-arderns-popularity-as-preferred-prime-minister-drops-as-nationals-surge-ahead-in-polls/news-story/7ed6a78541314b9eba137bfe4a3d17bb"
+        },
+        {
+          "date": "2023-01-29",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 10.0,
+          "source": "https://www.1news.co.nz/2023/01/30/first-poll-results-with-chris-hipkins-as-pm-revealed/"
+        },
+        {
+          "date": "2024-06-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://www.1news.co.nz/2024/06/26/poll-hipkins-outscores-luxon-in-approval-ratings/"
+        },
+        {
+          "date": "2025-03-29",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://www.1news.co.nz/2025/04/08/poll-hipkins-outranks-luxon-in-leaders-approval-ratings/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.1news.co.nz/2025/04/08/poll-hipkins-outranks-luxon-in-leaders-approval-ratings/",
+        "https://www.1news.co.nz/2024/06/26/poll-hipkins-outscores-luxon-in-approval-ratings/",
+        "https://www.1news.co.nz/2023/01/30/first-poll-results-with-chris-hipkins-as-pm-revealed/",
+        "https://www.skynews.com.au/world-news/new-zealand-pm-jacinda-arderns-popularity-as-preferred-prime-minister-drops-as-nationals-surge-ahead-in-polls/news-story/7ed6a78541314b9eba137bfe4a3d17bb",
+        "https://www.1news.co.nz/2022/09/28/poll-approval-ratings-of-jacinda-ardern-christopher-luxon-revealed/"
+      ],
+      "known_source_domains": [
+        "1news.co.nz",
+        "rnz.co.nz",
+        "skynews.com.au"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "New Zealand",
+      "series": "COLMARBRUNTON",
+      "pollster": "Government Performance Approval; series disc. in 2007",
+      "last_marginal_date": "2020-10-14",
+      "why_not_requested": "dormant: last marginal 2020-10-14"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2017-11-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "CURIA",
+      "pollster": "Curia",
+      "last_marginal_date": "2024-09-10",
+      "why_not_requested": "dormant: last marginal 2024-09-10"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-09",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-06-09",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "NEWSHUB-REID",
+      "pollster": "Newshub-Reid",
+      "last_marginal_date": "2023-10-12",
+      "why_not_requested": "dormant: last marginal 2023-10-12"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "NZES",
+      "pollster": "New Zealand Election Study",
+      "last_marginal_date": "2017-10-31",
+      "why_not_requested": "dormant: last marginal 2017-10-31"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "REID",
+      "pollster": "Reid Research",
+      "last_marginal_date": "2018-01-28",
+      "why_not_requested": "dormant: last marginal 2018-01-28"
+    },
+    {
+      "country_key": "New Zealand",
+      "series": "UMR",
+      "pollster": "UMR Research",
+      "last_marginal_date": "2019-11-15",
+      "why_not_requested": "dormant: last marginal 2019-11-15"
+    }
+  ]
+}

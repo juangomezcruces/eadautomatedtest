@@ -1,0 +1,108 @@
+{
+  "brief_version": 1,
+  "country": "Montenegro",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Montenegro_GOV": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "Montenegro_GOV",
+      "series": "IRI-Performance",
+      "pollster": "International Republican Institute",
+      "office": "government",
+      "question_type": "Performance",
+      "question_wording": "How would you rate the performance of the national government?",
+      "method": null,
+      "search_from": "2025-06-25",
+      "last_marginal_date": "2025-06-24",
+      "typical_interval_days": 477.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-03-04",
+          "date_precision": "day",
+          "sample_size": 1036,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 39.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-24",
+          "date_precision": "day",
+          "sample_size": 1020,
+          "positive": 54.0,
+          "neutral": null,
+          "negative": 41.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Montenegro_GOV",
+      "series": "CEDEMSAT",
+      "pollster": "CEDEM političko javno mnjenje Crne Gore",
+      "last_marginal_date": "2018-03-28",
+      "why_not_requested": "dormant: last marginal 2018-03-28"
+    },
+    {
+      "country_key": "Montenegro_GOV",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2016-12-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Montenegro_GOV",
+      "series": "GALLUPBM",
+      "pollster": "Gallup Balkan Monitor Summary of Findings",
+      "last_marginal_date": "2010-07-19",
+      "why_not_requested": "dormant: last marginal 2010-07-19"
+    },
+    {
+      "country_key": "Montenegro_GOV",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Montenegro_GOV",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Montenegro_GOV",
+      "series": "NDI",
+      "pollster": "National Democratic Institute Key Findings",
+      "last_marginal_date": "2008-11-14",
+      "why_not_requested": "dormant: last marginal 2008-11-14"
+    },
+    {
+      "country_key": "Montenegro_PM",
+      "series": "IRI_Trust",
+      "pollster": "IRI_Trust",
+      "last_marginal_date": "2022-02-10",
+      "why_not_requested": "dormant: last marginal 2022-02-10"
+    },
+    {
+      "country_key": "Montenegro_Pres",
+      "series": "IRI_Trust",
+      "pollster": "IRI_Trust",
+      "last_marginal_date": "2022-02-10",
+      "why_not_requested": "dormant: last marginal 2022-02-10"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "brief_version": 1,
+  "country": "Israel",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Israel_government": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "Israel_government",
+      "series": "Direct Polls",
+      "pollster": "Direct Polls",
+      "office": "government",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-20",
+      "last_marginal_date": "2025-10-19",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-03",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 59.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-09-17",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 61.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-09-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-10-19",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "Filber",
+      "pollster": "Filber",
+      "office": "government",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-11-14",
+      "last_marginal_date": "2025-11-13",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-23",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": null,
+          "source": "Channel 14[17]"
+        },
+        {
+          "date": "2025-10-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": null,
+          "source": "Channel 14[12]"
+        },
+        {
+          "date": "2025-11-06",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 65.0,
+          "neutral": null,
+          "negative": null,
+          "source": "Channel 14[9]"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": null,
+          "source": "Channel 14[5]"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "Kantar",
+      "pollster": "Kantar",
+      "office": "government",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-18",
+      "last_marginal_date": "2025-09-17",
+      "typical_interval_days": 42.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-20",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 61.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-06-25",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 56.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-08-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-09-17",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "LAZAR",
+      "pollster": "LAZAR",
+      "office": "government",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-11-13",
+      "last_marginal_date": "2025-11-12",
+      "typical_interval_days": 14.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-02",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-10-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-11-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2026_Israeli_legislative_election#cite_note-14Jan06-125"
+      ],
+      "known_source_domains": [
+        "en.wikipedia.org"
+      ]
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "MAAGARMOCHOT",
+      "pollster": "MAAGARMOCHOT",
+      "office": "government",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-10",
+      "last_marginal_date": "2025-10-09",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-17",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-09-30",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-10-09",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 56.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        },
+        {
+          "date": "2025-10-09",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": null,
+          "source": ""
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Israel",
+      "series": "CORONA",
+      "pollster": "Corona Special Survey - Israel Democracy Institute",
+      "last_marginal_date": "2020-07-09",
+      "why_not_requested": "dormant: last marginal 2020-07-09"
+    },
+    {
+      "country_key": "Israel",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2006-07-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Israel",
+      "series": "CamilFuchs",
+      "pollster": "Camil Fuchs",
+      "last_marginal_date": "2009-01-14",
+      "why_not_requested": "dormant: last marginal 2009-01-14"
+    },
+    {
+      "country_key": "Israel",
+      "series": "DAHAF",
+      "pollster": "Dahaf",
+      "last_marginal_date": "2011-09-28",
+      "why_not_requested": "dormant: last marginal 2011-09-28"
+    },
+    {
+      "country_key": "Israel",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-25",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Israel",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-25",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Israel",
+      "series": "HAARETZ-FUCHS",
+      "pollster": "Dialogue/Haaretz Survey by Camil Fuchs",
+      "last_marginal_date": "2023-04-09",
+      "why_not_requested": "dormant: last marginal 2023-04-09"
+    },
+    {
+      "country_key": "Israel",
+      "series": "Hamanaka2021",
+      "pollster": "Hamanaka2021",
+      "last_marginal_date": "2020-07-12",
+      "why_not_requested": "dormant: last marginal 2020-07-12"
+    },
+    {
+      "country_key": "Israel",
+      "series": "KANTAR",
+      "pollster": "Kantar",
+      "last_marginal_date": "2024-01-07",
+      "why_not_requested": "dormant: last marginal 2024-01-07"
+    },
+    {
+      "country_key": "Israel",
+      "series": "LAZAR",
+      "pollster": "Lazar",
+      "last_marginal_date": "2023-10-12",
+      "why_not_requested": "dormant: last marginal 2023-10-12"
+    },
+    {
+      "country_key": "Israel",
+      "series": "MAAGARMOCHOT",
+      "pollster": "Maagar Mochot",
+      "last_marginal_date": "2023-07-30",
+      "why_not_requested": "dormant: last marginal 2023-07-30"
+    },
+    {
+      "country_key": "Israel",
+      "series": "Midgam",
+      "pollster": "Midgam Manu Geva",
+      "last_marginal_date": "2024-07-21",
+      "why_not_requested": "dormant: last marginal 2024-07-21"
+    },
+    {
+      "country_key": "Israel",
+      "series": "MorningConsult",
+      "pollster": "MorningConsult",
+      "last_marginal_date": "2023-04-04",
+      "why_not_requested": "dormant: last marginal 2023-04-04"
+    },
+    {
+      "country_key": "Israel",
+      "series": "PECHTER",
+      "pollster": "Pechter Middle East Polls",
+      "last_marginal_date": "2010-06-15",
+      "why_not_requested": "dormant: last marginal 2010-06-15"
+    },
+    {
+      "country_key": "Israel",
+      "series": "PEWRESEARCH",
+      "pollster": "Pew Research",
+      "last_marginal_date": "2023-04-24",
+      "why_not_requested": "dormant: last marginal 2023-04-24"
+    },
+    {
+      "country_key": "Israel",
+      "series": "Panels Research",
+      "pollster": "Panels Research",
+      "last_marginal_date": "2022-05-26",
+      "why_not_requested": "dormant: last marginal 2022-05-26"
+    },
+    {
+      "country_key": "Israel",
+      "series": "Reshet13",
+      "pollster": "Reshet13",
+      "last_marginal_date": "2023-07-15",
+      "why_not_requested": "dormant: last marginal 2023-07-15"
+    },
+    {
+      "country_key": "Israel",
+      "series": "SHILUVMB",
+      "pollster": "Shiluv Millward Brown",
+      "last_marginal_date": "2014-08-27",
+      "why_not_requested": "dormant: last marginal 2014-08-27"
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "CamilFuchs",
+      "pollster": "CamilFuchs",
+      "last_marginal_date": "2024-03-13",
+      "why_not_requested": "dormant: last marginal 2024-03-13"
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "HaMidgam Project & Stat Net",
+      "pollster": "HaMidgam Project & Stat Net",
+      "last_marginal_date": "2024-05-07",
+      "why_not_requested": "dormant: last marginal 2024-05-07"
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "Midgam",
+      "pollster": "Midgam",
+      "last_marginal_date": "2024-11-06",
+      "why_not_requested": "dormant: last marginal 2024-11-06"
+    },
+    {
+      "country_key": "Israel_government",
+      "series": "Timor Group",
+      "pollster": "Timor Group",
+      "last_marginal_date": "2024-07-09",
+      "why_not_requested": "dormant: last marginal 2024-07-09"
+    }
+  ]
+}

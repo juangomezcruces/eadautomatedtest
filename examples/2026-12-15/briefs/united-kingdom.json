@@ -1,0 +1,490 @@
+{
+  "brief_version": 1,
+  "country": "United Kingdom",
+  "as_of": "2026-12-15",
+  "offices": {
+    "United Kingdom": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "United Kingdom",
+      "series": "IPSOSMORIPM",
+      "pollster": "IPSOS Mori (Prime Minister)",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "\"Are you satisfied or dissatisfied with the way that [name] is doing his/her job as Prime Minister?\"",
+      "method": "face to face, switch to phone after June 2008",
+      "search_from": "2025-11-06",
+      "last_marginal_date": "2025-11-05",
+      "typical_interval_days": 77.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.978,
+        "share_with_neutral": 0.012
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-04",
+          "date_precision": "day",
+          "sample_size": 1028,
+          "positive": 27.0,
+          "neutral": 11.0,
+          "negative": 61.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2024-12/Ipsos%20Dec%202024_Political%20Monitor%20charts_PUBLIC.pdf"
+        },
+        {
+          "date": "2025-06-04",
+          "date_precision": "day",
+          "sample_size": 1180,
+          "positive": 19.0,
+          "neutral": 8.0,
+          "negative": 73.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-06/Ipsos%20June%202025_Political%20Monitor%20charts_PUBLIC.pdf"
+        },
+        {
+          "date": "2025-09-17",
+          "date_precision": "day",
+          "sample_size": 1175,
+          "positive": 13.0,
+          "neutral": 8.0,
+          "negative": 79.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-09/Ipsos%20Sep%202025_Political%20Monitor%20charts_V2%20PUBLIC.pdf"
+        },
+        {
+          "date": "2025-11-05",
+          "date_precision": "day",
+          "sample_size": 1148,
+          "positive": 13.0,
+          "neutral": null,
+          "negative": 79.0,
+          "source": "https://www.ipsos.com/en-uk/labour-equals-historic-low-ipsos-records-8-10-think-britain-getting-worse-place-live"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ipsos.com/en-uk/labour-equals-historic-low-ipsos-records-8-10-think-britain-getting-worse-place-live",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-09/Ipsos%20Sep%202025_Political%20Monitor%20charts_V2%20PUBLIC.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-06/Ipsos%20June%202025_Political%20Monitor%20charts_PUBLIC.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2024-12/Ipsos%20Dec%202024_Political%20Monitor%20charts_PUBLIC.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2024-09/Ipsos%20Sept%202024%20GE%20Political%20Monitor%20charts_PUBLIC.pdf"
+      ],
+      "known_source_domains": [
+        "ipsos.com",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.051
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 24.0,
+          "neutral": 9.0,
+          "negative": 67.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 23.0,
+          "neutral": null,
+          "negative": 68.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 23.0,
+          "neutral": null,
+          "negative": 67.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 23.0,
+          "neutral": 10.0,
+          "negative": 68.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh24",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "OPINIUMPM",
+      "pollster": "Opinium (Prime Minister)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "To what extent do you approve or disapprove of the way Boris Johnson is handling his job as Prime Minister? Strongly Approve, Somewhat Approve, Neither Approve nor Disapprove, Somewhat Disapprove, Strongly Disapprove",
+      "method": null,
+      "search_from": "2026-01-08",
+      "last_marginal_date": "2026-01-07",
+      "typical_interval_days": 18.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.989,
+        "share_with_neutral": 0.032
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-29",
+          "date_precision": "day",
+          "sample_size": 2013,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.opinium.com/resource-center/opinium-voting-intention-27th-november-2024/"
+        },
+        {
+          "date": "2025-12-10",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://www.opinium.com/resource-center/voting-intention-10th-december-2025/"
+        },
+        {
+          "date": "2025-12-18",
+          "date_precision": "day",
+          "sample_size": 2050,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.opinium.com/resource-center/opinium-voting-intention-18th-december-2024/"
+        },
+        {
+          "date": "2026-01-07",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "https://www.opinium.com/resource-center/voting-intention-7th-january-2026/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.opinium.com/resource-center/voting-intention-7th-january-2026/",
+        "https://www.opinium.com/resource-center/opinium-voting-intention-18th-december-2024/",
+        "https://www.opinium.com/resource-center/voting-intention-10th-december-2025/",
+        "https://www.opinium.com/resource-center/opinium-voting-intention-27th-november-2024/",
+        "https://www.opinium.com/resource-center/voting-intention-19th-november-2025/"
+      ],
+      "known_source_domains": [
+        "view.officeapps.live.com",
+        "opinium.com"
+      ]
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "YOUGOVPMFAVRBLTY",
+      "pollster": "YouGov (Prime Minister- Favorability Series)",
+      "office": "executive",
+      "question_type": "Favorability",
+      "question_wording": "\"Do you have a favorable or unfavorable view of [name]?\"",
+      "method": null,
+      "search_from": "2026-01-17",
+      "last_marginal_date": "2026-01-16",
+      "typical_interval_days": 27.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.86
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-14",
+          "date_precision": "day",
+          "sample_size": 2150,
+          "positive": 21.0,
+          "neutral": null,
+          "negative": 72.0,
+          "source": "https://yougov.co.uk/politics/articles/53176-political-favourability-ratings-october-2025"
+        },
+        {
+          "date": "2025-11-17",
+          "date_precision": "day",
+          "sample_size": 2112,
+          "positive": 19.0,
+          "neutral": null,
+          "negative": 73.0,
+          "source": "https://yougov.co.uk/politics/articles/53439-political-favourability-ratings-november-2025"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 2084,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 72.0,
+          "source": "https://yougov.co.uk/politics/articles/53741-political-favourability-ratings-december-2025"
+        },
+        {
+          "date": "2026-01-16",
+          "date_precision": "day",
+          "sample_size": 2046,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "https://yougov.co.uk/politics/articles/53907-political-favourability-ratings-january-2026"
+        }
+      ],
+      "known_source_urls": [
+        "https://yougov.co.uk/politics/articles/53907-political-favourability-ratings-january-2026",
+        "https://yougov.co.uk/politics/articles/53741-political-favourability-ratings-december-2025",
+        "https://yougov.co.uk/politics/articles/53439-political-favourability-ratings-november-2025",
+        "https://yougov.co.uk/politics/articles/53176-political-favourability-ratings-october-2025",
+        "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Internal_Favourability_250815.pdf"
+      ],
+      "known_source_domains": [
+        "d3nkl3psvxxpe9.cloudfront.net",
+        "yougov.co.uk",
+        "ygo-assets-websites-editorial-emea.yougov.net",
+        "docs.cdn.yougov.com"
+      ]
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "YOUGOVPMLDRAPP",
+      "pollster": "YouGov (Prime Minister-Leader Approval Series)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "\"Do you think that Boris Johnson is doing well or badly as Prime Minister? Very well + fairly well, fairly badly + very badly?\"",
+      "method": null,
+      "search_from": "2025-10-07",
+      "last_marginal_date": "2025-10-06",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.025
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-13",
+          "date_precision": "day",
+          "sample_size": 1698,
+          "positive": 24.0,
+          "neutral": 12.0,
+          "negative": 64.0,
+          "source": "https://yougov.co.uk/topics/politics/trackers/keir-starmer-prime-minister-approval"
+        },
+        {
+          "date": "2025-08-10",
+          "date_precision": "day",
+          "sample_size": 1744,
+          "positive": 20.0,
+          "neutral": 10.0,
+          "negative": 69.0,
+          "source": "https://yougov.co.uk/topics/politics/trackers/keir-starmer-prime-minister-approval"
+        },
+        {
+          "date": "2025-09-08",
+          "date_precision": "day",
+          "sample_size": 1763,
+          "positive": 18.0,
+          "neutral": 10.0,
+          "negative": 72.0,
+          "source": "https://yougov.co.uk/_pubapis/v5/uk/trackers/keir-starmer-prime-minister-approval/download/"
+        },
+        {
+          "date": "2025-10-06",
+          "date_precision": "day",
+          "sample_size": 1748,
+          "positive": 18.0,
+          "neutral": 10.0,
+          "negative": 72.0,
+          "source": "https://yougov.co.uk/_pubapis/v5/uk/trackers/keir-starmer-prime-minister-approval/download/"
+        }
+      ],
+      "known_source_urls": [
+        "https://yougov.co.uk/_pubapis/v5/uk/trackers/keir-starmer-prime-minister-approval/download/",
+        "https://yougov.co.uk/topics/politics/trackers/keir-starmer-prime-minister-approval",
+        "https://yougov.co.uk/topics/politics/trackers/rishi-sunak-prime-minister-approval",
+        "https://yougov.co.uk/topics/politics/trackers/liz-truss-approval-rating",
+        "https://yougov.co.uk/topics/politics/trackers/boris-johnson-approval-rating"
+      ],
+      "known_source_domains": [
+        "yougov.co.uk"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "United Kingdom",
+      "series": "BESCMSGOV",
+      "pollster": "BESCMSGOV",
+      "last_marginal_date": "2021-05-15",
+      "why_not_requested": "dormant: last marginal 2021-05-15"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2017-06-15",
+      "why_not_requested": "dormant: last marginal 2017-06-15"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "COMRESPM",
+      "pollster": "Communicate Research (Prime Minister)",
+      "last_marginal_date": "2017-06-03",
+      "why_not_requested": "dormant: last marginal 2017-06-03"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems (government assessment)",
+      "last_marginal_date": "2005-08-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "DELTAPOLL",
+      "pollster": "DeltaPoll (PM Job)",
+      "last_marginal_date": "2020-10-24",
+      "why_not_requested": "dormant: last marginal 2020-10-24"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-23",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "ESS",
+      "pollster": "ESS",
+      "last_marginal_date": "2003-02-03",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "GALLUPGOVT",
+      "pollster": "Gallup (Government)",
+      "last_marginal_date": "2000-12-15",
+      "why_not_requested": "dormant: last marginal 2000-12-15"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "GALLUPPM",
+      "pollster": "Gallup (Prime Minister)",
+      "last_marginal_date": "2000-12-15",
+      "why_not_requested": "dormant: last marginal 2000-12-15"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-09-19",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-09-19",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "ICM",
+      "pollster": "ICM",
+      "last_marginal_date": "2008-04-20",
+      "why_not_requested": "dormant: last marginal 2008-04-20"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "IPSOSMORIGOVT",
+      "pollster": "IPSOS Mori (Government)",
+      "last_marginal_date": "2020-09-18",
+      "why_not_requested": "dormant: last marginal 2020-09-18"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "NOPGOVT",
+      "pollster": "National Opinion Polls (Government)",
+      "last_marginal_date": "1991-07-15",
+      "why_not_requested": "dormant: last marginal 1991-07-15"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "NOPPM",
+      "pollster": "National Opinion Polls (Prime Minister)",
+      "last_marginal_date": "1979-05-15",
+      "why_not_requested": "dormant: last marginal 1979-05-15"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "REDFIELDWILTON",
+      "pollster": "Redfield & Wilton Strategies",
+      "last_marginal_date": "2022-04-03",
+      "why_not_requested": "dormant: last marginal 2022-04-03"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "SAVANTACOMRES",
+      "pollster": "Savanta Communication Research (Prime Minister Favourability)",
+      "last_marginal_date": "2020-10-18",
+      "why_not_requested": "dormant: last marginal 2020-10-18"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "YOUGOVGOVT",
+      "pollster": "YouGov (Government)",
+      "last_marginal_date": "2024-08-26",
+      "why_not_requested": "dormant: last marginal 2024-08-26"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "YOUGOVPMSAT",
+      "pollster": "YouGov (Prime Minister- Satisfaction Series)",
+      "last_marginal_date": "2009-12-04",
+      "why_not_requested": "dormant: last marginal 2009-12-04"
+    },
+    {
+      "country_key": "United Kingdom",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "last_marginal_date": "2024-12-08",
+      "why_not_requested": "dormant: last marginal 2024-12-08"
+    }
+  ]
+}

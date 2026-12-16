@@ -1,0 +1,141 @@
+{
+  "brief_version": 1,
+  "country": "Iceland",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Iceland": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Iceland",
+      "series": "MASKINA",
+      "pollster": "Maskina",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "Hversuánægð(ur/t)eðaóánægð(ur/t)ertualmenntmeðstörfríkisstjórnarinnar? Mjögánægð+Fremuránægð, Ímeðallagi, Fremuróánægð+Mjögóánægð? How satisfied or unsatisfied are you with the work of the government? Very satsified+Satisfied, average, dissatisfied+very dissatisfied",
+      "method": null,
+      "search_from": "2025-07-24",
+      "last_marginal_date": "2025-07-23",
+      "typical_interval_days": 91.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.714
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-22",
+          "date_precision": "day",
+          "sample_size": 1616,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 24.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-05-22",
+          "date_precision": "day",
+          "sample_size": 1962,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 23.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-24",
+          "date_precision": "day",
+          "sample_size": 876,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 27.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-23",
+          "date_precision": "day",
+          "sample_size": 2021,
+          "positive": 48.2,
+          "neutral": 24.4,
+          "negative": 17.4,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://maskina.is/wp-content/uploads/2024/10/2024-09-Rikisstjorn-stjornarandstada-Maskinuskyrsla.pdf",
+        "https://maskina.is/oanaegja-med-storf-rikisstjornarinnar-dregst-orlitid-saman/",
+        "https://maskina.is/oanaegja-med-storf-rikisstjornarinnar-heldur-afram-ad-vaxa/",
+        "https://maskina.is/oanaegja-med-storf-rikisstjornarinnar-aldrei-verid-meiri/",
+        "https://maskina.is/oanaegja-med-storf-rikisstjornarinnar-eykst/"
+      ],
+      "known_source_domains": [
+        "maskina.is"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Iceland",
+      "series": "CAPACENTGALLUP-GOV",
+      "pollster": "CAPACENTGALLUP-GOV",
+      "last_marginal_date": "2016-02-15",
+      "why_not_requested": "dormant: last marginal 2016-02-15"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "CSES",
+      "pollster": "CSES",
+      "last_marginal_date": "2017-12-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "GALLUP",
+      "pollster": "Gallup Gov Support",
+      "last_marginal_date": "2022-06-30",
+      "why_not_requested": "dormant: last marginal 2022-06-30"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-10-05",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "ICENES-CSES",
+      "pollster": "Icelandic National Election Study Govt Performance & Comparative Study of Electoral Systems (merged 2004)",
+      "last_marginal_date": "2017-12-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "ICENES-GOV",
+      "pollster": "ICENES-GOV",
+      "last_marginal_date": "1999-06-30",
+      "why_not_requested": "dormant: last marginal 1999-06-30"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "ICENES-PM",
+      "pollster": "ICENES-PM",
+      "last_marginal_date": "2009-08-31",
+      "why_not_requested": "dormant: last marginal 2009-08-31"
+    },
+    {
+      "country_key": "Iceland",
+      "series": "MMR",
+      "pollster": "MMR Gov Support",
+      "last_marginal_date": "2021-12-20",
+      "why_not_requested": "dormant: last marginal 2021-12-20"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "brief_version": 1,
+  "country": "Portugal",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Portugal_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "Portugal_Pres",
+      "series": "Aximage",
+      "pollster": "Barómetro político",
+      "office": "president",
+      "question_type": "Performance",
+      "question_wording": "Falemos agora da atuação do Presidente da República. Na sua opinião, nos últimos 30 dias, tem atuado:\nNow let's talk about the role of the President of the Republic. In his opinion, in the last 30 days, he has acted:",
+      "method": null,
+      "search_from": "2026-10-08",
+      "last_marginal_date": "2026-10-07",
+      "typical_interval_days": 37.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.615
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-25",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 69.0,
+          "neutral": null,
+          "negative": 18.0,
+          "source": "https://www.erc.pt/download.php?fd=14866&l=pt&key=20ae04a131a6e62bab835f5281a34ed0"
+        },
+        {
+          "date": "2026-07-21",
+          "date_precision": "day",
+          "sample_size": 501,
+          "positive": 63.0,
+          "neutral": null,
+          "negative": 24.0,
+          "source": "https://www.erc.pt/download.php?fd=14886&l=pt&key=00b3c45e392083e0a8ce84612956d522"
+        },
+        {
+          "date": "2026-09-15",
+          "date_precision": "day",
+          "sample_size": 500,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": 28.0,
+          "source": "https://www.erc.pt/download.php?fd=14927&l=pt&key=f8339bec59532e9af6875a6e21172576"
+        },
+        {
+          "date": "2026-10-07",
+          "date_precision": "day",
+          "sample_size": 501,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": 27.0,
+          "source": "https://www.erc.pt/download.php?fd=14968&l=pt&key=7603a21c43954f74570374fb2ab8be7d"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.erc.pt/download.php?fd=14968&l=pt&key=7603a21c43954f74570374fb2ab8be7d",
+        "https://www.erc.pt/download.php?fd=14927&l=pt&key=f8339bec59532e9af6875a6e21172576",
+        "https://www.erc.pt/download.php?fd=14886&l=pt&key=00b3c45e392083e0a8ce84612956d522",
+        "https://www.erc.pt/download.php?fd=14866&l=pt&key=20ae04a131a6e62bab835f5281a34ed0",
+        "https://www.erc.pt/download.php?fd=14796&key=d4bbfbae13823d3ef6ed0cb0f9f7040c&l=pt"
+      ],
+      "known_source_domains": [
+        "erc.pt"
+      ]
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "PITAGORICA_PORTUGAL26_E3",
+      "pollster": "PITAGORICA_PORTUGAL26_E3",
+      "office": "president",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-07",
+      "last_marginal_date": "2026-11-06",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-10-16",
+          "date_precision": "day",
+          "sample_size": 804,
+          "positive": 69.0,
+          "neutral": null,
+          "negative": 20.0,
+          "source": "https://www.erc.pt/download.php?fd=14980&l=pt&key=8968e6501ae377d7576d83a3427dd663"
+        },
+        {
+          "date": "2026-10-23",
+          "date_precision": "day",
+          "sample_size": 804,
+          "positive": 70.0,
+          "neutral": null,
+          "negative": 20.0,
+          "source": "https://www.erc.pt/download.php?fd=14988&l=pt&key=eaa68c04b9a05474e6ccd130fdf037bb"
+        },
+        {
+          "date": "2026-10-30",
+          "date_precision": "day",
+          "sample_size": 804,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": 24.0,
+          "source": "https://www.erc.pt/download.php?fd=14998&l=pt&key=5008deba214fb7243fd49d80c55b5904"
+        },
+        {
+          "date": "2026-11-06",
+          "date_precision": "day",
+          "sample_size": 804,
+          "positive": 62.0,
+          "neutral": null,
+          "negative": 28.0,
+          "source": "https://www.erc.pt/download.php?fd=15013&key=cd844c33349a1b8fa60b1f8a11190984&l=pt"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.erc.pt/download.php?fd=15013&key=cd844c33349a1b8fa60b1f8a11190984&l=pt",
+        "https://www.erc.pt/download.php?fd=14998&l=pt&key=5008deba214fb7243fd49d80c55b5904",
+        "https://www.erc.pt/download.php?fd=14988&l=pt&key=eaa68c04b9a05474e6ccd130fdf037bb",
+        "https://www.erc.pt/download.php?fd=14980&l=pt&key=8968e6501ae377d7576d83a3427dd663",
+        "https://www.erc.pt/download.php?fd=14973&l=pt&key=73eb0446b0bec40fb3f92c9eaf7a2724"
+      ],
+      "known_source_domains": [
+        "erc.pt"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Portgual_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "GALLUPWORLD_LDR",
+      "last_marginal_date": "2025-07-22",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Portugal",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-07-22",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Portugal_Gov",
+      "series": "EUROEXPANSAO-EXPRESSO-GOV",
+      "pollster": "Sondagem Euroexpansao - Jornal Expresso Government",
+      "last_marginal_date": "2008-01-08",
+      "why_not_requested": "dormant: last marginal 2008-01-08"
+    },
+    {
+      "country_key": "Portugal_Gov",
+      "series": "EUROSONDAGEM_GOV",
+      "pollster": "Eurosondagem (Government, 2008-2018)",
+      "last_marginal_date": "2021-05-14",
+      "why_not_requested": "dormant: last marginal 2021-05-14"
+    },
+    {
+      "country_key": "Portugal_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2020-04-16",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Portugal_Gov",
+      "series": "ICS-ISCTE",
+      "pollster": "SONDAGEM POLÍTICA",
+      "last_marginal_date": "2021-04-22",
+      "why_not_requested": "dormant: last marginal 2021-04-22"
+    },
+    {
+      "country_key": "Portugal_Gov",
+      "series": "INTERCAMPUS",
+      "pollster": "Barómetro CMTV",
+      "last_marginal_date": "2021-04-16",
+      "why_not_requested": "dormant: last marginal 2021-04-16"
+    },
+    {
+      "country_key": "Portugal_Gov",
+      "series": "PITAGORICA",
+      "pollster": "BARÓMETRO TVI / CNN PORTUGAL",
+      "last_marginal_date": "2022-04-24",
+      "why_not_requested": "dormant: last marginal 2022-04-24"
+    },
+    {
+      "country_key": "Portugal_Gov",
+      "series": "UCP/CESOP",
+      "pollster": "Sondagem social e política",
+      "last_marginal_date": "2020-08-15",
+      "why_not_requested": "dormant: last marginal 2020-08-15"
+    },
+    {
+      "country_key": "Portugal_PM",
+      "series": "AXIMAGE_PM",
+      "pollster": "Barómetro político",
+      "last_marginal_date": "2021-04-28",
+      "why_not_requested": "dormant: last marginal 2021-04-28"
+    },
+    {
+      "country_key": "Portugal_PM",
+      "series": "EUROEXPANSAO-EXPRESSO-PM",
+      "pollster": "Sondagem Euroexpansao - Jornal Expresso Prime Minister",
+      "last_marginal_date": "2007-06-15",
+      "why_not_requested": "dormant: last marginal 2007-06-15"
+    },
+    {
+      "country_key": "Portugal_PM",
+      "series": "EUROSONDAGEM_PM",
+      "pollster": "Eurosondagem (Prime-Minister, 2001-2018)",
+      "last_marginal_date": "2021-05-14",
+      "why_not_requested": "dormant: last marginal 2021-05-14"
+    },
+    {
+      "country_key": "Portugal_PM",
+      "series": "INTERCAMPUS_PM",
+      "pollster": "Barómetro CMTV",
+      "last_marginal_date": "2021-04-16",
+      "why_not_requested": "dormant: last marginal 2021-04-16"
+    },
+    {
+      "country_key": "Portugal_PM",
+      "series": "MARKTEST_PM",
+      "pollster": "Marktest (Prime-Minister, 2001-2013)",
+      "last_marginal_date": "2013-11-21",
+      "why_not_requested": "dormant: last marginal 2013-11-21"
+    },
+    {
+      "country_key": "Portugal_PM",
+      "series": "METRIS_PM",
+      "pollster": "METRIS_PM",
+      "last_marginal_date": "2022-04-24",
+      "why_not_requested": "dormant: last marginal 2022-04-24"
+    },
+    {
+      "country_key": "Portugal_PM",
+      "series": "PITAGORICA",
+      "pollster": "BARÓMETRO TVI / CNN PORTUGAL",
+      "last_marginal_date": "2001-01-20",
+      "why_not_requested": "dormant: last marginal 2001-01-20"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "AXIMAGE",
+      "pollster": "Barómetro político",
+      "last_marginal_date": "2020-07-22",
+      "why_not_requested": "dormant: last marginal 2020-07-22"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "EUROEXPANSAO-EXPRESSO-PRES",
+      "pollster": "Sondagem Euroexpansao - Jornal Expresso President",
+      "last_marginal_date": "2007-06-15",
+      "why_not_requested": "dormant: last marginal 2007-06-15"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "EUROSONDAGEM_PRES",
+      "pollster": "Eurosondagem (President, 2001-2018)",
+      "last_marginal_date": "2021-05-14",
+      "why_not_requested": "dormant: last marginal 2021-05-14"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "INTERCAMPUS",
+      "pollster": "Barómetro CMTV",
+      "last_marginal_date": "2020-09-18",
+      "why_not_requested": "dormant: last marginal 2020-09-18"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "Intercampus",
+      "pollster": "Barómetro CMTV",
+      "last_marginal_date": "2021-04-16",
+      "why_not_requested": "dormant: last marginal 2021-04-16"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "MARKTEST_PM",
+      "pollster": "MARKTEST_PM",
+      "last_marginal_date": "1986-05-15",
+      "why_not_requested": "dormant: last marginal 1986-05-15"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "MARKTEST_PRES",
+      "pollster": "Marktest (President, 2001-2013)",
+      "last_marginal_date": "2017-02-08",
+      "why_not_requested": "dormant: last marginal 2017-02-08"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "Pitag√≥rica",
+      "pollster": "Pitag√≥rica",
+      "last_marginal_date": "2021-01-22",
+      "why_not_requested": "dormant: last marginal 2021-01-22"
+    },
+    {
+      "country_key": "Portugal_Pres",
+      "series": "UCP/CESOP",
+      "pollster": "Sondagem Social e Política",
+      "last_marginal_date": "2020-08-15",
+      "why_not_requested": "dormant: last marginal 2020-08-15"
+    }
+  ]
+}

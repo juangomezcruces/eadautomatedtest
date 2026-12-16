@@ -1,0 +1,2185 @@
+{
+  "brief_version": 1,
+  "country": "Brazil",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Brazil": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Brazil",
+      "series": "ATLASINTELLATAMPULSE",
+      "pollster": "Atlas Intel Latam Pulse (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "Você aprova ou desaprova o desempenho do presidente Lula?",
+      "method": null,
+      "search_from": "2026-03-24",
+      "last_marginal_date": "2026-03-23",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.357
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 18154,
+          "positive": 48.8,
+          "neutral": 0.4,
+          "negative": 50.7,
+          "source": "https://cdn.atlasintel.org/e852317e-71e0-410a-8faf-6583916fb161.pdf?_gl=1*exoa5h*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODEwMDEkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-01-20",
+          "date_precision": "day",
+          "sample_size": 5418,
+          "positive": 48.7,
+          "neutral": 0.6,
+          "negative": 50.7,
+          "source": "https://cdn.atlasintel.org/302d040c-eb1e-4ef5-ab8f-531cc66eb043.pdf?_gl=1*lgf379*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODA0MDkkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 4986,
+          "positive": 47.0,
+          "neutral": 2.0,
+          "negative": 52.0,
+          "source": "https://cdn.atlasintel.org/47b0b7b2-6b5b-4f1e-ac5f-0f677392a273.pdf?_gl=1*i7hy8r*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyNzk3MzQkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 5028,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/47b0b7b2-6b5b-4f1e-ac5f-0f677392a273.pdf?_gl=1*i7hy8r*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyNzk3MzQkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/302d040c-eb1e-4ef5-ab8f-531cc66eb043.pdf?_gl=1*lgf379*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODA0MDkkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/e852317e-71e0-410a-8faf-6583916fb161.pdf?_gl=1*exoa5h*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODEwMDEkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/a58d6a4f-38e7-48a6-8d0b-9855f5e59b99.pdf?_gl=1*vjpo9i*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODE3OTkkajYwJGwwJGgw",
+        "https://atlasintel.org/poll/latam-pulse-brazil-september-2025-2025-09-17"
+      ],
+      "known_source_domains": [
+        "atlasintel.org",
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Atlas Intel_APP",
+      "pollster": "Instituto Atlas Político",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Você aprova ou desaprova o desempenho do presidente Jair Bolsonaro?",
+      "method": null,
+      "search_from": "2026-05-19",
+      "last_marginal_date": "2026-05-18",
+      "typical_interval_days": 37.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.462
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 4986,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/#goog_rewarded"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 5028,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/#goog_rewarded"
+        },
+        {
+          "date": "2026-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/#goog_rewarded"
+        },
+        {
+          "date": "2026-05-18",
+          "date_precision": "day",
+          "sample_size": 5032,
+          "positive": 47.4,
+          "neutral": null,
+          "negative": 51.3,
+          "source": "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/#goog_rewarded"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/#goog_rewarded",
+        "https://www.pollingdata.com.br/",
+        "https://cdn.atlasintel.org/8168fe13-6b6d-4c51-a09d-7bc35b544458.pdf",
+        "https://cdn.atlasintel.org/6e94a5a0-d6a9-4f3a-adde-8e21e7297bbe.pdf",
+        "https://cdn.atlasintel.org/864c541c-8ae6-49d0-8511-83082597d58b.pdf"
+      ],
+      "known_source_domains": [
+        "atlasintel.org",
+        "pollingdata.com.br",
+        "cdn.atlasintel.org",
+        "brasil.elpais.com",
+        "cnnbrasil.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "AtlasIntelImagen",
+      "pollster": "Instituto Atlas Político",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Você tem uma imagen positiva ou negative do [Presidente]",
+      "method": null,
+      "search_from": "2026-03-24",
+      "last_marginal_date": "2026-03-23",
+      "typical_interval_days": 35.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.9
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 18154,
+          "positive": 46.0,
+          "neutral": 1.0,
+          "negative": 53.0,
+          "source": "https://cdn.atlasintel.org/e852317e-71e0-410a-8faf-6583916fb161.pdf?_gl=1*exoa5h*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODEwMDEkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-01-20",
+          "date_precision": "day",
+          "sample_size": 5418,
+          "positive": 49.0,
+          "neutral": 1.0,
+          "negative": 50.0,
+          "source": "https://cdn.atlasintel.org/302d040c-eb1e-4ef5-ab8f-531cc66eb043.pdf?_gl=1*1xj9qlc*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODA0MDkkajYwJGwwJGgw"
+        },
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 4986,
+          "positive": 46.0,
+          "neutral": 4.0,
+          "negative": 50.0,
+          "source": "https://cdn.atlasintel.org/3cac32d4-7326-4dd3-8c08-9f19f35aa9db.pdf?_gl=1*1ga73yb*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyNzkwNTMkajQyJGwwJGgw"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 5028,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/3cac32d4-7326-4dd3-8c08-9f19f35aa9db.pdf?_gl=1*1ga73yb*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyNzkwNTMkajQyJGwwJGgw",
+        "https://cdn.atlasintel.org/302d040c-eb1e-4ef5-ab8f-531cc66eb043.pdf?_gl=1*1xj9qlc*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODA0MDkkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/e852317e-71e0-410a-8faf-6583916fb161.pdf?_gl=1*exoa5h*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODEwMDEkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/a1cba727-c330-4d45-9bd0-2ccee57b4a3f.pdf?_gl=1*1y26xv7*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODEzMzYkajYwJGwwJGgw",
+        "https://cdn.atlasintel.org/a58d6a4f-38e7-48a6-8d0b-9855f5e59b99.pdf?_gl=1*vjpo9i*_ga*MTA2MjEzMDE5MC4xNzczMDY5ODg0*_ga_W78QD5CNP1*czE3NzQyNzkwMzUkbzIkZzEkdDE3NzQyODE3OTkkajYwJGwwJGgw"
+      ],
+      "known_source_domains": [
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "AtlasIntel_AVAL",
+      "pollster": "Instituto Atlas Político",
+      "office": "executive",
+      "question_type": "Gestion",
+      "question_wording": "Como você avalia o governo do Presidente Lula?",
+      "method": null,
+      "search_from": "2026-05-19",
+      "last_marginal_date": "2026-05-18",
+      "typical_interval_days": 37.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.5
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-02-24",
+          "date_precision": "day",
+          "sample_size": 4986,
+          "positive": 43.0,
+          "neutral": 9.0,
+          "negative": 48.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 5028,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/"
+        },
+        {
+          "date": "2026-05-18",
+          "date_precision": "day",
+          "sample_size": 5032,
+          "positive": 42.9,
+          "neutral": null,
+          "negative": 48.4,
+          "source": "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/politica/atlas-desempenho-de-lula-e-desaprovado-por-513-e-aprovado-por-474/",
+        "https://www.pollingdata.com.br/",
+        "https://cdn.atlasintel.org/8168fe13-6b6d-4c51-a09d-7bc35b544458.pdf",
+        "https://cdn.atlasintel.org/6e94a5a0-d6a9-4f3a-adde-8e21e7297bbe.pdf",
+        "https://cdn.atlasintel.org/864c541c-8ae6-49d0-8511-83082597d58b.pdf"
+      ],
+      "known_source_domains": [
+        "pollingdata.com.br",
+        "cnnbrasil.com.br",
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2026-03-16",
+      "last_marginal_date": "2026-03-15",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.957,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-16",
+          "date_precision": "day",
+          "sample_size": 1559,
+          "positive": 48.5,
+          "neutral": null,
+          "negative": 48.3,
+          "source": "https://cbglobaldata.com/noviembre-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-12-13",
+          "date_precision": "day",
+          "sample_size": 1579,
+          "positive": 47.1,
+          "neutral": null,
+          "negative": 49.6,
+          "source": "https://cbglobaldata.com/diciembre-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": 2664,
+          "positive": 49.2,
+          "neutral": null,
+          "negative": 47.5,
+          "source": "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "sample_size": 2681,
+          "positive": 46.6,
+          "neutral": null,
+          "negative": 49.8,
+          "source": "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/marzo-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/febrero-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/diciembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/noviembre-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbglobaldata.com/octubre-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "cbglobaldata.com",
+        "semana.com"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "DATAFOLHA",
+      "pollster": "Datafolha",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Na sua opinão o presidente Jose Sarney esta fazendo um governo ótimo, bom, regular, ruim, ou péssimo?",
+      "method": null,
+      "search_from": "2026-05-23",
+      "last_marginal_date": "2026-05-22",
+      "typical_interval_days": 50.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.967
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-03-05",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 32.0,
+          "neutral": 26.0,
+          "negative": 40.0,
+          "source": "https://datafolha.folha.uol.com.br/avaliacao-de-governo/2026/03/avaliacao-negativa-do-governo-lula-vai-de-37-para-40.shtml"
+        },
+        {
+          "date": "2026-04-09",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 40.0,
+          "neutral": 29.0,
+          "negative": 29.0,
+          "source": "https://oglobo.globo.com/politica/noticia/2026/04/12/lula-mantem-avaliacao-negativa-estavel-mas-aprovacao-recua-aponta-datafolha.ghtml"
+        },
+        {
+          "date": "2026-05-13",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 30.0,
+          "neutral": 30.0,
+          "negative": 39.0,
+          "source": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/05/23/datafolha-avaliam-governo-lula-como-ruim-ou-pessimo-como-otimo-ou-bom.ghtml"
+        },
+        {
+          "date": "2026-05-22",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 32.0,
+          "neutral": 28.0,
+          "negative": 38.0,
+          "source": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/05/23/datafolha-avaliam-governo-lula-como-ruim-ou-pessimo-como-otimo-ou-bom.ghtml"
+        }
+      ],
+      "known_source_urls": [
+        "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/05/23/datafolha-avaliam-governo-lula-como-ruim-ou-pessimo-como-otimo-ou-bom.ghtml",
+        "https://oglobo.globo.com/politica/noticia/2026/04/12/lula-mantem-avaliacao-negativa-estavel-mas-aprovacao-recua-aponta-datafolha.ghtml",
+        "https://datafolha.folha.uol.com.br/avaliacao-de-governo/2026/03/avaliacao-negativa-do-governo-lula-vai-de-37-para-40.shtml",
+        "https://datafolha.folha.uol.com.br/avaliacao-de-governo/2025/09/avaliacao-positiva-de-lula-cresce-de-29-para-33-e-atinge-melhor-indice-desde-queda-na-virada-do-ano.shtml",
+        "https://www1.folha.uol.com.br/poder/2025/08/datafolha-lula-nao-decola-com-trump-e-mantem-reprovacao-de-40-e-aprovacao-de-29.shtml"
+      ],
+      "known_source_domains": [
+        "media.folha.uol.com.br",
+        "datafolha.folha.uol.com.br",
+        "g1.globo.com",
+        "www1.folha.uol.com.br",
+        "pollingdata.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "DataPoder360APP",
+      "pollster": "Poder360 Govt of President",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Voce aprova ou desaprova o governo do presidente Jair Bolsonaro?",
+      "method": null,
+      "search_from": "2026-03-24",
+      "last_marginal_date": "2026-03-23",
+      "typical_interval_days": 59.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-25",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.cartacapital.com.br/politica/os-indices-de-aprovacao-e-desaprovacao-do-governo-lula-segundo-a-nova-pesquisa-poderdata/"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.poder360.com.br/poder-pesquisas/desaprovacao-de-lula-volta-ao-patamar-de-janeiro/"
+        },
+        {
+          "date": "2026-01-26",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.poder360.com.br/poderdata/lula-entra-no-ano-da-eleicao-reprovado-por-57-diz-poderdata/"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://www.cnnbrasil.com.br/politica/poderdata-desaprovacao-de-lula-vai-a-61-a-maior-em-dois-anos/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/politica/poderdata-desaprovacao-de-lula-vai-a-61-a-maior-em-dois-anos/",
+        "https://www.poder360.com.br/poderdata/lula-entra-no-ano-da-eleicao-reprovado-por-57-diz-poderdata/",
+        "https://www.poder360.com.br/poder-pesquisas/desaprovacao-de-lula-volta-ao-patamar-de-janeiro/",
+        "https://www.cartacapital.com.br/politica/os-indices-de-aprovacao-e-desaprovacao-do-governo-lula-segundo-a-nova-pesquisa-poderdata/",
+        "https://www.pollingdata.com.br/"
+      ],
+      "known_source_domains": [
+        "poder360.com.br",
+        "static.poder360.com.br",
+        "pollingdata.com.br",
+        "cartacapital.com.br",
+        "cnnbrasil.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "DataPoder360PESS",
+      "pollster": "Poder360 Personal Performance of President",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Você aprova ou desaprova o desempenho pessoal do presidente Lula?",
+      "method": null,
+      "search_from": "2026-03-24",
+      "last_marginal_date": "2026-03-23",
+      "typical_interval_days": 62.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-25",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.poder360.com.br/poderdata/lula-entra-no-ano-da-eleicao-reprovado-por-57-diz-poderdata/"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://www.poder360.com.br/poderdata/lula-entra-no-ano-da-eleicao-reprovado-por-57-diz-poderdata/"
+        },
+        {
+          "date": "2026-01-26",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 34.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://www.poder360.com.br/poderdata/lula-entra-no-ano-da-eleicao-reprovado-por-57-diz-poderdata/"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://www.cnnbrasil.com.br/politica/poderdata-desaprovacao-de-lula-vai-a-61-a-maior-em-dois-anos/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/politica/poderdata-desaprovacao-de-lula-vai-a-61-a-maior-em-dois-anos/",
+        "https://www.poder360.com.br/poderdata/lula-entra-no-ano-da-eleicao-reprovado-por-57-diz-poderdata/",
+        "https://static.poder360.com.br/2025/03/Poderdata-85-17mar2025.pptx.pdf",
+        "https://static.poder360.com.br/2021/06/Poderdata-83-16dez2024.pdf",
+        "https://static.poder360.com.br/2024/10/Poderdata-82-.pptx.pdf"
+      ],
+      "known_source_domains": [
+        "poder360.com.br",
+        "static.poder360.com.br",
+        "cnnbrasil.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "DataPoder360TRAB",
+      "pollster": "Poder360 Work of President",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "De maneira geral, como voce avalia o trabalho de presidente Jair Bolsonaro?",
+      "method": null,
+      "search_from": "2026-03-24",
+      "last_marginal_date": "2026-03-23",
+      "typical_interval_days": 63.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-29",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 23.0,
+          "neutral": 32.0,
+          "negative": 43.0,
+          "source": "https://static.poder360.com.br/2021/06/Poderdata-88-29set2025.pdf"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 21.0,
+          "neutral": 33.0,
+          "negative": 43.0,
+          "source": "https://static.poder360.com.br/2021/06/Poderdata-89-15dez2025.pdf"
+        },
+        {
+          "date": "2026-01-26",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 22.0,
+          "neutral": 31.0,
+          "negative": 44.0,
+          "source": "https://static.poder360.com.br/2021/06/Poderdata-90-26jan2026.pdf"
+        },
+        {
+          "date": "2026-03-23",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 26.0,
+          "neutral": 22.0,
+          "negative": 51.0,
+          "source": "https://www.poder360.com.br/poderdata/poderdata-51-acham-trabalho-de-lula-ruim-ou-pessimo/#:~:text=Taxa%20subiu%207%20pontos%20em%202%20meses;,%C3%A9%20bom/%C3%B3timo%20somam%2026%25.%20Leia%20no%20Poder360"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.poder360.com.br/poderdata/poderdata-51-acham-trabalho-de-lula-ruim-ou-pessimo/#:~:text=Taxa%20subiu%207%20pontos%20em%202%20meses;,%C3%A9%20bom/%C3%B3timo%20somam%2026%25.%20Leia%20no%20Poder360",
+        "https://static.poder360.com.br/2021/06/Poderdata-90-26jan2026.pdf",
+        "https://static.poder360.com.br/2021/06/Poderdata-89-15dez2025.pdf",
+        "https://static.poder360.com.br/2021/06/Poderdata-88-29set2025.pdf",
+        "https://www.pollingdata.com.br/"
+      ],
+      "known_source_domains": [
+        "poder360.com.br",
+        "static.poder360.com.br",
+        "pollingdata.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "FUTURA_AVAL",
+      "pollster": "Futura Inteligência (Avaliação)",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Avaliação do governo de [NAME]: ótimo/bom, regular, ruim/péssimo",
+      "method": null,
+      "search_from": "2026-03-07",
+      "last_marginal_date": "2026-03-06",
+      "typical_interval_days": 60.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.875
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-21",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 40.7,
+          "neutral": 5.6,
+          "negative": 53.8,
+          "source": "https://blogdomagno.com.br/apex-futura-lula-e-desaprovado-por-538-aprovacao-e-de-407/"
+        },
+        {
+          "date": "2025-12-09",
+          "date_precision": "day",
+          "sample_size": 2001,
+          "positive": 33.3,
+          "neutral": null,
+          "negative": 46.5,
+          "source": "https://penoticias.com.br/blog/lula-e-desaprovado-por-533-417-aprovam-diz-pesquisa-apex-futura/"
+        },
+        {
+          "date": "2026-02-07",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 31.3,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://bahiaeconomica.com.br/wp/2026/02/10/lula-e-desaprovado-por-525-e-fica-atras-de-flavio-em-cenarios-para-presidente-diz-pesquisa/"
+        },
+        {
+          "date": "2026-03-06",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 43.2,
+          "neutral": 4.4,
+          "negative": 52.4,
+          "source": "https://www.cnnbrasil.com.br/politica/apex-futura-desaprovacao-de-lula-chega-a-524-e-supera-aprovacao/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/politica/apex-futura-desaprovacao-de-lula-chega-a-524-e-supera-aprovacao/",
+        "https://bahiaeconomica.com.br/wp/2026/02/10/lula-e-desaprovado-por-525-e-fica-atras-de-flavio-em-cenarios-para-presidente-diz-pesquisa/",
+        "https://penoticias.com.br/blog/lula-e-desaprovado-por-533-417-aprovam-diz-pesquisa-apex-futura/",
+        "https://blogdomagno.com.br/apex-futura-lula-e-desaprovado-por-538-aprovacao-e-de-407/",
+        "https://exame.com/brasil/aprovacao-de-lula-cai-para-239-e-e-a-pior-desde-o-inicio-do-governo-diz-futura/"
+      ],
+      "known_source_domains": [
+        "exame.com",
+        "pollingdata.com.br",
+        "blogdomagno.com.br",
+        "penoticias.com.br",
+        "bahiaeconomica.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "GBGLOBALDATA",
+      "pollster": "GBGLOBALDATA",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-13",
+      "last_marginal_date": "2026-11-12",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 50.4,
+          "neutral": 2.7,
+          "negative": 46.9,
+          "source": "https://pollitik.slack.com/files/U0BSWFN97M0/F0CJ9C0TYLU/presidentes__ranking_latam__-_noviembre_2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://pollitik.slack.com/files/U0BSWFN97M0/F0CJ9C0TYLU/presidentes__ranking_latam__-_noviembre_2026.pdf"
+      ],
+      "known_source_domains": [
+        "pollitik.slack.com"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "GERP",
+      "pollster": "Instituto Gerp",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "De uma manera geral, você aprova ou desaprova o trabalho realizado pela presidencia da república do Brasil?",
+      "method": null,
+      "search_from": "2026-02-03",
+      "last_marginal_date": "2026-02-02",
+      "typical_interval_days": 38.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-06",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 37.0,
+          "neutral": 6.0,
+          "negative": 57.0,
+          "source": "https://www.gerp.com.br/download/relatorios/202510_9a_Presidente-2026.pdf"
+        },
+        {
+          "date": "2025-11-15",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 42.0,
+          "neutral": 9.0,
+          "negative": 49.0,
+          "source": "https://www.gerp.com.br/download/relatorios/202602_12a_Presidente-2026.pdf"
+        },
+        {
+          "date": "2025-12-11",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 39.0,
+          "neutral": 10.0,
+          "negative": 51.0,
+          "source": "https://www.gerp.com.br/download/relatorios/202602_12a_Presidente-2026.pdf"
+        },
+        {
+          "date": "2026-02-02",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 42.0,
+          "neutral": 6.0,
+          "negative": 52.0,
+          "source": "https://www.gerp.com.br/download/relatorios/202602_12a_Presidente-2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.gerp.com.br/download/relatorios/202602_12a_Presidente-2026.pdf",
+        "https://www.gerp.com.br/download/relatorios/202510_9a_Presidente-2026.pdf",
+        "https://www.gerp.com.br/download/relatorios/202510_8a_Presidente-2026.pdf",
+        "https://www.gerp.com.br/download/relatorios/202510_6a_Presidente-2026.pdf",
+        "https://www.gerp.com.br/download/relatorios/202510_5a_Presidente-2026.pdf"
+      ],
+      "known_source_domains": [
+        "gerp.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "GERP-AVAL",
+      "pollster": "Instituto Gerp",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Na sua opinião, o Presidente Lula vem realizando um trabalho... Ótimo,vbom, regular, Ruim, péssimo",
+      "method": null,
+      "search_from": "2026-02-03",
+      "last_marginal_date": "2026-02-02",
+      "typical_interval_days": 38.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-06",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 31.0,
+          "neutral": 14.0,
+          "negative": 43.0,
+          "source": "https://www.gerp.com.br/download/relatorios/202510_9a_Presidente-2026.pdf"
+        },
+        {
+          "date": "2025-11-15",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 40.0,
+          "neutral": 13.0,
+          "negative": 53.0,
+          "source": "https://www.gerp.com.br/download/relatorios/202602_12a_Presidente-2026.pdf"
+        },
+        {
+          "date": "2025-12-11",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 36.0,
+          "neutral": 14.0,
+          "negative": 45.0,
+          "source": "https://noticias.r7.com/brasilia/pesquisa-gerp-mostra-como-fica-disputa-presidencial-com-flavio-bolsonaro-entre-os-candidatos-11122025/"
+        },
+        {
+          "date": "2026-02-02",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 38.0,
+          "neutral": 16.0,
+          "negative": 45.0,
+          "source": "https://www.gerp.com.br/download/relatorios/202602_12a_Presidente-2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.gerp.com.br/download/relatorios/202602_12a_Presidente-2026.pdf",
+        "https://noticias.r7.com/brasilia/pesquisa-gerp-mostra-como-fica-disputa-presidencial-com-flavio-bolsonaro-entre-os-candidatos-11122025/",
+        "https://www.gerp.com.br/download/relatorios/202510_9a_Presidente-2026.pdf",
+        "https://www.gerp.com.br/download/relatorios/202510_8a_Presidente-2026.pdf",
+        "https://www.gerp.com.br/download/relatorios/202510_6a_Presidente-2026.pdf"
+      ],
+      "known_source_domains": [
+        "gerp.com.br",
+        "noticias.r7.com"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IDEIA_APP",
+      "pollster": "IDEIA Big Data - President Job",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Voce aprova o desaprova a maneira como Jair Bolsonaro esta lidando com seu trabalho como presidente? Aprovo totalmente, Aprovo, nao aprovo dem desaprovo, desaprovo, desaprovo totalmente",
+      "method": null,
+      "search_from": "2026-04-08",
+      "last_marginal_date": "2026-04-07",
+      "typical_interval_days": 35.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.877
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-12",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.cnnbrasil.com.br/eleicoes/meio-ideia-lula-tem-desaprovacao-de-50-47-aprovam/"
+        },
+        {
+          "date": "2026-02-02",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 46.6,
+          "neutral": null,
+          "negative": 51.4,
+          "source": "https://www.infomoney.com.br/politica/lula-e-desaprovado-por-514-e-aprovado-por-466-aponta-pesquisa-meio-ideia/#:~:text=A%20maneira%20como,ou%20para%20menos."
+        },
+        {
+          "date": "2026-03-10",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 47.2,
+          "neutral": null,
+          "negative": 50.5,
+          "source": "https://www.infomoney.com.br/politica/desaprovacao-a-lula-melhora-mas-segue-na-marca-de-505-mostra-pesquisa-meio-ideia/#:~:text=A%20avalia%C3%A7%C3%A3o%20da%20forma%20como%20o%20presidente%20Luiz%20In%C3%A1cio%20Lula%20da%20Silva%20(PT)%20conduz%20o%20governo%20segue%20com%20saldo%20negativo%20entre%20os%20eleitores%2C%20segundo%20pesquisa%20Meio/Ideia%20divulgada%20nesta%20quarta%2Dfeira%20(11).%20Segundo%20a%20pesquisa%2C%2050%2C5%25%20dos%20entrevistados%20afirmam%20desaprovar%20a%20atua%C3%A7%C3%A3o%20do%20petista%20no%20terceiro%20mandato."
+        },
+        {
+          "date": "2026-04-07",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.cnnbrasil.com.br/eleicoes/meio-ideia-lula-e-desaprovado-por-51-aprovacao-vai-a-45/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/eleicoes/meio-ideia-lula-e-desaprovado-por-51-aprovacao-vai-a-45/",
+        "https://www.infomoney.com.br/politica/desaprovacao-a-lula-melhora-mas-segue-na-marca-de-505-mostra-pesquisa-meio-ideia/#:~:text=A%20avalia%C3%A7%C3%A3o%20da%20forma%20como%20o%20presidente%20Luiz%20In%C3%A1cio%20Lula%20da%20Silva%20(PT)%20conduz%20o%20governo%20segue%20com%20saldo%20negativo%20entre%20os%20eleitores%2C%20segundo%20pesquisa%20Meio/Ideia%20divulgada%20nesta%20quarta%2Dfeira%20(11).%20Segundo%20a%20pesquisa%2C%2050%2C5%25%20dos%20entrevistados%20afirmam%20desaprovar%20a%20atua%C3%A7%C3%A3o%20do%20petista%20no%20terceiro%20mandato.",
+        "https://www.infomoney.com.br/politica/lula-e-desaprovado-por-514-e-aprovado-por-466-aponta-pesquisa-meio-ideia/#:~:text=A%20maneira%20como,ou%20para%20menos.",
+        "https://www.cnnbrasil.com.br/eleicoes/meio-ideia-lula-tem-desaprovacao-de-50-47-aprovam/",
+        "https://classic.exame.com/wp-content/uploads/2022/09/EXAME-IDEIA_ELEICOES_29-DE-SETEMBRO-editorial.pdf"
+      ],
+      "known_source_domains": [
+        "exame.com",
+        "exame-membercenter-static.s3.us-east-2.amazonaws.com",
+        "classic.exame.com",
+        "cnnbrasil.com.br",
+        "infomoney.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IDEIA_AVAL",
+      "pollster": "IDEIA Big Data - Govt of President",
+      "office": "executive",
+      "question_type": "Evaulate",
+      "question_wording": "Como voce avalia o governo do Presidente Jair Bolonaro ate o momento? ótimo, bom, regular, ruim ou péssimo",
+      "method": null,
+      "search_from": "2026-04-08",
+      "last_marginal_date": "2026-04-07",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.942
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-01-12",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 35.0,
+          "neutral": 20.5,
+          "negative": 41.4,
+          "source": "https://www.canalmeio.com.br/wp-content/uploads/2026/01/Pesquisa-Meio-Ideia-Janeiro.pdf?utm_source=meio&utm_medium=email"
+        },
+        {
+          "date": "2026-02-02",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 34.1,
+          "neutral": 19.0,
+          "negative": 44.7,
+          "source": "https://www.canalmeio.com.br/wp-content/uploads/2026/02/Pesquisa-Meio-Ideia-Fevereiro-2026.pdf"
+        },
+        {
+          "date": "2026-03-10",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 34.6,
+          "neutral": 18.3,
+          "negative": 45.3,
+          "source": "https://www.infomoney.com.br/politica/desaprovacao-a-lula-melhora-mas-segue-na-marca-de-505-mostra-pesquisa-meio-ideia/"
+        },
+        {
+          "date": "2026-04-07",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.cnnbrasil.com.br/eleicoes/meio-ideia-lula-e-desaprovado-por-51-aprovacao-vai-a-45/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/eleicoes/meio-ideia-lula-e-desaprovado-por-51-aprovacao-vai-a-45/",
+        "https://www.infomoney.com.br/politica/desaprovacao-a-lula-melhora-mas-segue-na-marca-de-505-mostra-pesquisa-meio-ideia/",
+        "https://www.canalmeio.com.br/wp-content/uploads/2026/02/Pesquisa-Meio-Ideia-Fevereiro-2026.pdf",
+        "https://www.canalmeio.com.br/wp-content/uploads/2026/01/Pesquisa-Meio-Ideia-Janeiro.pdf?utm_source=meio&utm_medium=email",
+        "https://classic.exame.com/wp-content/uploads/2022/09/EXAME-IDEIA_ELEICOES_29-DE-SETEMBRO-editorial.pdf"
+      ],
+      "known_source_domains": [
+        "exame.com",
+        "exame-membercenter-static.s3.us-east-2.amazonaws.com",
+        "classic.exame.com",
+        "canalmeio.com.br",
+        "infomoney.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IPEC_APP",
+      "pollster": "Inteligência em Pesquisa e Consultoria (Approval)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "O(A) sr(a) aprova ou desaprova a maneira como o Presidente Lula está governando o Brasil?",
+      "method": null,
+      "search_from": "2025-06-10",
+      "last_marginal_date": "2025-06-09",
+      "typical_interval_days": 88.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-07-08",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://www.pollingdata.com.br/"
+        },
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-12-10",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-09",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.pollingdata.com.br/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollingdata.com.br/",
+        "https://www.ipec-inteligencia.com.br/Repository/Files/2213/Avalia%C3%A7%C3%A3o%20e%20Expectativa%20de%20governo.pdf",
+        "https://g1.globo.com/politica/noticia/2021/12/14/reprovacao-ao-governo-bolsonaro-chega-a-55percent-aponta-pesquisa-ipec-aprovacao-e-de-19percent.ghtml",
+        "https://g1.globo.com/politica/noticia/2021/06/24/aprovacao-do-governo-bolsonaro-cai-para-23percent-e-reprovacao-sobe-para-50percent-aponta-pesquisa-ipec.ghtml"
+      ],
+      "known_source_domains": [
+        "g1.globo.com",
+        "pollingdata.com.br",
+        "ipec-inteligencia.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IPEC_GOV",
+      "pollster": "Inteligência em Pesquisa e Consultoria (Gov. Pres.)",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Na sua avaliação, o governo do presidente Jair Bolsonaro está sendo: Ótimo, bom, regular, ruim ou péssimo",
+      "method": null,
+      "search_from": "2025-09-16",
+      "last_marginal_date": "2025-09-15",
+      "typical_interval_days": 91.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-10",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 34.0,
+          "neutral": 30.0,
+          "negative": 34.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-11",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 27.0,
+          "neutral": 30.0,
+          "negative": 41.0,
+          "source": "https://www.pollingdata.com.br/"
+        },
+        {
+          "date": "2025-06-09",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 25.0,
+          "neutral": 29.0,
+          "negative": 43.0,
+          "source": "https://www.pollingdata.com.br/"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 30.0,
+          "neutral": 31.0,
+          "negative": 38.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollingdata.com.br/",
+        "https://www.ipec-inteligencia.com.br/Repository/Files/2213/Avalia%C3%A7%C3%A3o%20e%20Expectativa%20de%20governo.pdf",
+        "https://g1.globo.com/politica/noticia/2021/12/14/reprovacao-ao-governo-bolsonaro-chega-a-55percent-aponta-pesquisa-ipec-aprovacao-e-de-19percent.ghtml",
+        "https://g1.globo.com/politica/noticia/2021/06/24/aprovacao-do-governo-bolsonaro-cai-para-23percent-e-reprovacao-sobe-para-50percent-aponta-pesquisa-ipec.ghtml"
+      ],
+      "known_source_domains": [
+        "g1.globo.com",
+        "pollingdata.com.br",
+        "ipec-inteligencia.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IPESPEApp",
+      "pollster": "IPESPEApp",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-23",
+      "last_marginal_date": "2025-09-22",
+      "typical_interval_days": 64.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-25",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://iclnoticias.com.br/aprovacao-de-lula-sobe-dois-pontos/"
+        },
+        {
+          "date": "2025-05-19",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.pollingdata.com.br/"
+        },
+        {
+          "date": "2025-07-22",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://istoe.com.br/aprovacao-de-governo-lula-cresce-tres-pontos-apos-tarifaco-aponta-ipespe"
+        },
+        {
+          "date": "2025-09-22",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.cnnbrasil.com.br/politica/ipespe-aprovacao-de-lula-cresce-a-50-e-sai-do-saldo-negativo/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/politica/ipespe-aprovacao-de-lula-cresce-a-50-e-sai-do-saldo-negativo/",
+        "https://istoe.com.br/aprovacao-de-governo-lula-cresce-tres-pontos-apos-tarifaco-aponta-ipespe",
+        "https://www.pollingdata.com.br/",
+        "https://iclnoticias.com.br/aprovacao-de-lula-sobe-dois-pontos/",
+        "https://www.ocafezinho.com/2023/12/08/lavareda-ipespe-aprovacao-de-lula-segue-forte-e-estavel/"
+      ],
+      "known_source_domains": [
+        "ipespe.org.br",
+        "pollingdata.com.br",
+        "ocafezinho.com",
+        "iclnoticias.com.br",
+        "istoe.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IPESPE_GOV",
+      "pollster": "XP/Ipespe Investimentos (Evaluation)",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Como o(a) sr(a) avalia o governo de Jair Bolsonaro até o momento? ? Diria que está sendo: ótimo, bom, regular, ruim ou péssimo",
+      "method": null,
+      "search_from": "2025-09-23",
+      "last_marginal_date": "2025-09-22",
+      "typical_interval_days": 22.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.867
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-02-14",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 36.0,
+          "source": "https://ipespe.org.br/pesquisa-radar-febraban-maioria-dos-brasileiros-73-acredita-que-vida-pessoal-vai-melhorar-em-2023/"
+        },
+        {
+          "date": "2023-04-19",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 39.0,
+          "neutral": 28.0,
+          "negative": 28.0,
+          "source": "https://www.cnnbrasil.com.br/politica/pesquisa-ipespe-febraban-52-aprovam-e-38-desaprovam-governo-lula/"
+        },
+        {
+          "date": "2023-06-29",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 38.0,
+          "neutral": 31.0,
+          "negative": 27.0,
+          "source": "https://www.pollingdata.com.br/"
+        },
+        {
+          "date": "2025-09-22",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.cnnbrasil.com.br/politica/ipespe-aprovacao-de-lula-cresce-a-50-e-sai-do-saldo-negativo/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnnbrasil.com.br/politica/ipespe-aprovacao-de-lula-cresce-a-50-e-sai-do-saldo-negativo/",
+        "https://www.pollingdata.com.br/",
+        "https://www.cnnbrasil.com.br/politica/pesquisa-ipespe-febraban-52-aprovam-e-38-desaprovam-governo-lula/",
+        "https://ipespe.org.br/pesquisa-radar-febraban-maioria-dos-brasileiros-73-acredita-que-vida-pessoal-vai-melhorar-em-2023/",
+        "https://ipespe.org.br/wp-content/uploads/2022/10/PESQUISA-IPESPE-AVALIAC%CC%A7A%CC%83O-PRESIDENCIAL-E-ELEIC%CC%A7A%CC%83O-2022_-13-OUTUBRO-2022.pdf"
+      ],
+      "known_source_domains": [
+        "ipespe.org.br",
+        "cnnbrasil.com.br",
+        "pollingdata.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IPSOS-IPEC_ADMIN",
+      "pollster": "IPSOS+Inteligência em Pesquisa e Consultoria (Gov. Pres.)",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Como o(a) sr(a) classifica a administração do Presidente Lula até o momento? O(A) sr(a) diria que ela está sendo ótima, boa, regular, ruim ou péssima?",
+      "method": null,
+      "search_from": "2026-03-10",
+      "last_marginal_date": "2026-03-09",
+      "typical_interval_days": 91.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 25.0,
+          "neutral": 29.0,
+          "negative": 43.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-09-08",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 30.0,
+          "neutral": 31.0,
+          "negative": 38.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-08",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 30.0,
+          "neutral": 29.0,
+          "negative": 40.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-03-09",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 33.0,
+          "neutral": 24.0,
+          "negative": 40.0,
+          "source": "https://g1.globo.com/politica/noticia/2026/03/10/ipsos-ipec-avaliacao-governo-lula-marco-2026.ghtml"
+        }
+      ],
+      "known_source_urls": [
+        "https://g1.globo.com/politica/noticia/2026/03/10/ipsos-ipec-avaliacao-governo-lula-marco-2026.ghtml"
+      ],
+      "known_source_domains": [
+        "g1.globo.com"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IPSOS-IPEC_APP",
+      "pollster": "IPSOS+Inteligência em Pesquisa e Consultoria (Approval)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "E o(a) sr(a) aprova ou desaprova a maneira como o Presidente [name] está governando o Brasil?",
+      "method": null,
+      "search_from": "2026-03-10",
+      "last_marginal_date": "2026-03-09",
+      "typical_interval_days": 91.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-09-08",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-08",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-03-09",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://g1.globo.com/politica/noticia/2026/03/10/ipsos-ipec-avaliacao-governo-lula-marco-2026.ghtml"
+        }
+      ],
+      "known_source_urls": [
+        "https://g1.globo.com/politica/noticia/2026/03/10/ipsos-ipec-avaliacao-governo-lula-marco-2026.ghtml"
+      ],
+      "known_source_domains": [
+        "g1.globo.com"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "MDA-CNT APP",
+      "pollster": "CNT/Confederação Nacional do Transporte/Vox Populi (Personal Approval)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "O (a) Sr. (a) aprova ou desaprova o desempenho pessoal do presidente Jair Bolsonaro à\nfrente do Governo?",
+      "method": null,
+      "search_from": "2026-04-03",
+      "last_marginal_date": "2026-04-02",
+      "typical_interval_days": 108.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.029
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 40.7,
+          "neutral": null,
+          "negative": 52.9,
+          "source": "https://www.cnt.org.br/pesquisas"
+        },
+        {
+          "date": "2025-09-06",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 49.3,
+          "source": "https://www.cnt.org.br/pesquisas"
+        },
+        {
+          "date": "2025-11-23",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 48.1,
+          "neutral": null,
+          "negative": 48.8,
+          "source": "https://www.jota.info/eleicoes/eleicoes-2026/cnt-mda-aprovacao-de-lula-sobe-a-48-e-encosta-na-desaprovacao-que-se-mantem-em-49#:~:text=A%20mais%20recente%20pesquisa%20CNT/MDA%20mostra%20sinais%20discretos%20de%20recupera%C3%A7%C3%A3o%20na%20imagem%20do%20presidente%20Luiz%20In%C3%A1cio%20Lula%20da%20Silva%20(PT).%20A%20aprova%C3%A7%C3%A3o%20pessoal%20do%20petista%20subiu%20de%2044%25%20para%2048%2C1%25%2C%20enquanto%20a%20desaprova%C3%A7%C3%A3o%20permaneceu%20est%C3%A1vel%2C%20oscilando%20de%2049%2C3%25%20para%2048%2C8%25%20entre%20setembro%20e%20novembro.%C2%A0"
+        },
+        {
+          "date": "2026-04-02",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 44.9,
+          "neutral": 5.5,
+          "negative": 49.6,
+          "source": "https://ric.com.br/politica/eleicoes/pesquisa-cnt-mda-lula-vence-flavio-bolsonaro-margem-apertada-abril-2026/#:~:text=Pesquisa%20divulgada%20nesta,era%20de%2048%25."
+        }
+      ],
+      "known_source_urls": [
+        "https://ric.com.br/politica/eleicoes/pesquisa-cnt-mda-lula-vence-flavio-bolsonaro-margem-apertada-abril-2026/#:~:text=Pesquisa%20divulgada%20nesta,era%20de%2048%25.",
+        "https://www.jota.info/eleicoes/eleicoes-2026/cnt-mda-aprovacao-de-lula-sobe-a-48-e-encosta-na-desaprovacao-que-se-mantem-em-49#:~:text=A%20mais%20recente%20pesquisa%20CNT/MDA%20mostra%20sinais%20discretos%20de%20recupera%C3%A7%C3%A3o%20na%20imagem%20do%20presidente%20Luiz%20In%C3%A1cio%20Lula%20da%20Silva%20(PT).%20A%20aprova%C3%A7%C3%A3o%20pessoal%20do%20petista%20subiu%20de%2044%25%20para%2048%2C1%25%2C%20enquanto%20a%20desaprova%C3%A7%C3%A3o%20permaneceu%20est%C3%A1vel%2C%20oscilando%20de%2049%2C3%25%20para%2048%2C8%25%20entre%20setembro%20e%20novembro.%C2%A0",
+        "https://www.cnt.org.br/pesquisas",
+        "https://www.pollingdata.com.br/",
+        "https://cdn.cnt.org.br/diretorioVirtualPrd/31867232-a15a-448e-b064-b538a34f9256.pdf"
+      ],
+      "known_source_domains": [
+        "cnt.org.br",
+        "cdn.cnt.org.br",
+        "pollingdata.com.br",
+        "jota.info",
+        "ric.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "MDA-CNT GOV",
+      "pollster": "CNT/Confederação Nacional do Transporte/MDA Pesquisa",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "O (a) Sr. (a) avalia o governo do presidente [NAME] como ótimo, bom, regular, ruim ou péssimo?",
+      "method": null,
+      "search_from": "2026-04-03",
+      "last_marginal_date": "2026-04-02",
+      "typical_interval_days": 108.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 28.6,
+          "neutral": 29.6,
+          "negative": 40.4,
+          "source": "https://www.cnt.org.br/pesquisas"
+        },
+        {
+          "date": "2025-09-06",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 30.5,
+          "neutral": 28.3,
+          "negative": 40.0,
+          "source": "https://www.cnt.org.br/pesquisas"
+        },
+        {
+          "date": "2025-11-23",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 34.3,
+          "neutral": 28.6,
+          "negative": 36.3,
+          "source": "https://www.jota.info/eleicoes/eleicoes-2026/cnt-mda-aprovacao-de-lula-sobe-a-48-e-encosta-na-desaprovacao-que-se-mantem-em-49#:~:text=A%20avalia%C3%A7%C3%A3o%20do,ou%20n%C3%A3o%20responderam."
+        },
+        {
+          "date": "2026-04-02",
+          "date_precision": "day",
+          "sample_size": 2002,
+          "positive": 32.1,
+          "neutral": 29.4,
+          "negative": 37.2,
+          "source": "https://ric.com.br/politica/eleicoes/pesquisa-cnt-mda-lula-vence-flavio-bolsonaro-margem-apertada-abril-2026/#:~:text=Na%20avalia%C3%A7%C3%A3o%20do%20governo%20federal%2C%2037%2C2%25%20classificam%20a%20gest%C3%A3o%20como%20negativa%20(ruim%20ou%20p%C3%A9ssima)%2C%20ante%2032%2C1%25%20que%20a%20consideram%20positiva%20(%C3%B3timo%20ou%20bom).%20Outros%2029%2C4%25%20avaliam%20como%20regular."
+        }
+      ],
+      "known_source_urls": [
+        "https://ric.com.br/politica/eleicoes/pesquisa-cnt-mda-lula-vence-flavio-bolsonaro-margem-apertada-abril-2026/#:~:text=Na%20avalia%C3%A7%C3%A3o%20do%20governo%20federal%2C%2037%2C2%25%20classificam%20a%20gest%C3%A3o%20como%20negativa%20(ruim%20ou%20p%C3%A9ssima)%2C%20ante%2032%2C1%25%20que%20a%20consideram%20positiva%20(%C3%B3timo%20ou%20bom).%20Outros%2029%2C4%25%20avaliam%20como%20regular.",
+        "https://www.jota.info/eleicoes/eleicoes-2026/cnt-mda-aprovacao-de-lula-sobe-a-48-e-encosta-na-desaprovacao-que-se-mantem-em-49#:~:text=A%20avalia%C3%A7%C3%A3o%20do,ou%20n%C3%A3o%20responderam.",
+        "https://www.cnt.org.br/pesquisas",
+        "https://cdn.cnt.org.br/diretorioVirtualPrd/31867232-a15a-448e-b064-b538a34f9256.pdf",
+        "https://cdn.cnt.org.br/diretorioVirtualPrd/329f3bc0-0999-428d-988f-b449c7293b90.pdf"
+      ],
+      "known_source_domains": [
+        "cnt.org.br",
+        "cms.cnt.org.br",
+        "cdn.cnt.org.br",
+        "cnt.mdapesquisa.com.br",
+        "noticias.terra.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Leader Approval Tracker",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-04-08",
+      "last_marginal_date": "2026-04-07",
+      "typical_interval_days": 33.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.058
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.0,
+          "neutral": 4.0,
+          "negative": 54.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.0,
+          "neutral": 6.0,
+          "negative": 51.0,
+          "source": "https://archive.ph/0b9Jg"
+        },
+        {
+          "date": "2026-02-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": 7.0,
+          "negative": 53.0,
+          "source": "https://archive.ph/dkhGj"
+        },
+        {
+          "date": "2026-04-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 40.0,
+          "neutral": 4.0,
+          "negative": 55.0,
+          "source": "https://pro.morningconsult.com/trackers/global-leader-approval"
+        }
+      ],
+      "known_source_urls": [
+        "https://pro.morningconsult.com/trackers/global-leader-approval",
+        "https://archive.ph/dkhGj",
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh15"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Nexus_APP",
+      "pollster": "Nexus/BTG President (Approval)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "De maniera geral, voce diria que aprova ou desaprova o trabalho que o presidente Lula esta fazendo?",
+      "method": null,
+      "search_from": "2026-05-25",
+      "last_marginal_date": "2026-05-24",
+      "typical_interval_days": 70.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://revistaforum.com.br/politica/aprovacao-lula-nexus-btg/?utm_source=dlvr.it&utm_medium=twitter"
+        },
+        {
+          "date": "2026-05-24",
+          "date_precision": "day",
+          "sample_size": 2045,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.poder360.com.br/poder-governo/48-desaprovam-o-governo-lula-e-47-aprovam-diz-nexus/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.poder360.com.br/poder-governo/48-desaprovam-o-governo-lula-e-47-aprovam-diz-nexus/",
+        "https://revistaforum.com.br/politica/aprovacao-lula-nexus-btg/?utm_source=dlvr.it&utm_medium=twitter"
+      ],
+      "known_source_domains": [
+        "revistaforum.com.br",
+        "poder360.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Nexus_GOV",
+      "pollster": "Nexus/BTG Government (Evaluation)",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Como você avalia o governo do presidente [NAME]:Voce diria que está sendo ótimo, bom, regular, ruim ou péssimo?",
+      "method": null,
+      "search_from": "2026-05-25",
+      "last_marginal_date": "2026-05-24",
+      "typical_interval_days": 39.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.5
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://revistaforum.com.br/politica/aprovacao-lula-nexus-btg/?utm_source=dlvr.it&utm_medium=twitter"
+        },
+        {
+          "date": "2026-05-24",
+          "date_precision": "day",
+          "sample_size": 2045,
+          "positive": 37.0,
+          "neutral": 22.0,
+          "negative": 40.0,
+          "source": "https://www.poder360.com.br/poder-governo/48-desaprovam-o-governo-lula-e-47-aprovam-diz-nexus/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.poder360.com.br/poder-governo/48-desaprovam-o-governo-lula-e-47-aprovam-diz-nexus/",
+        "https://revistaforum.com.br/politica/aprovacao-lula-nexus-btg/?utm_source=dlvr.it&utm_medium=twitter"
+      ],
+      "known_source_domains": [
+        "revistaforum.com.br",
+        "poder360.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Paraná Pesquisas App",
+      "pollster": "Parana Pesquisas Presidential Job Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "De uma maneira geral, o Sr(a) diria que aprova ou desaprova a administração do Presidente Jair Bolsonaro até o momento?",
+      "method": null,
+      "search_from": "2026-03-16",
+      "last_marginal_date": "2026-03-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.378
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.6,
+          "neutral": 3.5,
+          "negative": 50.9,
+          "source": "https://exame.com/brasil/lula-e-reprovado-por-52-e-aprovado-por-446-diz-parana-pesquisas/"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.4,
+          "neutral": 2.9,
+          "negative": 50.6,
+          "source": "https://exame.com/brasil/lula-e-reprovado-por-52-e-aprovado-por-446-diz-parana-pesquisas/"
+        },
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": 3.0,
+          "negative": 52.0,
+          "source": "https://exame.com/brasil/lula-e-reprovado-por-52-e-aprovado-por-446-diz-parana-pesquisas/"
+        },
+        {
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.6,
+          "neutral": 3.4,
+          "negative": 52.0,
+          "source": "https://exame.com/brasil/lula-e-reprovado-por-52-e-aprovado-por-446-diz-parana-pesquisas/"
+        }
+      ],
+      "known_source_urls": [
+        "https://exame.com/brasil/lula-e-reprovado-por-52-e-aprovado-por-446-diz-parana-pesquisas/",
+        "https://paranapesquisas.com.br/pesquisas/parana-pesquisas-divulga-pesquisa-realizada-no-estado-do-rio-grande-do-norte-situacao-eleitoral-para-o-executivo-federal-em-2026-e-avaliacao-da-administracao-federal-setembro-2025/",
+        "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2024/05/24/parana-pesquisas-rejeicao-ao-governo-lula-e-maior-do-que-a-aprovacao.htm",
+        "https://static.poder360.com.br/2024/03/parana-pesquisa-encomendada-pp-2024.pdf",
+        "https://www.pollingdata.com.br/"
+      ],
+      "known_source_domains": [
+        "paranapesquisas.com.br",
+        "exame.com",
+        "em.com.br",
+        "poder360.com.br",
+        "pollingdata.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Paraná Pesquisas Gov",
+      "pollster": "Parana Pesquisas Presidential Administration",
+      "office": "executive",
+      "question_type": "Opinion",
+      "question_wording": "A administração do Presidente Jair Bolsonaro está sendo ótima, boa, regular, ruim ou péssima?",
+      "method": null,
+      "search_from": "2026-03-29",
+      "last_marginal_date": "2026-03-28",
+      "typical_interval_days": 36.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.972,
+        "share_with_neutral": 0.917
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 32.7,
+          "neutral": 23.1,
+          "negative": 42.8,
+          "source": "https://static.poder360.com.br/2026/02/Pesquisa-Nacional-avaliacao-governo-Lula-Parana-Pesquisas-Fev26.pdf"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.4,
+          "neutral": 23.4,
+          "negative": 41.7,
+          "source": "https://static.poder360.com.br/2026/02/Pesquisa-Nacional-avaliacao-governo-Lula-Parana-Pesquisas-Fev26.pdf"
+        },
+        {
+          "date": "2026-02-25",
+          "date_precision": "day",
+          "sample_size": 2080,
+          "positive": 32.6,
+          "neutral": 22.5,
+          "negative": 43.5,
+          "source": "https://static.poder360.com.br/2026/02/Pesquisa-Nacional-avaliacao-governo-Lula-Parana-Pesquisas-Fev26.pdf"
+        },
+        {
+          "date": "2026-03-28",
+          "date_precision": "day",
+          "sample_size": 2080,
+          "positive": 31.7,
+          "neutral": 21.6,
+          "negative": 45.2,
+          "source": "https://paranapesquisas.com.br/pesquisas/parana-pesquisas-registra-pesquisa-nacional-registro-tse-n-o-br-00873-2026-marco-2026/"
+        }
+      ],
+      "known_source_urls": [
+        "https://paranapesquisas.com.br/pesquisas/parana-pesquisas-registra-pesquisa-nacional-registro-tse-n-o-br-00873-2026-marco-2026/",
+        "https://static.poder360.com.br/2026/02/Pesquisa-Nacional-avaliacao-governo-Lula-Parana-Pesquisas-Fev26.pdf",
+        "https://paranapesquisas.com.br/pesquisas/parana-pesquisas-divulga-pesquisa-realizada-no-estado-do-rio-grande-do-norte-situacao-eleitoral-para-o-executivo-federal-em-2026-e-avaliacao-da-administracao-federal-setembro-2025/",
+        "https://www.pollingdata.com.br/",
+        "https://www.cnnbrasil.com.br/politica/avaliacao-negativa-do-governo-lula-se-mantem-maior-que-positiva-diz-parana-pesquisas/"
+      ],
+      "known_source_domains": [
+        "paranapesquisas.com.br",
+        "static.poder360.com.br",
+        "pollingdata.com.br",
+        "em.com.br",
+        "gazetadopovo.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Quaest_APP",
+      "pollster": "Quaest Aprovação",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Aprovação do governo de [NAME]: aprova, desaprova",
+      "method": null,
+      "search_from": "2026-05-12",
+      "last_marginal_date": "2026-05-11",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-02-09",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://g1.globo.com/politica/noticia/2026/02/11/49percent-desaprovam-e-45percent-aprovam-o-governo-lula-diz-quaest.ghtml"
+        },
+        {
+          "date": "2026-03-09",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://media-blog.genialinvestimentos.com.br/wp-content/uploads/2026/03/11141145/GENIALQUAESTNACMAR26.pdf"
+        },
+        {
+          "date": "2026-04-13",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://media-blog.genialinvestimentos.com.br/wp-content/uploads/2026/04/15085211/GENIAL-QUAEST-BR-ABR26.pdf?_gl=1*isyuw6*_gcl_au*NzA4NjQzMDY5LjE3NzQ2MTg5NjM.*_ga*NTI3MjMyMDAzLjE3NzQ2MTg5NDA.*_ga_LGX9B0ZD5L*czE3NzYzNjg4NzckbzQkZzEkdDE3NzYzNjg5NTgkajU3JGwwJGgw"
+        },
+        {
+          "date": "2026-05-11",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://x.com/profFelipeNunes/status/2054517706951438578/photo/1"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/profFelipeNunes/status/2054517706951438578/photo/1",
+        "https://media-blog.genialinvestimentos.com.br/wp-content/uploads/2026/04/15085211/GENIAL-QUAEST-BR-ABR26.pdf?_gl=1*isyuw6*_gcl_au*NzA4NjQzMDY5LjE3NzQ2MTg5NjM.*_ga*NTI3MjMyMDAzLjE3NzQ2MTg5NDA.*_ga_LGX9B0ZD5L*czE3NzYzNjg4NzckbzQkZzEkdDE3NzYzNjg5NTgkajU3JGwwJGgw",
+        "https://media-blog.genialinvestimentos.com.br/wp-content/uploads/2026/03/11141145/GENIALQUAESTNACMAR26.pdf",
+        "https://g1.globo.com/politica/noticia/2026/02/11/49percent-desaprovam-e-45percent-aprovam-o-governo-lula-diz-quaest.ghtml",
+        "https://www.cnnbrasil.com.br/politica/quaest-aprovacao-governo-lula-janeiro/"
+      ],
+      "known_source_domains": [
+        "lp.genialinvestimentos.com.br",
+        "media-blog.genialinvestimentos.com.br",
+        "g1.globo.com",
+        "pollingdata.com.br",
+        "quaest.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Quaest_AVAL",
+      "pollster": "Quaest Avaliação",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Avaliação da administração de Bolsonaro: ótima, boa, regular, ruim ou péssima",
+      "method": null,
+      "search_from": "2025-08-18",
+      "last_marginal_date": "2025-08-17",
+      "typical_interval_days": 61.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.967
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 27.0,
+          "neutral": 29.0,
+          "negative": 41.0,
+          "source": "https://quaest.com.br/wp-content/uploads/2025/08/GENIALQUAESTNACAGO25.pdf"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 26.0,
+          "neutral": 28.0,
+          "negative": 43.0,
+          "source": "https://quaest.com.br/wp-content/uploads/2025/08/GENIALQUAESTNACAGO25.pdf"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 28.0,
+          "neutral": 28.0,
+          "negative": 40.0,
+          "source": "https://quaest.com.br/wp-content/uploads/2025/08/GENIALQUAESTNACAGO25.pdf"
+        },
+        {
+          "date": "2025-08-17",
+          "date_precision": "day",
+          "sample_size": 12150,
+          "positive": 31.0,
+          "neutral": 27.0,
+          "negative": 39.0,
+          "source": "https://www.pollingdata.com.br/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pollingdata.com.br/",
+        "https://quaest.com.br/wp-content/uploads/2025/08/GENIALQUAESTNACAGO25.pdf",
+        "https://lp.genialinvestimentos.com.br/pesquisas/",
+        "https://economia.uol.com.br/noticias/reuters/2023/04/19/genialquaest-mostra-que-governo-lula-tem-avaliacao-positiva-de-36.htm",
+        "https://twitter.com/quaestpesquisa/status/1504085905816145929"
+      ],
+      "known_source_domains": [
+        "quaest.com.br",
+        "lp.genialinvestimentos.com.br",
+        "static.poder360.com.br",
+        "politica.estadao.com.br",
+        "diariodocentrodomundo.com.br"
+      ]
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Vox Brasil",
+      "pollster": "Vox Brasil",
+      "office": "executive",
+      "question_type": "Evaluate",
+      "question_wording": "Avaliacao: Aprova ou Desaprova",
+      "method": null,
+      "search_from": "2026-05-20",
+      "last_marginal_date": "2026-05-19",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-05-19",
+          "date_precision": "day",
+          "sample_size": 2100,
+          "positive": 46.1,
+          "neutral": null,
+          "negative": 50.4,
+          "source": "https://www.poder360.com.br/poder-pesquisas/lula-e-desaprovado-por-504-e-aprovado-por-461-diz-vox/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.poder360.com.br/poder-pesquisas/lula-e-desaprovado-por-504-e-aprovado-por-461-diz-vox/"
+      ],
+      "known_source_domains": [
+        "poder360.com.br"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Brazil",
+      "series": "CIMAAPBR",
+      "pollster": "CIMAAPBR",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "CIMADESPEM",
+      "pollster": "CIMADESPEM",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2018-11-24",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "FSB-VEJA",
+      "pollster": "FSB Pesquisa/Veja",
+      "last_marginal_date": "2024-01-30",
+      "why_not_requested": "dormant: last marginal 2024-01-30"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "ForumOfferwise",
+      "pollster": "Pesquisa Fórum/Offerwise",
+      "last_marginal_date": "2021-06-21",
+      "why_not_requested": "dormant: last marginal 2021-06-21"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "ForumOfferwiseApp",
+      "pollster": "Pesquisa Fórum/Offerwise Approval",
+      "last_marginal_date": "2021-06-21",
+      "why_not_requested": "dormant: last marginal 2021-06-21"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "GALLUP",
+      "pollster": "Gallup Brazil",
+      "last_marginal_date": "1992-09-15",
+      "why_not_requested": "dormant: last marginal 1992-09-15"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-15",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-15",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IBOPE",
+      "pollster": "IBOPE Job Evaluation",
+      "last_marginal_date": "2020-09-20",
+      "why_not_requested": "dormant: last marginal 2020-09-20"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IBOPEAPP",
+      "pollster": "IBOPE Job Approval",
+      "last_marginal_date": "2020-09-20",
+      "why_not_requested": "dormant: last marginal 2020-09-20"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "IBPADJOTA",
+      "pollster": "Ibpad/JOTA Approval",
+      "last_marginal_date": "2020-01-31",
+      "why_not_requested": "dormant: last marginal 2020-01-31"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabalho)",
+      "last_marginal_date": "2026-04-26",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestão)",
+      "last_marginal_date": "2024-09-18",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Sensus/CNT APP",
+      "pollster": "CNT/Confederação Nacional do Transporte/Instituto Sensus (Personal Approval)",
+      "last_marginal_date": "2010-12-15",
+      "why_not_requested": "dormant: last marginal 2010-12-15"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Sensus/CNT DES",
+      "pollster": "Instituto Sensus - Confederação Nacional do Transporte (Desempenho)",
+      "last_marginal_date": "2010-12-27",
+      "why_not_requested": "dormant: last marginal 2010-12-27"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Sensus/MDA/CNT APP",
+      "pollster": "CNT/Confederação Nacional do Transporte/MDA Pesquisa (Personal Approval)",
+      "last_marginal_date": "2016-02-15",
+      "why_not_requested": "dormant: last marginal 2016-02-15"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Sensus/MDA/CNT DES",
+      "pollster": "Sensus/MDA/CNT DES",
+      "last_marginal_date": "2015-07-16",
+      "why_not_requested": "dormant: last marginal 2015-07-16"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "VOXPOPULI",
+      "pollster": "Vox Populi",
+      "last_marginal_date": "2020-07-03",
+      "why_not_requested": "dormant: last marginal 2020-07-03"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Vox Populi DES",
+      "pollster": "Vox Populi (Desempenho)",
+      "last_marginal_date": "2010-06-20",
+      "why_not_requested": "dormant: last marginal 2010-06-20"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Vox Populi/Sensus/CNT APP",
+      "pollster": "Vox Populi/Instituto Sensus - Confederação Nacional do Transporte (Desempenho)",
+      "last_marginal_date": "2002-10-15",
+      "why_not_requested": "dormant: last marginal 2002-10-15"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "Vox Populi/Sensus/CNT DES",
+      "pollster": "Vox Populi/Instituto Sensus - Confederação Nacional do Transporte (Desempenho)",
+      "last_marginal_date": "2002-10-15",
+      "why_not_requested": "dormant: last marginal 2002-10-15"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "XP-Ipespe",
+      "pollster": "XP-Ipespe",
+      "last_marginal_date": "2023-02-14",
+      "why_not_requested": "dormant: last marginal 2023-02-14"
+    },
+    {
+      "country_key": "Brazil",
+      "series": "XP-IpespeApp",
+      "pollster": "XP-IpespeApp",
+      "last_marginal_date": "2022-10-24",
+      "why_not_requested": "dormant: last marginal 2022-10-24"
+    }
+  ]
+}

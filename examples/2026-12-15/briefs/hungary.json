@@ -1,0 +1,263 @@
+{
+  "brief_version": 1,
+  "country": "Hungary",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Hungary": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Hungary",
+      "series": "ATLAS_APP",
+      "pollster": "Atlas Intel (Approval)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of Viktor Orbán's performance as Prime Minister?",
+      "method": null,
+      "search_from": "2026-04-11",
+      "last_marginal_date": "2026-04-10",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-04-10",
+          "date_precision": "day",
+          "sample_size": 1587,
+          "positive": 42.5,
+          "neutral": null,
+          "negative": 56.9,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Hungary",
+      "series": "ATLAS_PERF",
+      "pollster": "Atlas Intel (Performance)",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "How do you evaluate Viktor Orbán's performance as Prime Minister?",
+      "method": null,
+      "search_from": "2026-04-11",
+      "last_marginal_date": "2026-04-10",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-04-10",
+          "date_precision": "day",
+          "sample_size": 1587,
+          "positive": 40.2,
+          "neutral": null,
+          "negative": 52.6,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Hungary",
+      "series": "IDEA_GOV",
+      "pollster": "IDEA Institute/Intézet (Govt. Satisfaction)",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "Elégedettség a kormány teljesítményével: Kifejezetien elégedett vagyok /I am extremely satisfied, Inkabb vagyok elégedett/I am more than satisfied, Elégedett is vagyok, meg nem is/I am satisfied, but not satisfied, Inkabb nem vagyok elégedett/I am not satisfied anymore; Egyaltalan nem vagyok elégedett/I am not satisfied at all; nem todum/I don't know",
+      "method": "Online",
+      "search_from": "2026-06-18",
+      "last_marginal_date": "2026-06-17",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-17",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 62.0,
+          "neutral": 4.0,
+          "negative": 32.0,
+          "source": "https://www.facebook.com/photo?fbid=1331327315748578&set=pb.100066139654402.-2207520000"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.facebook.com/photo?fbid=1331327315748578&set=pb.100066139654402.-2207520000"
+      ],
+      "known_source_domains": [
+        "facebook.com"
+      ]
+    },
+    {
+      "country_key": "Hungary",
+      "series": "IDEA_PM",
+      "pollster": "IDEA Institute/Intézet (PM Popularity)",
+      "office": "executive",
+      "question_type": "Sympathy",
+      "question_wording": "Kerjuk, egy-tol 5-ig terjedo skalan, hogy az alabbi politikusok mennyire szimpatikusok az On szamara! - a valaszok alapjan szamitott index Egyáltalán nem szimpatikus 0 - 100 rendkívül szimpatikus / Not at all sympathetic 0 - 100 extremely sympathetic",
+      "method": "Online",
+      "search_from": "2026-05-12",
+      "last_marginal_date": "2026-05-11",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-05-11",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.facebook.com/photo?fbid=1295279766020000&set=a.508321001382551"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.facebook.com/photo?fbid=1295279766020000&set=a.508321001382551"
+      ],
+      "known_source_domains": [
+        "facebook.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Hungary",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2018-05-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-22",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "GALLUP",
+      "pollster": "Gallup Hungary",
+      "last_marginal_date": "2014-12-15",
+      "why_not_requested": "dormant: last marginal 2014-12-15"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-02",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-06-02",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "IPSOS",
+      "pollster": "IPSOS",
+      "last_marginal_date": "2014-03-15",
+      "why_not_requested": "dormant: last marginal 2014-03-15"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "IRANYTU",
+      "pollster": "Iránytű Institute",
+      "last_marginal_date": "2017-11-30",
+      "why_not_requested": "dormant: last marginal 2017-11-30"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "MEDIANGOVAPP2",
+      "pollster": "MEDIANGOVAPP2",
+      "last_marginal_date": "2017-06-15",
+      "why_not_requested": "dormant: last marginal 2017-06-15"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "MEDIANPMAPP",
+      "pollster": "Median Opinion and Market Research Institute",
+      "last_marginal_date": "2017-06-21",
+      "why_not_requested": "dormant: last marginal 2017-06-21"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "NEZOPONTPMSAT",
+      "pollster": "Nézőpont Institute PM Satisfaction",
+      "last_marginal_date": "2022-06-13",
+      "why_not_requested": "dormant: last marginal 2022-06-13"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "NEZOPONTPMSUPP",
+      "pollster": "Nézőpont Institute PM Support",
+      "last_marginal_date": "2015-04-15",
+      "why_not_requested": "dormant: last marginal 2015-04-15"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "PEWRESEARCH",
+      "pollster": "Pew Research Center",
+      "last_marginal_date": "2022-08-03",
+      "why_not_requested": "dormant: last marginal 2022-08-03"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "PUBLICUS",
+      "pollster": "Publicus Research",
+      "last_marginal_date": "2018-02-16",
+      "why_not_requested": "dormant: last marginal 2018-02-16"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "REPUBLIKON",
+      "pollster": "Republikon Institute",
+      "last_marginal_date": "2021-10-29",
+      "why_not_requested": "dormant: last marginal 2021-10-29"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "SUNNEZOPONT",
+      "pollster": "SUNNEZOPONT",
+      "last_marginal_date": "2017-06-08",
+      "why_not_requested": "dormant: last marginal 2017-06-08"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "SUNSZAZADVEG",
+      "pollster": "Századvég Foundation (Sunday question)",
+      "last_marginal_date": "2017-12-18",
+      "why_not_requested": "dormant: last marginal 2017-12-18"
+    },
+    {
+      "country_key": "Hungary",
+      "series": "Szazadveg&Forsense",
+      "pollster": "Századvég Foundation & Forsense Institute",
+      "last_marginal_date": "2017-02-15",
+      "why_not_requested": "dormant: last marginal 2017-02-15"
+    }
+  ]
+}

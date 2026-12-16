@@ -1,0 +1,3235 @@
+{
+  "brief_version": 1,
+  "country": "United States",
+  "as_of": "2026-12-15",
+  "offices": {
+    "United States": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "United States",
+      "series": "ABCWP",
+      "pollster": "ABC News & Washington Post",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Q1. Do you approve or disapprove of the way Donald Trump is handling his job as president? Do you approve/disapprove strongly or somewhat?",
+      "method": null,
+      "search_from": "2025-04-23",
+      "last_marginal_date": "2025-04-22",
+      "typical_interval_days": 80.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-09-21",
+          "date_precision": "day",
+          "sample_size": 1006,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://projects.fivethirtyeight.com/polls/"
+        },
+        {
+          "date": "2022-11-02",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://projects.fivethirtyeight.com/polls/"
+        },
+        {
+          "date": "2023-02-01",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://projects.fivethirtyeight.com/polls/"
+        },
+        {
+          "date": "2025-04-22",
+          "date_precision": "day",
+          "sample_size": 1992,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating",
+        "https://projects.fivethirtyeight.com/polls/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://www.washingtonpost.com/context/washington-post-abc-news-poll-aug-12-15-2020/b16f1e30-c98f-4b77-ba12-9d4f0baddceb/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "washingtonpost.com",
+        "realclearpolling.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "ACTIVOTE",
+      "pollster": "ACTIVOTE",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-03-01",
+      "last_marginal_date": "2025-02-28",
+      "typical_interval_days": 29.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-07-31",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2024-08-31",
+          "date_precision": "day",
+          "sample_size": 7325,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2025-01-31",
+          "date_precision": "day",
+          "sample_size": 1182,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-02-28",
+          "date_precision": "day",
+          "sample_size": 1760,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "AP",
+      "pollster": "Associated Press",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-05-06",
+      "last_marginal_date": "2025-05-05",
+      "typical_interval_days": 29.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2020-09-14",
+          "date_precision": "day",
+          "sample_size": 1108,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://projects.fivethirtyeight.com/trump-approval-ratings/"
+        },
+        {
+          "date": "2020-10-12",
+          "date_precision": "day",
+          "sample_size": 1121,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://projects.fivethirtyeight.com/trump-approval-ratings/"
+        },
+        {
+          "date": "2024-10-20",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": ""
+        },
+        {
+          "date": "2025-05-05",
+          "date_precision": "day",
+          "sample_size": 1175,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://apnorc.org/wp-content/uploads/2020/08/August-Topline-trump-1.pdf",
+        "https://apnorc.org/wp-content/uploads/2020/07/topline_sunday_release.pdf",
+        "http://www.apnorc.org/PDFs/AP-NORC%20June%202020/topline_june2020_release2.pdf"
+      ],
+      "known_source_domains": [
+        "apnorc.org",
+        "projects.fivethirtyeight.com",
+        "mediainsight.org",
+        "realclearpolling.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "AP_NORC",
+      "pollster": "AP_NORC",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-16",
+      "last_marginal_date": "2025-09-15",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-09",
+          "date_precision": "day",
+          "sample_size": 1158,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-07-14",
+          "date_precision": "day",
+          "sample_size": 1437,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-08-25",
+          "date_precision": "day",
+          "sample_size": 1182,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": 1183,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo"
+      ],
+      "known_source_domains": [
+        "realclearpolling.com",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "ARG_adult",
+      "pollster": "American Research Group-Adult Sample",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-21",
+      "last_marginal_date": "2025-02-20",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-11-20",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo"
+        },
+        {
+          "date": "2023-12-20",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo"
+        },
+        {
+          "date": "2024-01-20",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo"
+        },
+        {
+          "date": "2025-02-20",
+          "date_precision": "day",
+          "sample_size": 1100,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://americanresearchgroup.com/economy/"
+        }
+      ],
+      "known_source_urls": [
+        "https://americanresearchgroup.com/economy/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "http://americanresearchgroup.com/economy/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "americanresearchgroup.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "AtlasIntel",
+      "pollster": "Atlas Intel",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the job Donald Trump is doing as president?",
+      "method": null,
+      "search_from": "2025-09-17",
+      "last_marginal_date": "2025-09-16",
+      "typical_interval_days": 59.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-14",
+          "date_precision": "day",
+          "sample_size": 2347,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-05-27",
+          "date_precision": "day",
+          "sample_size": 3469,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-07-18",
+          "date_precision": "day",
+          "sample_size": 1935,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-09-16",
+          "date_precision": "day",
+          "sample_size": 1066,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating",
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://projects.fivethirtyeight.com/polls/20200831_National.pdf",
+        "https://projects.fivethirtyeight.com/polls/20200203_National.pdf"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "realclearpolling.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "CBSNYT",
+      "pollster": "CBS & New York Times",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-04",
+      "last_marginal_date": "2025-10-03",
+      "typical_interval_days": 34.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-06",
+          "date_precision": "day",
+          "sample_size": 2428,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.cbsnews.com/news/cbs-news-poll-shutdown-trump-democrats-republicans/"
+        },
+        {
+          "date": "2025-07-18",
+          "date_precision": "day",
+          "sample_size": 2343,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.cbsnews.com/news/cbs-news-poll-shutdown-trump-democrats-republicans/"
+        },
+        {
+          "date": "2025-09-05",
+          "date_precision": "day",
+          "sample_size": 2385,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://www.cbsnews.com/news/cbs-news-poll-shutdown-trump-democrats-republicans/"
+        },
+        {
+          "date": "2025-10-03",
+          "date_precision": "day",
+          "sample_size": 2441,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.cbsnews.com/news/cbs-news-poll-shutdown-trump-democrats-republicans/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cbsnews.com/news/cbs-news-poll-shutdown-trump-democrats-republicans/",
+        "https://projects.fivethirtyeight.com/polls/",
+        "https://www.cbsnews.com/news/most-feel-good-about-the-economy-but-not-the-state-of-the-country-opinion-poll/",
+        "https://www.cbsnews.com/news/americans-feel-good-about-economy-and-give-trump-credit-cbs-news-poll/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "cbsnews.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "CLARITY CAMPAIGN LAB",
+      "pollster": "CLARITY CAMPAIGN LAB",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-07",
+      "last_marginal_date": "2025-02-06",
+      "typical_interval_days": 35.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-08-28",
+          "date_precision": "day",
+          "sample_size": 1238,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2024-09-24",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2024-10-23",
+          "date_precision": "day",
+          "sample_size": 1314,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2025-02-06",
+          "date_precision": "day",
+          "sample_size": 1102,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "CNBC",
+      "pollster": "CNBC/Hart Research/Public Opinion Strategies",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the job Donald Trump is doing as president?",
+      "method": null,
+      "search_from": "2025-08-04",
+      "last_marginal_date": "2025-08-03",
+      "typical_interval_days": 104.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-12-12",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo"
+        },
+        {
+          "date": "2024-08-04",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": ""
+        },
+        {
+          "date": "2025-04-13",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.cnbc.com/video/2025/08/07/cnbc-all-america-economic-survey-45-percent-approve-of-pres-trumps-handling-of-the-economy.html"
+        },
+        {
+          "date": "2025-08-03",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.cnbc.com/video/2025/08/07/cnbc-all-america-economic-survey-45-percent-approve-of-pres-trumps-handling-of-the-economy.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnbc.com/video/2025/08/07/cnbc-all-america-economic-survey-45-percent-approve-of-pres-trumps-handling-of-the-economy.html",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://pos.org/wp-content/uploads/2020/04/FI12869a-CNBC-AAES-Q1-Topline.pdf",
+        "https://pos.org/wp-content/uploads/2019/12/FI12622d-CNBC-AAES-Q4-Topline.pdf"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "cnbc.com",
+        "pos.org"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "CNN/SSRS",
+      "pollster": "CNN/SSRS",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-04-25",
+      "last_marginal_date": "2025-04-24",
+      "typical_interval_days": 46.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-28",
+          "date_precision": "day",
+          "sample_size": 2212,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-02-28",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-03-09",
+          "date_precision": "day",
+          "sample_size": 1206,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.cnn.com/2025/03/12/politics/cnn-poll-trump-economy/index.html"
+        },
+        {
+          "date": "2025-04-24",
+          "date_precision": "day",
+          "sample_size": 1678,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://www.cnn.com/2025/04/27/politics/approval-rating-trump-100-days/index.html"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cnn.com/2025/04/27/politics/approval-rating-trump-100-days/index.html",
+        "https://www.cnn.com/2025/03/12/politics/cnn-poll-trump-economy/index.html",
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "cnn.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "CO/EFFICIENT",
+      "pollster": "CO/EFFICIENT",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-18",
+      "last_marginal_date": "2025-02-17",
+      "typical_interval_days": 20.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-28",
+          "date_precision": "day",
+          "sample_size": 1570,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-02-17",
+          "date_precision": "day",
+          "sample_size": 2063,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "Cygnal",
+      "pollster": "Cygnal",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-04-04",
+      "last_marginal_date": "2025-04-03",
+      "typical_interval_days": 45.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-06-18",
+          "date_precision": "day",
+          "sample_size": 5753,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "http://www.cygn.al/cygnal-poll-nearly-30-of-voters-want-to-halt-all-immigration/"
+        },
+        {
+          "date": "2022-07-20",
+          "date_precision": "day",
+          "sample_size": 5841,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "http://www.cygn.al/cygnal-poll-nearly-30-of-voters-want-to-halt-all-immigration/"
+        },
+        {
+          "date": "2025-02-05",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-04-03",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.cygn.al/poll-democrats-continue-to-struggle-as-trump-maintains-strong-approval-even-in-light-of-tariffs/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cygn.al/poll-democrats-continue-to-struggle-as-trump-maintains-strong-approval-even-in-light-of-tariffs/",
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "http://www.cygn.al/cygnal-poll-nearly-30-of-voters-want-to-halt-all-immigration/"
+      ],
+      "known_source_domains": [
+        "cygn.al",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "Echelon",
+      "pollster": "Echelon Insights",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the way Donald Trump is handling his job as President?",
+      "method": null,
+      "search_from": "2025-02-21",
+      "last_marginal_date": "2025-02-20",
+      "typical_interval_days": 27.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-25",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": ""
+        },
+        {
+          "date": "2025-01-24",
+          "date_precision": "day",
+          "sample_size": 1024,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-02-13",
+          "date_precision": "day",
+          "sample_size": 1010,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-02-20",
+          "date_precision": "day",
+          "sample_size": 1006,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "https://projects.fivethirtyeight.com/polls/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://60p3co1nax34ovc830mr2sak-wpengine.netdna-ssl.com/wp-content/uploads/Omnibus_Release1_deck_August20201.pdf"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "60p3co1nax34ovc830mr2sak-wpengine.netdna-ssl.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "Emerson",
+      "pollster": "Emerson",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-08-27",
+      "last_marginal_date": "2025-08-26",
+      "typical_interval_days": 23.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-28",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://emersoncollegepolling.com/trump-100-days/"
+        },
+        {
+          "date": "2025-06-25",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://emersoncollegepolling.com/june-national-poll/"
+        },
+        {
+          "date": "2025-07-22",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://emersoncollegepolling.com/july-2025-national-poll/"
+        },
+        {
+          "date": "2025-08-26",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://emersoncollegepolling.com/august-2025-national/"
+        }
+      ],
+      "known_source_urls": [
+        "https://emersoncollegepolling.com/august-2025-national/",
+        "https://emersoncollegepolling.com/july-2025-national-poll/",
+        "https://emersoncollegepolling.com/june-national-poll/",
+        "https://emersoncollegepolling.com/trump-100-days/",
+        "https://emersoncollegepolling.com/national-poll-at-50-days-trumps-honeymoon-fades-as-economy-becomes-key-vulnerability/"
+      ],
+      "known_source_domains": [
+        "emersoncollegepolling.com",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "FOX",
+      "pollster": "Fox News",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-10",
+      "last_marginal_date": "2025-09-09",
+      "typical_interval_days": 35.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-21",
+          "date_precision": "day",
+          "sample_size": 1104,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.foxnews.com/official-polls/fox-news-poll-first-100-days-president-trumps-second-term"
+        },
+        {
+          "date": "2025-06-16",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://static.foxnews.com/foxnews.com/content/uploads/2025/06/fox_june-13-16-2025_national_topline_june-18-release.pdf"
+        },
+        {
+          "date": "2025-07-21",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.foxnews.com/official-polls/fox-news-poll-trump-facing-headwinds-six-month-mark"
+        },
+        {
+          "date": "2025-09-09",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://static.foxnews.com/foxnews.com/content/uploads/2025/09/fox_september-6-9-2025_national_topline_september-11-release.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://static.foxnews.com/foxnews.com/content/uploads/2025/09/fox_september-6-9-2025_national_topline_september-11-release.pdf",
+        "https://www.foxnews.com/official-polls/fox-news-poll-trump-facing-headwinds-six-month-mark",
+        "https://static.foxnews.com/foxnews.com/content/uploads/2025/06/fox_june-13-16-2025_national_topline_june-18-release.pdf",
+        "https://www.foxnews.com/official-polls/fox-news-poll-first-100-days-president-trumps-second-term",
+        "https://static.foxnews.com/foxnews.com/content/uploads/2025/03/fox_march-14-17-2025_national_topline_march-19-release.pdf"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "static.foxnews.com",
+        "foxnews.com",
+        "scribd.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "GALLUP",
+      "pollster": "Gallup",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-17",
+      "last_marginal_date": "2025-10-16",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-07-21",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://news.gallup.com/poll/692879/independents-drive-trump-approval-second-term-low.aspx"
+        },
+        {
+          "date": "2025-08-20",
+          "date_precision": "day",
+          "sample_size": 1094,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://news.gallup.com/poll/694370/trump-ratings-mood-stay-tepid-august.aspx"
+        },
+        {
+          "date": "2025-09-16",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://news.gallup.com/poll/695519/mood-subdued-crime-unity-concerns-rise.aspx"
+        },
+        {
+          "date": "2025-10-16",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://news.gallup.com/home.aspx#"
+        }
+      ],
+      "known_source_urls": [
+        "https://news.gallup.com/home.aspx#",
+        "https://news.gallup.com/poll/695519/mood-subdued-crime-unity-concerns-rise.aspx",
+        "https://news.gallup.com/poll/694370/trump-ratings-mood-stay-tepid-august.aspx",
+        "https://news.gallup.com/poll/692879/independents-drive-trump-approval-second-term-low.aspx",
+        "https://news.gallup.com/poll/692045/economic-confidence-slightly-improved-negative.aspx"
+      ],
+      "known_source_domains": [
+        "news.gallup.com",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "HARRIS",
+      "pollster": "Harris Poll",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-12-05",
+      "last_marginal_date": "2025-12-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-15",
+          "date_precision": "day",
+          "sample_size": 2204,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "Key Results – December – Harvard CAPS / Harris Poll"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": 2204,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "Key Results – December – Harvard CAPS / Harris Poll"
+        },
+        {
+          "date": "2025-11-15",
+          "date_precision": "day",
+          "sample_size": 2204,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "Key Results – December – Harvard CAPS / Harris Poll"
+        },
+        {
+          "date": "2025-12-04",
+          "date_precision": "day",
+          "sample_size": 2204,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "Key Results – December – Harvard CAPS / Harris Poll"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://harvardharrispoll.com/wp-content/uploads/2020/09/August2020_HHP_RegisteredVoters_Topline.pdf",
+        "https://harvardharrispoll.com/wp-content/uploads/2020/07/HHP_July2020_RegisteredVoters_Topline.pdf",
+        "https://theharrispoll.com/wp-content/uploads/2020/07/Wave-20_tabs_Banner-1.pdf"
+      ],
+      "known_source_domains": [
+        "harvardharrispoll.com",
+        "projects.fivethirtyeight.com",
+        "theharrispoll.com",
+        "thehill.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "HarrisX",
+      "pollster": "HarrisX-The Hill",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the job Donald Trump is doing as President of the United States?",
+      "method": null,
+      "search_from": "2025-04-11",
+      "last_marginal_date": "2025-04-10",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-20",
+          "date_precision": "day",
+          "sample_size": 2443,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 42.0,
+          "source": ""
+        },
+        {
+          "date": "2025-03-27",
+          "date_precision": "day",
+          "sample_size": 2746,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://harvardharrispoll.com/key-results-march-5/"
+        },
+        {
+          "date": "2025-04-07",
+          "date_precision": "day",
+          "sample_size": 1883,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://www.harrisx.com/content/full-harrisx-overnight-poll-tariff-findings"
+        },
+        {
+          "date": "2025-04-10",
+          "date_precision": "day",
+          "sample_size": 2286,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://harvardharrispoll.com/"
+        }
+      ],
+      "known_source_urls": [
+        "https://harvardharrispoll.com/",
+        "https://www.harrisx.com/content/full-harrisx-overnight-poll-tariff-findings",
+        "https://harvardharrispoll.com/key-results-march-5/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/"
+      ],
+      "known_source_domains": [
+        "harvardharrispoll.com",
+        "harrisx.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "IBD/TIPP",
+      "pollster": "Investor's Business Daily & TIPP Online",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-08-02",
+      "last_marginal_date": "2025-08-01",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-08-04",
+          "date_precision": "day",
+          "sample_size": 1369,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": ""
+        },
+        {
+          "date": "2023-09-01",
+          "date_precision": "day",
+          "sample_size": 1351,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": ""
+        },
+        {
+          "date": "2023-09-29",
+          "date_precision": "day",
+          "sample_size": 1378,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": ""
+        },
+        {
+          "date": "2025-08-01",
+          "date_precision": "day",
+          "sample_size": 1362,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://issuesinsights.com/2025/08/04/so-much-winning-voters-give-trumps-leadership-policies-strong-backing-in-august-ii-tipp-poll/"
+        }
+      ],
+      "known_source_urls": [
+        "https://issuesinsights.com/2025/08/04/so-much-winning-voters-give-trumps-leadership-policies-strong-backing-in-august-ii-tipp-poll/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://projects.fivethirtyeight.com/polls/20200730_National.xlsx",
+        "https://www.investors.com/politics/ibdtipp-poll-presidential-approval-direction-of-country/"
+      ],
+      "known_source_domains": [
+        "investors.com",
+        "projects.fivethirtyeight.com",
+        "issuesinsights.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "IPSOS",
+      "pollster": "IPSOS",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-04-28",
+      "last_marginal_date": "2025-04-27",
+      "typical_interval_days": 9.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-23",
+          "date_precision": "day",
+          "sample_size": 1030,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.reuters.com/world/us/majority-americans-believe-presidents-should-obey-courts-reutersipsos-poll-finds-2025-03-25/"
+        },
+        {
+          "date": "2025-04-02",
+          "date_precision": "day",
+          "sample_size": 1486,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.reuters.com/default/trump-approval-falls-43-lowest-since-returning-office-reutersipsos-poll-finds-2025-04-02/"
+        },
+        {
+          "date": "2025-04-21",
+          "date_precision": "day",
+          "sample_size": 4306,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.reuters.com/world/us/americans-sour-trumps-handling-economy-reutersipsos-poll-finds-2025-04-23/"
+        },
+        {
+          "date": "2025-04-27",
+          "date_precision": "day",
+          "sample_size": 1029,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://www.reuters.com/world/us/trumps-approval-steady-concerns-over-economy-immigration-rise-reutersipsos-poll-2025-04-29/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.reuters.com/world/us/trumps-approval-steady-concerns-over-economy-immigration-rise-reutersipsos-poll-2025-04-29/",
+        "https://www.reuters.com/world/us/americans-sour-trumps-handling-economy-reutersipsos-poll-finds-2025-04-23/",
+        "https://www.reuters.com/default/trump-approval-falls-43-lowest-since-returning-office-reutersipsos-poll-finds-2025-04-02/",
+        "https://www.reuters.com/world/us/majority-americans-believe-presidents-should-obey-courts-reutersipsos-poll-finds-2025-03-25/",
+        "https://www.reuters.com/world/us/many-americans-see-trumps-actions-economy-too-erratic-reutersipsos-poll-finds-2025-03-12/"
+      ],
+      "known_source_domains": [
+        "reuters.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "JOHN ZOGBY",
+      "pollster": "JOHN ZOGBY",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-03-02",
+      "last_marginal_date": "2025-03-01",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-01",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "MARIST",
+      "pollster": "Marist Poll",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-04-24",
+      "last_marginal_date": "2025-04-23",
+      "typical_interval_days": 5.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.992,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-10",
+          "date_precision": "day",
+          "sample_size": 2021,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": ""
+        },
+        {
+          "date": "2025-01-09",
+          "date_precision": "day",
+          "sample_size": 1387,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://maristpoll.marist.edu/polls/the-trump-administration-january-2025/"
+        },
+        {
+          "date": "2025-02-26",
+          "date_precision": "day",
+          "sample_size": 1694,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://maristpoll.marist.edu/polls/the-state-of-the-union-march-2025/"
+        },
+        {
+          "date": "2025-04-23",
+          "date_precision": "day",
+          "sample_size": 1439,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://maristpoll.marist.edu/polls/president-trumps-first-100-days-april-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://maristpoll.marist.edu/polls/president-trumps-first-100-days-april-2025/",
+        "https://maristpoll.marist.edu/polls/the-state-of-the-union-march-2025/",
+        "https://maristpoll.marist.edu/polls/the-trump-administration-january-2025/",
+        "https://maristpoll.marist.edu/wp-content/uploads/2022/03/NPR_PBS-NewsHour_Marist-Poll_USA-NOS-and-Tables_202203010901.pdf",
+        "https://maristpoll.marist.edu/wp-content/uploads/2022/02/NPR_PBS-NewsHour_Marist-Poll_USA-NOS-and-Tables_202202221451-1.pdf"
+      ],
+      "known_source_domains": [
+        "maristpoll.marist.edu",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "MCLAUGHLIN",
+      "pollster": "McLaughlin & Associates",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-19",
+      "last_marginal_date": "2025-02-18",
+      "typical_interval_days": 27.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-01-14",
+          "date_precision": "day",
+          "sample_size": 1719,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": ""
+        },
+        {
+          "date": "2024-01-31",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": ""
+        },
+        {
+          "date": "2025-01-27",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-02-18",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-app9/24/roval-ratings/",
+        "https://mclaughlinonline.com/pols/wp-content/uploads/2020/08/National-Monthly-Omnibus-August-Release-1.pdf",
+        "https://mclaughlinonline.com/pols/wp-content/uploads/2020/06/National-Monthly-Presentation-June-Release-1.pdf"
+      ],
+      "known_source_domains": [
+        "mclaughlinonline.com",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "Marquette",
+      "pollster": "Marquette Law School",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-25",
+      "last_marginal_date": "2025-09-24",
+      "typical_interval_days": 59.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-27",
+          "date_precision": "day",
+          "sample_size": 1021,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://law.marquette.edu/poll/wp-content/uploads/2025/04/MLSPSC25Toplines_NationalIssues.html#Marquette_Law_School_Supreme_Court_Poll_March_17_-_March_27,_2025"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://law.marquette.edu/poll/wp-content/uploads/2025/05/MLSPSC26PressReleaseNationalIssues.pdf"
+        },
+        {
+          "date": "2025-07-17",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://law.marquette.edu/poll/wp-content/uploads/2025/07/MLSPSCPressReleaseNationalIssues.pdf"
+        },
+        {
+          "date": "2025-09-24",
+          "date_precision": "day",
+          "sample_size": 1043,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://law.marquette.edu/poll/wp-content/uploads/2025/09/MLSPSC28PressReleaseNationalIssues.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://law.marquette.edu/poll/wp-content/uploads/2025/09/MLSPSC28PressReleaseNationalIssues.pdf",
+        "https://law.marquette.edu/poll/wp-content/uploads/2025/07/MLSPSCPressReleaseNationalIssues.pdf",
+        "https://law.marquette.edu/poll/wp-content/uploads/2025/05/MLSPSC26PressReleaseNationalIssues.pdf",
+        "https://law.marquette.edu/poll/wp-content/uploads/2025/04/MLSPSC25Toplines_NationalIssues.html#Marquette_Law_School_Supreme_Court_Poll_March_17_-_March_27,_2025",
+        "https://law.marquette.edu/poll/2025/02/13/new-marquette-law-school-poll-national-survey-finds-approval-of-u-s-supreme-court-above-50-for-first-time-since-march-2022/"
+      ],
+      "known_source_domains": [
+        "law.marquette.edu",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.98,
+        "share_with_neutral": 0.008
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-12",
+          "date_precision": "day",
+          "sample_size": 2202,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://pro.morningconsult.com/trackers/donald-trump-congress-policy-republicans-polling"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.0,
+          "neutral": 6.0,
+          "negative": 51.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://pro.morningconsult.com/trackers/donald-trump-congress-policy-republicans-polling",
+        "https://archive.ph/NOUh10",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "projects.fivethirtyeight.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "NPR",
+      "pollster": "National Public Radio",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-27",
+      "last_marginal_date": "2025-09-26",
+      "typical_interval_days": 108.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-26",
+          "date_precision": "day",
+          "sample_size": 1533,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://maristpoll.marist.edu/wp-content/uploads/2025/03/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_202502271032-1.pdf"
+        },
+        {
+          "date": "2025-04-23",
+          "date_precision": "day",
+          "sample_size": 1324,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://maristpoll.marist.edu/wp-content/uploads/2025/04/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_202504251028-2.pdf"
+        },
+        {
+          "date": "2025-06-25",
+          "date_precision": "day",
+          "sample_size": 1206,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://maristpoll.marist.edu/wp-content/uploads/2025/06/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_202506271427.pdf"
+        },
+        {
+          "date": "2025-09-26",
+          "date_precision": "day",
+          "sample_size": 1329,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://maristpoll.marist.edu/wp-content/uploads/2025/09/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_Shutdown_202509291238.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://maristpoll.marist.edu/wp-content/uploads/2025/09/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_Shutdown_202509291238.pdf",
+        "https://maristpoll.marist.edu/wp-content/uploads/2025/06/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_202506271427.pdf",
+        "https://maristpoll.marist.edu/wp-content/uploads/2025/04/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_202504251028-2.pdf",
+        "https://maristpoll.marist.edu/wp-content/uploads/2025/03/NPR_PBS-News_Marist-Poll_USA-NOS-and-Tables_202502271032-1.pdf"
+      ],
+      "known_source_domains": [
+        "maristpoll.marist.edu"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "PEW",
+      "pollster": "Pew Research Center",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-29",
+      "last_marginal_date": "2025-09-28",
+      "typical_interval_days": 68.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-13",
+          "date_precision": "day",
+          "sample_size": 3589,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/04/pp_2025-4-23_trump-100-days_topline.pdf"
+        },
+        {
+          "date": "2025-06-08",
+          "date_precision": "day",
+          "sample_size": 5044,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PP_2025-6-17_trump-immigration_topline.pdf"
+        },
+        {
+          "date": "2025-08-10",
+          "date_precision": "day",
+          "sample_size": 3554,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 60.0,
+          "source": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/08/PP_2025.8.14_Trump-approval_topline.pdf"
+        },
+        {
+          "date": "2025-09-28",
+          "date_precision": "day",
+          "sample_size": 3445,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/09/SR_25.09.30_us-leaders_topline.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/09/SR_25.09.30_us-leaders_topline.pdf",
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/08/PP_2025.8.14_Trump-approval_topline.pdf",
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PP_2025-6-17_trump-immigration_topline.pdf",
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/04/pp_2025-4-23_trump-100-days_topline.pdf",
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/02/PP_2024.7.2_views-of-trump_topline.pdf"
+      ],
+      "known_source_domains": [
+        "people-press.org",
+        "projects.fivethirtyeight.com",
+        "pewresearch.org"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "QUANTUS INSIGHTS",
+      "pollster": "QUANTUS INSIGHTS",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-09",
+      "last_marginal_date": "2025-10-08",
+      "typical_interval_days": 14.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-13",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-08-26",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-09-21",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-10-08",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating",
+        "https://quantusinsights.org/f/holding-the-line-trump%E2%80%99s-approval-amidst-a-divided-nation",
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+      ],
+      "known_source_domains": [
+        "realclearpolling.com",
+        "projects.fivethirtyeight.com",
+        "quantusinsights.org"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "QUIN",
+      "pollster": "QUIN",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-18",
+      "last_marginal_date": "2025-02-17",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-22",
+          "date_precision": "day",
+          "sample_size": 1728,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2024-12-16",
+          "date_precision": "day",
+          "sample_size": 924,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2025-01-27",
+          "date_precision": "day",
+          "sample_size": 1019,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/"
+        },
+        {
+          "date": "2025-02-17",
+          "date_precision": "day",
+          "sample_size": 1039,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/",
+        "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "QUINN",
+      "pollster": "Quinnipiac University",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-22",
+      "last_marginal_date": "2025-09-21",
+      "typical_interval_days": 27.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-24",
+          "date_precision": "day",
+          "sample_size": 979,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://poll.qu.edu/images/polling/us/us06262025_uzro63.pdf"
+        },
+        {
+          "date": "2025-07-14",
+          "date_precision": "day",
+          "sample_size": 1290,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://poll.qu.edu/images/polling/us/us07162025_ugxj29.pdf"
+        },
+        {
+          "date": "2025-08-25",
+          "date_precision": "day",
+          "sample_size": 1220,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://poll.qu.edu/images/polling/us/us08272025_ubru23.pdf"
+        },
+        {
+          "date": "2025-09-21",
+          "date_precision": "day",
+          "sample_size": 1276,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://poll.qu.edu/images/polling/us/us09242025_uzoo76.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://poll.qu.edu/images/polling/us/us09242025_uzoo76.pdf",
+        "https://poll.qu.edu/images/polling/us/us08272025_ubru23.pdf",
+        "https://poll.qu.edu/images/polling/us/us07162025_ugxj29.pdf",
+        "https://poll.qu.edu/images/polling/us/us06262025_uzro63.pdf",
+        "https://poll.qu.edu/images/polling/us/us06112025_usfa29.pdf"
+      ],
+      "known_source_domains": [
+        "poll.qu.edu",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "RMGResearch",
+      "pollster": "RMG Research",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-10",
+      "last_marginal_date": "2025-10-09",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-17",
+          "date_precision": "day",
+          "sample_size": 3000,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://napolitannews.org/jobapproval"
+        },
+        {
+          "date": "2025-09-24",
+          "date_precision": "day",
+          "sample_size": 3000,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://napolitannews.org/jobapproval"
+        },
+        {
+          "date": "2025-10-01",
+          "date_precision": "day",
+          "sample_size": 3000,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.realclearpolitics.com/docs/2025/RMG_Research_Sept_23_to_Oct_1_2025.pdf"
+        },
+        {
+          "date": "2025-10-09",
+          "date_precision": "day",
+          "sample_size": 3000,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.realclearpolitics.com/docs/2025/68e8fd4f34ec8-gcm25-1008-toplines-trump-job-approval.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.realclearpolitics.com/docs/2025/68e8fd4f34ec8-gcm25-1008-toplines-trump-job-approval.pdf",
+        "https://www.realclearpolitics.com/docs/2025/RMG_Research_Sept_23_to_Oct_1_2025.pdf",
+        "https://napolitannews.org/jobapproval",
+        "https://www.realclearpolitics.com/docs/2025/68c43392a8bc0-gcm25-0910-toplines-trump-job-approval.pdf",
+        "https://www.realclearpolitics.com/docs/2025/68bae1f7bf879-gcm25-0903-toplines-trump-job-approval.pdf"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "realclearpolitics.com",
+        "napolitannews.org"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "Rasmussen",
+      "pollster": "Rasmussen",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-04-15",
+      "last_marginal_date": "2025-04-14",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-14",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": ""
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "United States",
+      "series": "SUFFOLK",
+      "pollster": "Suffolk University",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-01-26",
+      "last_marginal_date": "2025-01-25",
+      "typical_interval_days": 83.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-03-11",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://projects.fivethirtyeight.com/polls/"
+        },
+        {
+          "date": "2024-06-30",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://projects.fivethirtyeight.com/polls/"
+        },
+        {
+          "date": "2024-08-28",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://projects.fivethirtyeight.com/polls/"
+        },
+        {
+          "date": "2025-01-25",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://projects.fivethirtyeight.com/polls/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/national/2020/9_2_2020_marginals_pdftxt.pdf",
+        "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/national/2020/7_2_2020_final_marginals_pdftxt.pdf",
+        "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/national/2020/4_28_2020_marginals_pdftxt.pdf"
+      ],
+      "known_source_domains": [
+        "suffolk.edu",
+        "projects.fivethirtyeight.com",
+        "usatoday.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "SurveyUSA",
+      "pollster": "SurveyUSA",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-17",
+      "last_marginal_date": "2025-02-16",
+      "typical_interval_days": 216.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2020-02-17",
+          "date_precision": "day",
+          "sample_size": 2768,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "http://www.surveyusa.com/client/PollReport.aspx?g=24c40113-1ab7-4171-a07d-0c0aad7020c1"
+        },
+        {
+          "date": "2024-04-22",
+          "date_precision": "day",
+          "sample_size": 1195,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2024-07-15",
+          "date_precision": "day",
+          "sample_size": 1186,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2025-02-16",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/joe-biden/",
+        "http://www.surveyusa.com/client/PollReport.aspx?g=24c40113-1ab7-4171-a07d-0c0aad7020c1"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "surveyusa.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "TIPP",
+      "pollster": "TIPP",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-03-29",
+      "last_marginal_date": "2025-03-28",
+      "typical_interval_days": 56.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-31",
+          "date_precision": "day",
+          "sample_size": 1478,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 41.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        },
+        {
+          "date": "2025-03-28",
+          "date_precision": "day",
+          "sample_size": 1452,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://tippinsights.com/alls-well-that-begins-well-tipp-poll-confirms-trumps-solid-start/"
+        }
+      ],
+      "known_source_urls": [
+        "https://tippinsights.com/alls-well-that-begins-well-tipp-poll-confirms-trumps-solid-start/",
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com",
+        "tippinsights.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "TRAFALGAR",
+      "pollster": "TRAFALGAR",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-07-24",
+      "last_marginal_date": "2025-07-23",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-01",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://insideradvantage.com/insideradvantage-trafalgar-group-joint-national-survey-trump-has-net-positive-approval-rating-that-appears-to-be-growing/"
+        },
+        {
+          "date": "2025-06-01",
+          "date_precision": "day",
+          "sample_size": 1098,
+          "positive": 54.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://www.thetrafalgargroup.org/wp-content/uploads/2025/06/Trump-Approval-Report-060225.pdf"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": 1085,
+          "positive": 54.0,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://www.thetrafalgargroup.org/wp-content/uploads/2025/06/Trump-Approval-Report-062125.pdf"
+        },
+        {
+          "date": "2025-07-23",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://insideradvantage.com/joint-insideradvantage-trafalgar-group-national-survey-majority-of-voters-approve-of-trumps-job-performance-at-six-month-mark-awareness-of-criminal-referral-starting-to-increase/"
+        }
+      ],
+      "known_source_urls": [
+        "https://insideradvantage.com/joint-insideradvantage-trafalgar-group-national-survey-majority-of-voters-approve-of-trumps-job-performance-at-six-month-mark-awareness-of-criminal-referral-starting-to-increase/",
+        "https://www.thetrafalgargroup.org/wp-content/uploads/2025/06/Trump-Approval-Report-062125.pdf",
+        "https://www.thetrafalgargroup.org/wp-content/uploads/2025/06/Trump-Approval-Report-060225.pdf",
+        "https://insideradvantage.com/insideradvantage-trafalgar-group-joint-national-survey-trump-has-net-positive-approval-rating-that-appears-to-be-growing/",
+        "https://insideradvantage.com/insideradvantage-trafalgar-group-national-survey-trump-approval-post-zelensky-meeting-and-address-to-congress-remains-up-by-five-points/"
+      ],
+      "known_source_domains": [
+        "insideradvantage.com",
+        "thetrafalgargroup.org",
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "WASHP",
+      "pollster": "Washington Post",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-09-16",
+      "last_marginal_date": "2025-09-15",
+      "typical_interval_days": 202.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "1992-04-10",
+          "date_precision": "day",
+          "sample_size": 1006,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": ""
+        },
+        {
+          "date": "1992-05-11",
+          "date_precision": "day",
+          "sample_size": 1144,
+          "positive": 40.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": ""
+        },
+        {
+          "date": "2025-02-18",
+          "date_precision": "day",
+          "sample_size": 2177,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+      ],
+      "known_source_domains": [
+        "realclearpolling.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "YOUGOV",
+      "pollster": "YOUGOV",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-13",
+      "last_marginal_date": "2025-10-12",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-09-21",
+          "date_precision": "day",
+          "sample_size": 1329,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://today.yougov.com/topics/politics/trackers/donald-trump-approval"
+        },
+        {
+          "date": "2025-09-28",
+          "date_precision": "day",
+          "sample_size": 1329,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://today.yougov.com/topics/politics/trackers/donald-trump-approval"
+        },
+        {
+          "date": "2025-10-05",
+          "date_precision": "day",
+          "sample_size": 1329,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://today.yougov.com/topics/politics/trackers/donald-trump-approval"
+        },
+        {
+          "date": "2025-10-12",
+          "date_precision": "day",
+          "sample_size": 1329,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://today.yougov.com/topics/politics/trackers/donald-trump-approval"
+        }
+      ],
+      "known_source_urls": [
+        "https://today.yougov.com/topics/politics/trackers/donald-trump-approval"
+      ],
+      "known_source_domains": [
+        "today.yougov.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "YouGov",
+      "pollster": "YouGov",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-26",
+      "last_marginal_date": "2025-02-25",
+      "typical_interval_days": 6.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-18",
+          "date_precision": "day",
+          "sample_size": 1603,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/"
+        },
+        {
+          "date": "2025-02-18",
+          "date_precision": "day",
+          "sample_size": 1451,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/"
+        },
+        {
+          "date": "2025-02-25",
+          "date_precision": "day",
+          "sample_size": 1604,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/"
+        },
+        {
+          "date": "2025-02-25",
+          "date_precision": "day",
+          "sample_size": 1444,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/",
+        "https://projects.fivethirtyeight.com/polls/approval/joe-biden/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo"
+      ],
+      "known_source_domains": [
+        "projects.fivethirtyeight.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "ZOGBY",
+      "pollster": "Zogby",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-04",
+      "last_marginal_date": "2025-02-03",
+      "typical_interval_days": 85.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-11-11",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": ""
+        },
+        {
+          "date": "2023-10-15",
+          "date_precision": "day",
+          "sample_size": 869,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": ""
+        },
+        {
+          "date": "2024-08-06",
+          "date_precision": "day",
+          "sample_size": 891,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": ""
+        },
+        {
+          "date": "2025-02-03",
+          "date_precision": "day",
+          "sample_size": 955,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://johnzogbystrategies.com/first-two-weeks-in-office-president-trumps-approval-rating-near-2024-victory-margin/"
+        }
+      ],
+      "known_source_urls": [
+        "https://johnzogbystrategies.com/first-two-weeks-in-office-president-trumps-approval-rating-near-2024-victory-margin/",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://zogbyanalytics.com/news/952-the-zogby-poll-new-trump-job-approval-numbers",
+        "https://zogbyanalytics.com/trends-over-time/770-donald-trump-job-approval-table"
+      ],
+      "known_source_domains": [
+        "zogbyanalytics.com",
+        "projects.fivethirtyeight.com",
+        "johnzogbystrategies.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "rassmussen",
+      "pollster": "Rasmussen Reports/Pulse Opinion Research",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-10-14",
+      "last_marginal_date": "2025-10-13",
+      "typical_interval_days": 7.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-08-26",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term"
+        },
+        {
+          "date": "2025-09-03",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term"
+        },
+        {
+          "date": "2025-09-23",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term"
+        },
+        {
+          "date": "2025-10-13",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.rasmussenreports.com/public_content/politics/trump_administration_second_term/trump_approval_index_history_second_term",
+        "https://projects.fivethirtyeight.com/biden-approval-rating/?ex_cid=rrpromo",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "http://www.rasmussenreports.com/public_content/politics/trump_administration/trump_approval_index_history",
+        "https://www.rasmussenreports.com/public_content/politics/trump_administration/trump_approval_index_history"
+      ],
+      "known_source_domains": [
+        "rasmussenreports.com"
+      ]
+    },
+    {
+      "country_key": "United States",
+      "series": "researchco",
+      "pollster": "Research Co.",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-01-25",
+      "last_marginal_date": "2025-01-24",
+      "typical_interval_days": 37.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-05-27",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": ""
+        },
+        {
+          "date": "2024-10-06",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2024-11-03",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/joe-biden/"
+        },
+        {
+          "date": "2025-01-24",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/"
+        }
+      ],
+      "known_source_urls": [
+        "https://projects.fivethirtyeight.com/polls/approval/donald-trump/2/",
+        "https://projects.fivethirtyeight.com/polls/approval/joe-biden/",
+        "https://projects.fivethirtyeight.com/trump-approval-ratings/",
+        "https://researchco.ca/2020/09/07/united-states-covid19-2/",
+        "https://researchco.ca/2020/08/05/united-states-covid19/"
+      ],
+      "known_source_domains": [
+        "researchco.ca",
+        "projects.fivethirtyeight.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "United States",
+      "series": "ABC",
+      "pollster": "ABC News",
+      "last_marginal_date": "2000-08-16",
+      "why_not_requested": "dormant: last marginal 2000-08-16"
+    },
+    {
+      "country_key": "United States",
+      "series": "ARG_registered",
+      "pollster": "American Research Group-Registered Voter Sample",
+      "last_marginal_date": "2024-01-20",
+      "why_not_requested": "dormant: last marginal 2024-01-20"
+    },
+    {
+      "country_key": "United States",
+      "series": "Ashcroft",
+      "pollster": "Lord Ashcroft Polls",
+      "last_marginal_date": "2024-01-29",
+      "why_not_requested": "dormant: last marginal 2024-01-29"
+    },
+    {
+      "country_key": "United States",
+      "series": "BATTLE",
+      "pollster": "BATTLE",
+      "last_marginal_date": "2017-08-15",
+      "why_not_requested": "dormant: last marginal 2017-08-15"
+    },
+    {
+      "country_key": "United States",
+      "series": "BLOOM",
+      "pollster": "Bloomberg News",
+      "last_marginal_date": "2017-07-10",
+      "why_not_requested": "dormant: last marginal 2017-07-10"
+    },
+    {
+      "country_key": "United States",
+      "series": "Benenson",
+      "pollster": "Benenson Strategy Group/GS Strategy Group",
+      "last_marginal_date": "2020-07-18",
+      "why_not_requested": "dormant: last marginal 2020-07-18"
+    },
+    {
+      "country_key": "United States",
+      "series": "CLIMATENEXUS",
+      "pollster": "Climate Nexus",
+      "last_marginal_date": "2022-06-20",
+      "why_not_requested": "dormant: last marginal 2022-06-20"
+    },
+    {
+      "country_key": "United States",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2020-12-15",
+      "why_not_requested": "dormant: last marginal 2020-12-15"
+    },
+    {
+      "country_key": "United States",
+      "series": "CNN/ORC",
+      "pollster": "CNN & ORC International",
+      "last_marginal_date": "2021-01-14",
+      "why_not_requested": "dormant: last marginal 2021-01-14"
+    },
+    {
+      "country_key": "United States",
+      "series": "CNN/SSRC",
+      "pollster": "CNN/SSRC",
+      "last_marginal_date": "2024-01-30",
+      "why_not_requested": "dormant: last marginal 2024-01-30"
+    },
+    {
+      "country_key": "United States",
+      "series": "CNNTIME",
+      "pollster": "CNN & Time Magazine",
+      "last_marginal_date": "2004-05-12",
+      "why_not_requested": "dormant: last marginal 2004-05-12"
+    },
+    {
+      "country_key": "United States",
+      "series": "COOK",
+      "pollster": "The Cook Political Report",
+      "last_marginal_date": "2006-10-26",
+      "why_not_requested": "dormant: last marginal 2006-10-26"
+    },
+    {
+      "country_key": "United States",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2016-12-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "United States",
+      "series": "Change",
+      "pollster": "Change Research",
+      "last_marginal_date": "2024-06-10",
+      "why_not_requested": "dormant: last marginal 2024-06-10"
+    },
+    {
+      "country_key": "United States",
+      "series": "Civiqs",
+      "pollster": "Civiqs",
+      "last_marginal_date": "2024-06-11",
+      "why_not_requested": "dormant: last marginal 2024-06-11"
+    },
+    {
+      "country_key": "United States",
+      "series": "Diageo",
+      "pollster": "Diageo",
+      "last_marginal_date": "2008-11-06",
+      "why_not_requested": "dormant: last marginal 2008-11-06"
+    },
+    {
+      "country_key": "United States",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-16",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "United States",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-06-16",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "United States",
+      "series": "GBAO",
+      "pollster": "GBAO",
+      "last_marginal_date": "2024-09-02",
+      "why_not_requested": "dormant: last marginal 2024-09-02"
+    },
+    {
+      "country_key": "United States",
+      "series": "GBUSA",
+      "pollster": "GBUSA",
+      "last_marginal_date": "1991-12-09",
+      "why_not_requested": "dormant: last marginal 1991-12-09"
+    },
+    {
+      "country_key": "United States",
+      "series": "GQR",
+      "pollster": "GQR Research",
+      "last_marginal_date": "2023-05-03",
+      "why_not_requested": "dormant: last marginal 2023-05-03"
+    },
+    {
+      "country_key": "United States",
+      "series": "GREEN",
+      "pollster": "Greenberg",
+      "last_marginal_date": "2007-11-29",
+      "why_not_requested": "dormant: last marginal 2007-11-29"
+    },
+    {
+      "country_key": "United States",
+      "series": "Gal/CNN/USA",
+      "pollster": "USA Today/CNN/Gallup Poll",
+      "last_marginal_date": "2009-01-09",
+      "why_not_requested": "dormant: last marginal 2009-01-09"
+    },
+    {
+      "country_key": "United States",
+      "series": "Gravis",
+      "pollster": "Gravis Marketing",
+      "last_marginal_date": "2020-10-29",
+      "why_not_requested": "dormant: last marginal 2020-10-29"
+    },
+    {
+      "country_key": "United States",
+      "series": "HART",
+      "pollster": "Hart Research Associates",
+      "last_marginal_date": "2024-01-30",
+      "why_not_requested": "dormant: last marginal 2024-01-30"
+    },
+    {
+      "country_key": "United States",
+      "series": "Hofstra",
+      "pollster": "Hofstra University",
+      "last_marginal_date": "2023-03-21",
+      "why_not_requested": "dormant: last marginal 2023-03-21"
+    },
+    {
+      "country_key": "United States",
+      "series": "IVBCSM",
+      "pollster": "IVBCSM",
+      "last_marginal_date": "2004-08-02",
+      "why_not_requested": "dormant: last marginal 2004-08-02"
+    },
+    {
+      "country_key": "United States",
+      "series": "KAISER",
+      "pollster": "Kaiser",
+      "last_marginal_date": "2020-10-12",
+      "why_not_requested": "dormant: last marginal 2020-10-12"
+    },
+    {
+      "country_key": "United States",
+      "series": "LAT",
+      "pollster": "Los Angeles Times",
+      "last_marginal_date": "2022-11-07",
+      "why_not_requested": "dormant: last marginal 2022-11-07"
+    },
+    {
+      "country_key": "United States",
+      "series": "Legar",
+      "pollster": "Legar",
+      "last_marginal_date": "2024-05-26",
+      "why_not_requested": "dormant: last marginal 2024-05-26"
+    },
+    {
+      "country_key": "United States",
+      "series": "Leger",
+      "pollster": "Leger",
+      "last_marginal_date": "2024-06-24",
+      "why_not_requested": "dormant: last marginal 2024-06-24"
+    },
+    {
+      "country_key": "United States",
+      "series": "MISC",
+      "pollster": "MISC",
+      "last_marginal_date": "2008-01-16",
+      "why_not_requested": "dormant: last marginal 2008-01-16"
+    },
+    {
+      "country_key": "United States",
+      "series": "MONMOUTH",
+      "pollster": "Monmounth University",
+      "last_marginal_date": "2023-12-04",
+      "why_not_requested": "dormant: last marginal 2023-12-04"
+    },
+    {
+      "country_key": "United States",
+      "series": "MSR Group",
+      "pollster": "MSR Group",
+      "last_marginal_date": "2020-06-07",
+      "why_not_requested": "dormant: last marginal 2020-06-07"
+    },
+    {
+      "country_key": "United States",
+      "series": "NBC",
+      "pollster": "NBC",
+      "last_marginal_date": "2021-04-20",
+      "why_not_requested": "dormant: last marginal 2021-04-20"
+    },
+    {
+      "country_key": "United States",
+      "series": "NBCWSJ",
+      "pollster": "NBC News & Wall Street Journal",
+      "last_marginal_date": "2023-12-04",
+      "why_not_requested": "dormant: last marginal 2023-12-04"
+    },
+    {
+      "country_key": "United States",
+      "series": "NES",
+      "pollster": "American National Election Study",
+      "last_marginal_date": "1994-11-09",
+      "why_not_requested": "dormant: last marginal 1994-11-09"
+    },
+    {
+      "country_key": "United States",
+      "series": "NEWSWEEK",
+      "pollster": "Newsweek",
+      "last_marginal_date": "2008-07-09",
+      "why_not_requested": "dormant: last marginal 2008-07-09"
+    },
+    {
+      "country_key": "United States",
+      "series": "NJOURNAL",
+      "pollster": "N. Journal",
+      "last_marginal_date": "2016-01-03",
+      "why_not_requested": "dormant: last marginal 2016-01-03"
+    },
+    {
+      "country_key": "United States",
+      "series": "Newsweek",
+      "pollster": "Newsweek",
+      "last_marginal_date": "2014-03-21",
+      "why_not_requested": "dormant: last marginal 2014-03-21"
+    },
+    {
+      "country_key": "United States",
+      "series": "ODFOX",
+      "pollster": "ODFOX",
+      "last_marginal_date": "2000-11-15",
+      "why_not_requested": "dormant: last marginal 2000-11-15"
+    },
+    {
+      "country_key": "United States",
+      "series": "OPTIMUS_ADULT",
+      "pollster": "Optimus-Adult Sample",
+      "last_marginal_date": "2020-07-28",
+      "why_not_requested": "dormant: last marginal 2020-07-28"
+    },
+    {
+      "country_key": "United States",
+      "series": "OPTIMUS_LIKELY",
+      "pollster": "Optimus-Likely Voter Sample",
+      "last_marginal_date": "2020-07-28",
+      "why_not_requested": "dormant: last marginal 2020-07-28"
+    },
+    {
+      "country_key": "United States",
+      "series": "Opinium",
+      "pollster": "Opinium",
+      "last_marginal_date": "2022-10-14",
+      "why_not_requested": "dormant: last marginal 2022-10-14"
+    },
+    {
+      "country_key": "United States",
+      "series": "PARKER",
+      "pollster": "PARKER",
+      "last_marginal_date": "2007-08-20",
+      "why_not_requested": "dormant: last marginal 2007-08-20"
+    },
+    {
+      "country_key": "United States",
+      "series": "PENN",
+      "pollster": "Mark Penn",
+      "last_marginal_date": "2005-01-11",
+      "why_not_requested": "dormant: last marginal 2005-01-11"
+    },
+    {
+      "country_key": "United States",
+      "series": "PPP",
+      "pollster": "Public Policy Polling",
+      "last_marginal_date": "2023-08-24",
+      "why_not_requested": "dormant: last marginal 2023-08-24"
+    },
+    {
+      "country_key": "United States",
+      "series": "PRPI",
+      "pollster": "Public Religion Research Institute",
+      "last_marginal_date": "2023-08-30",
+      "why_not_requested": "dormant: last marginal 2023-08-30"
+    },
+    {
+      "country_key": "United States",
+      "series": "PSRA",
+      "pollster": "Princeton Survey Research Associates",
+      "last_marginal_date": "2009-01-07",
+      "why_not_requested": "dormant: last marginal 2009-01-07"
+    },
+    {
+      "country_key": "United States",
+      "series": "PSRANEW",
+      "pollster": "Princeton Survey Research Associates & Newsweek",
+      "last_marginal_date": "2001-01-18",
+      "why_not_requested": "dormant: last marginal 2001-01-18"
+    },
+    {
+      "country_key": "United States",
+      "series": "RASMUSSEN",
+      "pollster": "RASMUSSEN",
+      "last_marginal_date": "2024-03-04",
+      "why_not_requested": "dormant: last marginal 2024-03-04"
+    },
+    {
+      "country_key": "United States",
+      "series": "REALCLEAR",
+      "pollster": "RealClear Opinion Research",
+      "last_marginal_date": "2019-11-21",
+      "why_not_requested": "dormant: last marginal 2019-11-21"
+    },
+    {
+      "country_key": "United States",
+      "series": "REDFIELD",
+      "pollster": "Redfield & Wilton Strategies",
+      "last_marginal_date": "2024-10-06",
+      "why_not_requested": "dormant: last marginal 2024-10-06"
+    },
+    {
+      "country_key": "United States",
+      "series": "Roanoke",
+      "pollster": "Reconnect Research/Roanoke College",
+      "last_marginal_date": "2020-06-23",
+      "why_not_requested": "dormant: last marginal 2020-06-23"
+    },
+    {
+      "country_key": "United States",
+      "series": "SaintLeoUniv",
+      "pollster": "SaintLeoUniv",
+      "last_marginal_date": "2022-03-12",
+      "why_not_requested": "dormant: last marginal 2022-03-12"
+    },
+    {
+      "country_key": "United States",
+      "series": "Selzer",
+      "pollster": "Selzer & Co.",
+      "last_marginal_date": "2024-03-17",
+      "why_not_requested": "dormant: last marginal 2024-03-17"
+    },
+    {
+      "country_key": "United States",
+      "series": "Siena",
+      "pollster": "Siena College/The New York Times Upshot",
+      "last_marginal_date": "2024-10-23",
+      "why_not_requested": "dormant: last marginal 2024-10-23"
+    },
+    {
+      "country_key": "United States",
+      "series": "SurveyMonkey",
+      "pollster": "SurveyMonkey",
+      "last_marginal_date": "2024-09-04",
+      "why_not_requested": "dormant: last marginal 2024-09-04"
+    },
+    {
+      "country_key": "United States",
+      "series": "TARR",
+      "pollster": "TARR",
+      "last_marginal_date": "2007-12-09",
+      "why_not_requested": "dormant: last marginal 2007-12-09"
+    },
+    {
+      "country_key": "United States",
+      "series": "TIME",
+      "pollster": "Time Magazine",
+      "last_marginal_date": "2008-05-05",
+      "why_not_requested": "dormant: last marginal 2008-05-05"
+    },
+    {
+      "country_key": "United States",
+      "series": "TargetSmart",
+      "pollster": "TargetSmart",
+      "last_marginal_date": "2020-05-27",
+      "why_not_requested": "dormant: last marginal 2020-05-27"
+    },
+    {
+      "country_key": "United States",
+      "series": "Time",
+      "pollster": "Time Magazine",
+      "last_marginal_date": "2013-06-10",
+      "why_not_requested": "dormant: last marginal 2013-06-10"
+    },
+    {
+      "country_key": "United States",
+      "series": "UCLA",
+      "pollster": "Democracy Fund + UCLA Nationscape",
+      "last_marginal_date": "2020-07-08",
+      "why_not_requested": "dormant: last marginal 2020-07-08"
+    },
+    {
+      "country_key": "United States",
+      "series": "USATODAY",
+      "pollster": "USA Today",
+      "last_marginal_date": "2019-03-15",
+      "why_not_requested": "dormant: last marginal 2019-03-15"
+    },
+    {
+      "country_key": "United States",
+      "series": "WIRTH",
+      "pollster": "WIRTH",
+      "last_marginal_date": "1999-08-06",
+      "why_not_requested": "dormant: last marginal 1999-08-06"
+    },
+    {
+      "country_key": "United States",
+      "series": "YANKP",
+      "pollster": "YANKP",
+      "last_marginal_date": "2001-01-10",
+      "why_not_requested": "dormant: last marginal 2001-01-10"
+    },
+    {
+      "country_key": "United States",
+      "series": "YCS",
+      "pollster": "YCS",
+      "last_marginal_date": "1992-10-20",
+      "why_not_requested": "dormant: last marginal 1992-10-20"
+    },
+    {
+      "country_key": "United States",
+      "series": "basswood",
+      "pollster": "Basswood Research",
+      "last_marginal_date": "2019-06-06",
+      "why_not_requested": "dormant: last marginal 2019-06-06"
+    },
+    {
+      "country_key": "United States",
+      "series": "georgetown",
+      "pollster": "Georgetown University/Battleground",
+      "last_marginal_date": "2022-07-20",
+      "why_not_requested": "dormant: last marginal 2022-07-20"
+    },
+    {
+      "country_key": "United States",
+      "series": "gsc",
+      "pollster": "Global Strategy Group",
+      "last_marginal_date": "2020-05-08",
+      "why_not_requested": "dormant: last marginal 2020-05-08"
+    },
+    {
+      "country_key": "United States",
+      "series": "gsc_gbao",
+      "pollster": "Global Strategy Group/GBAO (Navigator Research)",
+      "last_marginal_date": "2021-01-11",
+      "why_not_requested": "dormant: last marginal 2021-01-11"
+    },
+    {
+      "country_key": "United States",
+      "series": "gw",
+      "pollster": "George Washington University/Battleground",
+      "last_marginal_date": "2018-03-04",
+      "why_not_requested": "dormant: last marginal 2018-03-04"
+    },
+    {
+      "country_key": "United States",
+      "series": "icitizen",
+      "pollster": "icitizen",
+      "last_marginal_date": "2018-05-30",
+      "why_not_requested": "dormant: last marginal 2018-05-30"
+    },
+    {
+      "country_key": "United States",
+      "series": "selzer",
+      "pollster": "Selzer & Co.",
+      "last_marginal_date": "2023-10-14",
+      "why_not_requested": "dormant: last marginal 2023-10-14"
+    },
+    {
+      "country_key": "United States",
+      "series": "siena",
+      "pollster": "Siena College/The New York Times Upshot",
+      "last_marginal_date": "2023-12-14",
+      "why_not_requested": "dormant: last marginal 2023-12-14"
+    },
+    {
+      "country_key": "United States",
+      "series": "stleo",
+      "pollster": "Saint Leo University",
+      "last_marginal_date": "2020-02-22",
+      "why_not_requested": "dormant: last marginal 2020-02-22"
+    },
+    {
+      "country_key": "United States",
+      "series": "whitman",
+      "pollster": "Whitman Insight Strategies",
+      "last_marginal_date": "2020-06-04",
+      "why_not_requested": "dormant: last marginal 2020-06-04"
+    },
+    {
+      "country_key": "United States",
+      "series": "winston",
+      "pollster": "Winston Group",
+      "last_marginal_date": "2024-04-29",
+      "why_not_requested": "dormant: last marginal 2024-04-29"
+    }
+  ]
+}

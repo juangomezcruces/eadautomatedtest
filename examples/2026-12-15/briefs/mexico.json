@@ -1,0 +1,1559 @@
+{
+  "brief_version": 1,
+  "country": "Mexico",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Mexico": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Mexico",
+      "series": "ARIAS",
+      "pollster": "Arias Consultores",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "Como calificas el desempeno del presidente (Nombre)?",
+      "method": null,
+      "search_from": "2025-06-21",
+      "last_marginal_date": "2025-06-20",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.115
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-28",
+          "date_precision": "day",
+          "sample_size": 20556,
+          "positive": 46.2,
+          "neutral": 13.8,
+          "negative": 40.0,
+          "source": "https://revista32.mx/wp-content/uploads/2025/04/Evaluacion-Gobierno-Federal-Marzo-2025.pdf"
+        },
+        {
+          "date": "2025-04-25",
+          "date_precision": "day",
+          "sample_size": 17840,
+          "positive": 46.9,
+          "neutral": 14.1,
+          "negative": 39.0,
+          "source": "https://revista32.mx/wp-content/uploads/2025/05/Evaluacion-Gobierno-Federal-Abril-2025.pdf"
+        },
+        {
+          "date": "2025-05-30",
+          "date_precision": "day",
+          "sample_size": 15277,
+          "positive": 45.9,
+          "neutral": 12.2,
+          "negative": 41.9,
+          "source": "https://revista32.mx/wp-content/uploads/2025/06/Evaluacion-Gobierno-Federal-mayo-2025.pdf"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": 16405,
+          "positive": 48.5,
+          "neutral": 11.4,
+          "negative": 40.1,
+          "source": "https://revista32.mx/wp-content/uploads/2025/07/Evaluacion-Gobierno-Federal-Junio-2025.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://revista32.mx/wp-content/uploads/2025/07/Evaluacion-Gobierno-Federal-Junio-2025.pdf",
+        "https://revista32.mx/wp-content/uploads/2025/06/Evaluacion-Gobierno-Federal-mayo-2025.pdf",
+        "https://revista32.mx/wp-content/uploads/2025/05/Evaluacion-Gobierno-Federal-Abril-2025.pdf",
+        "https://revista32.mx/wp-content/uploads/2025/04/Evaluacion-Gobierno-Federal-Marzo-2025.pdf",
+        "https://revista32.mx/wp-content/uploads/2025/03/Evaluacion-Gobierno-Federal-Febrero-2025.pdf"
+      ],
+      "known_source_domains": [
+        "ariasconsultores.com",
+        "revista32.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "ATLASINTELAPP",
+      "pollster": "Atlas Intel Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "¿Usted aprueba o desaprueba la forma en que Claudia Sheinbaum está conduciendo el Gobierno de México?",
+      "method": null,
+      "search_from": "2026-10-08",
+      "last_marginal_date": "2026-10-07",
+      "typical_interval_days": 34.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-30",
+          "date_precision": "day",
+          "sample_size": 3535,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 38.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-08-03",
+          "date_precision": "day",
+          "sample_size": 1230,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-03",
+          "date_precision": "day",
+          "sample_size": 1961,
+          "positive": 59.0,
+          "neutral": null,
+          "negative": 35.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-10-07",
+          "date_precision": "day",
+          "sample_size": 1738,
+          "positive": 57.4,
+          "neutral": null,
+          "negative": 28.9,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://atlasintel.org/poll/latam-pulse-mexico-june-2025-2025-07-08",
+        "https://atlasintel.org/poll/latam-pulse-mexico-may-2025-2025-05-30",
+        "https://atlasintel.org/poll/latam-pulse-mexico-april-2025-2025-04-28",
+        "https://atlasintel.org/poll/latam-pulse-mexico-march-2025-2025-04-01",
+        "https://atlasintel.org/poll/latam-pulse-mexico-february-2025-2025-03-07"
+      ],
+      "known_source_domains": [
+        "atlasintel.org",
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "ATLASINTELEVAL",
+      "pollster": "Atlas Intel Evaluation",
+      "office": "executive",
+      "question_type": "Evaluación",
+      "question_wording": "¿Cuál es tu evaluación del gobierno de Claudia Sheinbaum?",
+      "method": null,
+      "search_from": "2026-10-08",
+      "last_marginal_date": "2026-10-07",
+      "typical_interval_days": 34.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.783
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-30",
+          "date_precision": "day",
+          "sample_size": 3535,
+          "positive": 39.0,
+          "neutral": 28.0,
+          "negative": 33.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-08-03",
+          "date_precision": "day",
+          "sample_size": 1230,
+          "positive": 42.0,
+          "neutral": 33.0,
+          "negative": 25.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-03",
+          "date_precision": "day",
+          "sample_size": 1961,
+          "positive": 45.0,
+          "neutral": 25.0,
+          "negative": 30.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-10-07",
+          "date_precision": "day",
+          "sample_size": 1738,
+          "positive": 46.7,
+          "neutral": 28.2,
+          "negative": 25.2,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://atlasintel.org/poll/latam-pulse-mexico-june-2025-2025-07-08",
+        "https://atlasintel.org/poll/latam-pulse-mexico-may-2025-2025-05-30",
+        "https://atlasintel.org/poll/latam-pulse-mexico-april-2025-2025-04-28",
+        "https://atlasintel.org/poll/latam-pulse-mexico-march-2025-2025-04-01",
+        "https://atlasintel.org/poll/latam-pulse-mexico-february-2025-2025-03-07"
+      ],
+      "known_source_domains": [
+        "atlasintel.org",
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "ATLASINTELIMAGEN",
+      "pollster": "Atlas Intel Image",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Tiene una imagen positiva o negativa de [Presidente]?",
+      "method": null,
+      "search_from": "2025-06-28",
+      "last_marginal_date": "2025-06-27",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.444
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-20",
+          "date_precision": "day",
+          "sample_size": 2753,
+          "positive": 61.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-mexico-march-2025-2025-04-01"
+        },
+        {
+          "date": "2025-04-20",
+          "date_precision": "day",
+          "sample_size": 1601,
+          "positive": 67.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-mexico-april-2025-2025-04-28"
+        },
+        {
+          "date": "2025-05-19",
+          "date_precision": "day",
+          "sample_size": 1898,
+          "positive": 71.0,
+          "neutral": null,
+          "negative": 27.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-mexico-may-2025-2025-05-30"
+        },
+        {
+          "date": "2025-06-27",
+          "date_precision": "day",
+          "sample_size": 4907,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": 36.0,
+          "source": "https://atlasintel.org/poll/latam-pulse-mexico-june-2025-2025-07-08"
+        }
+      ],
+      "known_source_urls": [
+        "https://atlasintel.org/poll/latam-pulse-mexico-june-2025-2025-07-08",
+        "https://atlasintel.org/poll/latam-pulse-mexico-may-2025-2025-05-30",
+        "https://atlasintel.org/poll/latam-pulse-mexico-april-2025-2025-04-28",
+        "https://atlasintel.org/poll/latam-pulse-mexico-march-2025-2025-04-01",
+        "https://atlasintel.org/poll/latam-pulse-mexico-february-2025-2025-03-07"
+      ],
+      "known_source_domains": [
+        "atlasintel.org",
+        "cdn.atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "BUENDIA",
+      "pollster": "Buendía & Laredo/Marquez (Trabajo)",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "En términos generales, ¿usted aprueba o reprueba el trabajo que está haciendo Enrique Peña como Presidente de la República? aprueba v. ni aprueba ni reaprueba",
+      "method": null,
+      "search_from": "2025-08-26",
+      "last_marginal_date": "2025-08-25",
+      "typical_interval_days": 90.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.838
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 80.0,
+          "neutral": 4.0,
+          "negative": 11.0,
+          "source": "https://buendiaymarquez.org/wp-content/uploads/2025/06/2505_APROBACION.pdf"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 75.0,
+          "neutral": 5.0,
+          "negative": 15.0,
+          "source": "https://buendiaymarquez.org/wp-content/uploads/2025/06/2505_APROBACION.pdf"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 73.0,
+          "neutral": 8.0,
+          "negative": 14.0,
+          "source": "https://buendiaymarquez.org/wp-content/uploads/2025/06/2505_APROBACION.pdf"
+        },
+        {
+          "date": "2025-08-25",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 70.0,
+          "neutral": 7.0,
+          "negative": 18.0,
+          "source": "https://buendiaymarquez.org/2508-aprobacion/"
+        }
+      ],
+      "known_source_urls": [
+        "https://buendiaymarquez.org/2508-aprobacion/",
+        "https://buendiaymarquez.org/wp-content/uploads/2025/06/2505_APROBACION.pdf",
+        "https://buendiaymarquez.org/2408-aprobacion/",
+        "https://oraculus.mx/aprobacion-presidencial/",
+        "https://buendiaymarquez.org/wp-content/uploads/2021/08/210825_APROBACION.pdf"
+      ],
+      "known_source_domains": [
+        "oraculus.mx",
+        "buendiaymarquez.org",
+        "eluniversal.com.mx",
+        "celag.org"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CB GLOBAL DATA",
+      "pollster": "CB GLOBAL DATA",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-13",
+      "last_marginal_date": "2026-11-12",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 69.8,
+          "neutral": 4.7,
+          "negative": 25.5,
+          "source": "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/noviembre-2026-ranking-presidentes-de-latinoamerica/"
+      ],
+      "known_source_domains": [
+        "cbglobaldata.com"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CB GlOBAL DATA",
+      "pollster": "CB GlOBAL DATA",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-12",
+      "last_marginal_date": "2026-10-11",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.5,
+          "neutral": 2.9,
+          "negative": 28.4,
+          "source": "https://cbglobaldata.com/agosto-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-09-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 69.0,
+          "neutral": 2.7,
+          "negative": 28.3,
+          "source": "https://cbglobaldata.com/septiembre-2026-ranking-presidentes-de-latinoamerica/"
+        },
+        {
+          "date": "2026-10-11",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 69.3,
+          "neutral": 3.1,
+          "negative": 27.6,
+          "source": "https://cbglobaldata.com/octubre-2026-ranking-presidentes-de-latinoamerica/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbglobaldata.com/octubre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/septiembre-2026-ranking-presidentes-de-latinoamerica/",
+        "https://cbglobaldata.com/agosto-2026-ranking-presidentes-de-latinoamerica/"
+      ],
+      "known_source_domains": [
+        "cbglobaldata.com"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "Covarrubias",
+      "pollster": "Covarrubias y Asociados",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "¿Usted aprueba o desaprueba el desempeno del Presidente[NOMBRE]? Aprueba, ni aprueba ni desaprueba, desprueba",
+      "method": null,
+      "search_from": "2025-01-16",
+      "last_marginal_date": "2025-01-15",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 74.0,
+          "neutral": null,
+          "negative": 10.0,
+          "source": "https://www.sinembargo.mx/4603207/covarrubias-y-asociados-74-aprueba-gestion-de-sheinbaum-a-100-dias-de-su-gobierno/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.sinembargo.mx/4603207/covarrubias-y-asociados-74-aprueba-gestion-de-sheinbaum-a-100-dias-de-su-gobierno/"
+      ],
+      "known_source_domains": [
+        "sinembargo.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "DEMOSCOPIADIGITAL",
+      "pollster": "Demoscopia Digital",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Aprueba v. Desaprueba",
+      "method": null,
+      "search_from": "2026-02-28",
+      "last_marginal_date": "2026-02-27",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.171
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-29",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 73.7,
+          "neutral": 6.7,
+          "negative": 11.4,
+          "source": "https://lajornadaestadodemexico.com/sheinbaum-73-7-de-aprobacion-noviembre/"
+        },
+        {
+          "date": "2025-12-30",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 74.2,
+          "neutral": 6.2,
+          "negative": 10.5,
+          "source": "https://lajornadaestadodemexico.com/sheinbaum-inicia-2026-con-74-2-de-aprobacion-ciudadana-demoscopia-digital/"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 74.9,
+          "neutral": 5.7,
+          "negative": 11.2,
+          "source": "https://lajornadaestadodemexico.com/sheinbaum-inicia-2026-74-9-aprobacion/"
+        },
+        {
+          "date": "2026-02-27",
+          "date_precision": "day",
+          "sample_size": 1067,
+          "positive": 76.8,
+          "neutral": 5.4,
+          "negative": 10.3,
+          "source": "https://lajornadaestadodemexico.com/sheinbaum-alcanza-76-8-y-consolida-el-respaldo-nacional/"
+        }
+      ],
+      "known_source_urls": [
+        "https://lajornadaestadodemexico.com/sheinbaum-alcanza-76-8-y-consolida-el-respaldo-nacional/",
+        "https://lajornadaestadodemexico.com/sheinbaum-inicia-2026-74-9-aprobacion/",
+        "https://lajornadaestadodemexico.com/sheinbaum-inicia-2026-con-74-2-de-aprobacion-ciudadana-demoscopia-digital/",
+        "https://lajornadaestadodemexico.com/sheinbaum-73-7-de-aprobacion-noviembre/",
+        "https://ljz.mx/10/11/2025/logra-claudia-sheinbaum-pardo-aprobacion-ciudadana-del-79-2/"
+      ],
+      "known_source_domains": [
+        "demoscopiadigital.com",
+        "lajornadaestadodemexico.com",
+        "pbs.twimg.com",
+        "static.lajornadahidalgo.com",
+        "ljz.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "DEMOTECNIATRAB",
+      "pollster": "Demotécnia (Trabajo)",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "¿Usted aprueba o desaprueba el trabajo del Presidente [NOMBRE]?",
+      "method": null,
+      "search_from": "2025-09-16",
+      "last_marginal_date": "2025-09-15",
+      "typical_interval_days": 36.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.333
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-05-19",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 75.0,
+          "neutral": null,
+          "negative": 14.0,
+          "source": "https://www.demotecnia.com.mx/encuesta-nacional-mayo-2024/"
+        },
+        {
+          "date": "2024-08-23",
+          "date_precision": "day",
+          "sample_size": 1015,
+          "positive": 73.0,
+          "neutral": null,
+          "negative": 22.0,
+          "source": "https://www.demotecnia.com.mx/fin-de-sexenio-amlo/"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 80.0,
+          "neutral": null,
+          "negative": 10.0,
+          "source": "https://www.demotecnia.com.mx/encuesta-nacional-enero-2025/"
+        },
+        {
+          "date": "2025-09-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 74.0,
+          "neutral": null,
+          "negative": 15.0,
+          "source": "https://www.demotecnia.com.mx/estudio-nacional-evaluacion-de-gestion-septiembre-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.demotecnia.com.mx/estudio-nacional-evaluacion-de-gestion-septiembre-2025/",
+        "https://www.demotecnia.com.mx/encuesta-nacional-enero-2025/",
+        "https://www.demotecnia.com.mx/fin-de-sexenio-amlo/",
+        "https://www.demotecnia.com.mx/encuesta-nacional-mayo-2024/",
+        "https://interactivos.eluniversal.com.mx/2024/encuesta-nal-opinion-publica-nov/"
+      ],
+      "known_source_domains": [
+        "demotecnia.com.mx",
+        "interactivos.eluniversal.com.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "El Financiero",
+      "pollster": "El Financiero",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-21",
+      "last_marginal_date": "2026-10-20",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-07-25",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 67.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "https://www.elfinanciero.com.mx/encuestas-ef/2026/08/03/mantiene-sheinbaum-aprobacion-consistente-en-julio-encuesta-ef/"
+        },
+        {
+          "date": "2026-08-23",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 68.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://www.elfinanciero.com.mx/nacional/2026/09/01/mantiene-sheinbaum-aprobacion-de-68-en-agosto-encuesta-ef/"
+        },
+        {
+          "date": "2026-09-20",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 70.0,
+          "neutral": null,
+          "negative": 30.0,
+          "source": "https://www.elfinanciero.com.mx/nacional/2026/10/01/aprueba-70-a-la-presidenta-sheinbaum-en-su-segundo-ano-encuesta-ef/"
+        },
+        {
+          "date": "2026-10-20",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 69.0,
+          "neutral": null,
+          "negative": 31.0,
+          "source": "https://www.elfinanciero.com.mx/nacional/2026/11/03/aprobacion-de-69-a-sheinbaum-en-octubre-encuesta-ef/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.elfinanciero.com.mx/nacional/2026/11/03/aprobacion-de-69-a-sheinbaum-en-octubre-encuesta-ef/",
+        "https://www.elfinanciero.com.mx/nacional/2026/10/01/aprueba-70-a-la-presidenta-sheinbaum-en-su-segundo-ano-encuesta-ef/",
+        "https://www.elfinanciero.com.mx/nacional/2026/09/01/mantiene-sheinbaum-aprobacion-de-68-en-agosto-encuesta-ef/",
+        "https://www.elfinanciero.com.mx/encuestas-ef/2026/08/03/mantiene-sheinbaum-aprobacion-consistente-en-julio-encuesta-ef/",
+        "https://www.elfinanciero.com.mx/nacional/2026/07/06/aprobacion-a-sheinbaum-registra-68-por-ciento-en-junio-encuesta-ef/"
+      ],
+      "known_source_domains": [
+        "elfinanciero.com.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "ElFinanciero",
+      "pollster": "El Financiero",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "En general, ¿usted aprueba o desaprueba el trabajo que está haciendo Andrés Manuel López Obrador como presidente de México?",
+      "method": null,
+      "search_from": "2025-09-23",
+      "last_marginal_date": "2025-09-22",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-23",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 76.0,
+          "neutral": null,
+          "negative": 22.0,
+          "source": "https://www.elfinanciero.com.mx/nacional/2025/06/30/obtiene-sheinbaum-76-de-aprobacion-en-junio/"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 75.0,
+          "neutral": null,
+          "negative": 24.0,
+          "source": "https://www.elfinanciero.com.mx/nacional/2025/08/04/en-julio-sheinbaum-recibe-una-aprobacion-de-75/"
+        },
+        {
+          "date": "2025-08-25",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 74.0,
+          "neutral": null,
+          "negative": 26.0,
+          "source": "https://www.elfinanciero.com.mx/nacional/2025/09/01/sheinbaum-llega-a-su-primer-informe-con-74-de-aprobacion/"
+        },
+        {
+          "date": "2025-09-22",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 73.0,
+          "neutral": null,
+          "negative": 27.0,
+          "source": "https://www.elfinanciero.com.mx/nacional/2025/09/29/sheinbaum-cumple-su-primer-ano-con-73-de-aprobacion/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.elfinanciero.com.mx/nacional/2025/09/29/sheinbaum-cumple-su-primer-ano-con-73-de-aprobacion/",
+        "https://www.elfinanciero.com.mx/nacional/2025/09/01/sheinbaum-llega-a-su-primer-informe-con-74-de-aprobacion/",
+        "https://www.elfinanciero.com.mx/nacional/2025/08/04/en-julio-sheinbaum-recibe-una-aprobacion-de-75/",
+        "https://www.elfinanciero.com.mx/nacional/2025/06/30/obtiene-sheinbaum-76-de-aprobacion-en-junio/",
+        "https://www.elfinanciero.com.mx/nacional/2025/05/28/encuesta-el-financiero-claudia-sheinbaum-obtiene-77-por-ciento-de-aprobacion-en-mayo-2025/"
+      ],
+      "known_source_domains": [
+        "elfinanciero.com.mx",
+        "oraculus.mx",
+        "nacion321.com",
+        "sinembargo.mx",
+        "zonafranca.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "Enkoll",
+      "pollster": "Enkoll",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-08-30",
+      "last_marginal_date": "2026-08-29",
+      "typical_interval_days": 46.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.2
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-01",
+          "date_precision": "day",
+          "sample_size": 1201,
+          "positive": 74.0,
+          "neutral": null,
+          "negative": 24.0,
+          "source": "https://www.enkoll.com/wp-content/uploads/2025/12/APROBACION-PRESIDENCIAL-DE-CLAUDIA-SHEINBAUM-041225.pdf"
+        },
+        {
+          "date": "2026-02-28",
+          "date_precision": "day",
+          "sample_size": 1210,
+          "positive": 75.0,
+          "neutral": 5.0,
+          "negative": 20.0,
+          "source": "https://www.enkoll.com/wp-content/uploads/2026/03/APROBACION-PRESIDENCIAL-DE-CLAUDIA-SHEINBAUM-040326.pdf"
+        },
+        {
+          "date": "2026-05-19",
+          "date_precision": "day",
+          "sample_size": 1207,
+          "positive": 68.0,
+          "neutral": null,
+          "negative": 27.0,
+          "source": "https://www.enkoll.com/wp-content/uploads/2026/05/APROBACION-PRESIDENCIAL-DE-CLAUDIA-SHEINBAUM-270526.pdf"
+        },
+        {
+          "date": "2026-08-29",
+          "date_precision": "day",
+          "sample_size": 1205,
+          "positive": 69.0,
+          "neutral": null,
+          "negative": 26.0,
+          "source": "https://www.enkoll.com/wp-content/uploads/2026/09/APROBACION-DE-CLAUDIA-SHEINBAUM-SEGUNDO-INFORME-DE-GOBIERNO-020926.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.enkoll.com/wp-content/uploads/2026/09/APROBACION-DE-CLAUDIA-SHEINBAUM-SEGUNDO-INFORME-DE-GOBIERNO-020926.pdf",
+        "https://www.enkoll.com/wp-content/uploads/2026/05/APROBACION-PRESIDENCIAL-DE-CLAUDIA-SHEINBAUM-270526.pdf",
+        "https://www.enkoll.com/wp-content/uploads/2026/03/APROBACION-PRESIDENCIAL-DE-CLAUDIA-SHEINBAUM-040326.pdf",
+        "https://www.enkoll.com/wp-content/uploads/2025/12/APROBACION-PRESIDENCIAL-DE-CLAUDIA-SHEINBAUM-041225.pdf",
+        "https://www.enkoll.com/?s=aprobacion+presidencial&Buscar=Buscar"
+      ],
+      "known_source_domains": [
+        "enkoll.com",
+        "oraculus.mx",
+        "news.gallup.com"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "MITOFSKY-ECONOMISTA",
+      "pollster": "Mitofksy/El Economista (Monthly Average)",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-03-16",
+      "last_marginal_date": "2026-03-15",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.012
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": 130556,
+          "positive": 69.5,
+          "neutral": null,
+          "negative": 29.7,
+          "source": "https://www.mitofsky.mx/post/la-presidenta-claudia-sheinbaum-conserva-aprobaci%C3%B3n-al-llegar-a-su-quinto-trimestre"
+        },
+        {
+          "date": "2026-01-15",
+          "date_precision": "day",
+          "sample_size": 67682,
+          "positive": 69.2,
+          "neutral": null,
+          "negative": 30.6,
+          "source": "https://www.mitofsky.mx/post/la-aprobacion-presidencial-resiste-la-cuesta-de-enero-2026"
+        },
+        {
+          "date": "2026-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 69.1,
+          "neutral": null,
+          "negative": 30.8,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "sample_size": 59548,
+          "positive": 68.4,
+          "neutral": null,
+          "negative": 31.2,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.mitofsky.mx/post/la-aprobacion-presidencial-resiste-la-cuesta-de-enero-2026",
+        "https://www.mitofsky.mx/post/la-presidenta-claudia-sheinbaum-conserva-aprobaci%C3%B3n-al-llegar-a-su-quinto-trimestre",
+        "https://www.eleconomista.com.mx/politica/popularidad-presidenta-sheinbaum-noviembre-mantiene-20251209-790317.html",
+        "https://www.mitofsky.mx/post/13-meses-de-gobierno-sheinbaum-resiste-pese-a-retos-octubre-2025",
+        "https://www.mitofsky.mx/post/aprobacion-sheinbaum-al-llegar-a-su-primer-ano-de-gobierno-septiembre-2025"
+      ],
+      "known_source_domains": [
+        "mitofsky.mx",
+        "elsoberanodelnorte.com",
+        "eleconomista.com.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult Global Leader Approval Tracker",
+      "office": "executive",
+      "question_type": "approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-02-09",
+      "last_marginal_date": "2026-02-08",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.041
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": 7.0,
+          "negative": 49.0,
+          "source": "https://archive.ph/0b9Jg"
+        },
+        {
+          "date": "2026-02-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.0,
+          "neutral": 8.0,
+          "negative": 46.0,
+          "source": "https://pro.morningconsult.com/trackers/global-leader-approval"
+        }
+      ],
+      "known_source_urls": [
+        "https://pro.morningconsult.com/trackers/global-leader-approval",
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh9",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "morningconsult.com",
+        "archive.ph",
+        "statista.com",
+        "pollitik.slack.com"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "PARAMETRIA",
+      "pollster": "Parametría (Trabajo)",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "En general, ¿usted aprueba o desaprueba la forma en que el Presidente [NOMBRE] realiza su trabajo? aprueba v. desaprueba",
+      "method": null,
+      "search_from": "2026-09-16",
+      "last_marginal_date": "2026-09-15",
+      "typical_interval_days": 76.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.994,
+        "share_with_neutral": 0.034
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 65.0,
+          "neutral": null,
+          "negative": 31.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-06-03",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": 36.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-08-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2026-09-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 62.0,
+          "neutral": null,
+          "negative": 36.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://parametria.com.mx/la-aprobacion-presidencial-expectativa-o-logro/",
+        "https://oraculus.mx/aprobacion-presidencial/",
+        "https://parametria.com.mx/wp-content/uploads/2022/09/Slide1.jpg",
+        "https://parametria.com.mx/la-aprobacion-presidencial-en-tiempos-de-pandemia/",
+        "https://parametria.com.mx/tercer-informe-y-el-mundo-de-las-percepciones/"
+      ],
+      "known_source_domains": [
+        "parametria.com.mx",
+        "oraculus.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "PEW",
+      "pollster": "Pew Research",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": "Very favorable, somewhat favorable, somewhat unfavorable, very unfavorable",
+      "method": null,
+      "search_from": "2026-04-11",
+      "last_marginal_date": "2026-04-10",
+      "typical_interval_days": 381.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-25",
+          "date_precision": "day",
+          "sample_size": 1050,
+          "positive": 83.0,
+          "neutral": null,
+          "negative": 15.0,
+          "source": "https://www.pewresearch.org/short-reads/2025/05/22/ahead-of-mexicos-first-ever-judicial-elections-most-mexicans-approve-of-the-law-that-implemented-them/"
+        },
+        {
+          "date": "2026-04-10",
+          "date_precision": "day",
+          "sample_size": 1017,
+          "positive": 64.0,
+          "neutral": null,
+          "negative": 35.0,
+          "source": "https://www.pewresearch.org/short-reads/2026/07/16/mexicans-view-president-claudia-sheinbaum-favorably-but-less-so-than-in-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.pewresearch.org/short-reads/2026/07/16/mexicans-view-president-claudia-sheinbaum-favorably-but-less-so-than-in-2025/",
+        "https://www.pewresearch.org/short-reads/2025/05/22/ahead-of-mexicos-first-ever-judicial-elections-most-mexicans-approve-of-the-law-that-implemented-them/"
+      ],
+      "known_source_domains": [
+        "pewresearch.org"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "UNIVERSAL",
+      "pollster": "El Universal (Trabajo)",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "¿Aprueba o desaprueba la forma como [NOMBRE] está haciendo su trabajo como Presidente de la República? ApruebaTotalmente, Aprueba Algo, Desaprueba Algo, Desaprueba Totalmente",
+      "method": null,
+      "search_from": "2025-05-16",
+      "last_marginal_date": "2025-05-15",
+      "typical_interval_days": 91.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.289
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-02",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 77.0,
+          "neutral": 3.0,
+          "negative": 13.0,
+          "source": "https://www.eluniversal.com.mx/nacion/amlo-se-va-con-73-de-aprobacion/"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 80.0,
+          "neutral": 4.0,
+          "negative": 11.0,
+          "source": "https://www.eluniversal.com.mx/nacion/amlo-se-va-con-73-de-aprobacion/"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 75.0,
+          "neutral": 5.0,
+          "negative": 15.0,
+          "source": "https://www.eluniversal.com.mx/nacion/amlo-se-va-con-73-de-aprobacion/"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 73.0,
+          "neutral": 8.0,
+          "negative": 14.0,
+          "source": "https://www.eluniversal.com.mx/nacion/amlo-se-va-con-73-de-aprobacion/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.eluniversal.com.mx/nacion/amlo-se-va-con-73-de-aprobacion/",
+        "https://www.eluniversal.com.mx/nacion/aprobacion-de-lopez-obrador-sin-sobresaltos",
+        "https://www.eluniversal.com.mx/nacion/mantiene-amlo-aprobacion-ciudadana-encuesta",
+        "https://politica.expansion.mx/presidencia/2021/12/01/popularidad-aprobacion-amlo-2021",
+        "https://regeneracion.mx/encuesta-de-el-universal-subraya-68-de-respaldo-ciudadano-para-amlo/"
+      ],
+      "known_source_domains": [
+        "eluniversal.com.mx",
+        "interactivo.eluniversal.com.mx",
+        "elsiglodetorreon.com.mx",
+        "oraculus.mx",
+        "regeneracion.mx"
+      ]
+    },
+    {
+      "country_key": "Mexico",
+      "series": "VARELAyASOC",
+      "pollster": "Varela y Asocidados",
+      "office": "executive",
+      "question_type": "Trabajo",
+      "question_wording": "¿Aprueba o desaprueba la forma en la que ... hizo o estáhaciendo su trabajo como Presidenta de la República?",
+      "method": null,
+      "search_from": "2026-09-13",
+      "last_marginal_date": "2026-09-12",
+      "typical_interval_days": 116.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 67.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "https://www.varelayasociados.com.mx/_files/ugd/026eb1_7f1d979904fe4730b59cd67fa7099d2f.pdf"
+        },
+        {
+          "date": "2026-03-28",
+          "date_precision": "day",
+          "sample_size": 1080,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": 36.0,
+          "source": "https://www.varelayasociados.com.mx/_files/ugd/026eb1_a2d4d0f89a08467687920f60a60f3f5c.pdf"
+        },
+        {
+          "date": "2026-05-31",
+          "date_precision": "day",
+          "sample_size": 873,
+          "positive": 57.0,
+          "neutral": null,
+          "negative": 37.0,
+          "source": "https://www.varelayasociados.com.mx/_files/ugd/026eb1_7f1d979904fe4730b59cd67fa7099d2f.pdf"
+        },
+        {
+          "date": "2026-09-12",
+          "date_precision": "day",
+          "sample_size": 600,
+          "positive": 68.0,
+          "neutral": null,
+          "negative": 29.0,
+          "source": "https://www.varelayasociados.com.mx/_files/ugd/026eb1_e8cd68f17142404298027fd91b43c9ee.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.varelayasociados.com.mx/_files/ugd/026eb1_e8cd68f17142404298027fd91b43c9ee.pdf",
+        "https://www.varelayasociados.com.mx/_files/ugd/026eb1_7f1d979904fe4730b59cd67fa7099d2f.pdf",
+        "https://www.varelayasociados.com.mx/_files/ugd/026eb1_a2d4d0f89a08467687920f60a60f3f5c.pdf",
+        "https://www.varelayasociados.com.mx/_files/ugd/026eb1_ad5534f8cb104ed3949f41b4133e2db6.pdf",
+        "https://oraculus.mx/aprobacion-presidencial/"
+      ],
+      "known_source_domains": [
+        "oraculus.mx",
+        "varelayasociados.com.mx"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Mexico",
+      "series": "ARCOP2",
+      "pollster": "Analisis de Resultados de Comunicación y Opinión Pública (2)",
+      "last_marginal_date": "2006-11-15",
+      "why_not_requested": "dormant: last marginal 2006-11-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "ARCOP3",
+      "pollster": "Analisis de Resultados de Comunicación y Opinión Pública (3)",
+      "last_marginal_date": "2006-11-15",
+      "why_not_requested": "dormant: last marginal 2006-11-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "ARCOP4",
+      "pollster": "Analisis de Resultados de Comunicación y Opinión Pública (4)",
+      "last_marginal_date": "2019-05-14",
+      "why_not_requested": "dormant: last marginal 2019-05-14"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "BECERRA_MIZUNO",
+      "pollster": "LatinUs Becerra Mizumo y Asoc.",
+      "last_marginal_date": "2026-05-12",
+      "why_not_requested": "not due: 217 days since last, next expected after 244"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "BERUMEN",
+      "pollster": "Berumen (Trabajo)",
+      "last_marginal_date": "2024-04-04",
+      "why_not_requested": "dormant: last marginal 2024-04-04"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "BGCACUERDO",
+      "pollster": "BGC Beltrán, Juárez y Asociados (Gobernar)",
+      "last_marginal_date": "2022-03-25",
+      "why_not_requested": "dormant: last marginal 2022-03-25"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "BGCCALIF",
+      "pollster": "BGC Beltrán, Juárez y Asociados (Gestión)",
+      "last_marginal_date": "2007-11-08",
+      "why_not_requested": "dormant: last marginal 2007-11-08"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "BGCMANEJ",
+      "pollster": "BGC Beltrán, Juárez y Asociados (Manejando)",
+      "last_marginal_date": "2005-05-03",
+      "why_not_requested": "dormant: last marginal 2005-05-03"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CELAG_IMG",
+      "pollster": "CELAG (Imagen)",
+      "last_marginal_date": "2023-08-15",
+      "why_not_requested": "dormant: last marginal 2023-08-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CESOP",
+      "pollster": "Centro de Estudios Sociales y de Opinión Pública (Trabajo)",
+      "last_marginal_date": "2018-01-15",
+      "why_not_requested": "dormant: last marginal 2018-01-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CID-Gallup (Gestión)",
+      "last_marginal_date": "2023-09-15",
+      "why_not_requested": "dormant: last marginal 2023-09-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CIDGALLUPFAV",
+      "pollster": "CID-Gallup (Opinión)",
+      "last_marginal_date": "2023-09-15",
+      "why_not_requested": "dormant: last marginal 2023-09-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CIMAS2DESM",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CIMASIGMA2APP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-03-15",
+      "why_not_requested": "dormant: last marginal 2011-03-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2018-07-15",
+      "why_not_requested": "dormant: last marginal 2018-07-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "COVARRUBIAS",
+      "pollster": "Covarrubias y Asociados",
+      "last_marginal_date": "2024-05-24",
+      "why_not_requested": "dormant: last marginal 2024-05-24"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems",
+      "last_marginal_date": "2025-01-05",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "DEMOTECNIADES",
+      "pollster": "Demotécnia (Desempeño)",
+      "last_marginal_date": "2023-08-06",
+      "why_not_requested": "dormant: last marginal 2023-08-06"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "DEMOTECNIAGOB",
+      "pollster": "Demotécnia (Gobernar)",
+      "last_marginal_date": "2022-08-22",
+      "why_not_requested": "dormant: last marginal 2022-08-22"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-21",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-09-15",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "GEAISA_APP",
+      "pollster": "Grupo de Economistas y Asociados & Indagaciones y Soluciones Avanzadas, S.C. (Labor)",
+      "last_marginal_date": "2024-05-26",
+      "why_not_requested": "dormant: last marginal 2024-05-26"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "GEAISA_CAL",
+      "pollster": "Grupo de Economistas y Asociados & Indagaciones y Soluciones Avanzadas, S.C. (Rate Labor 3)",
+      "last_marginal_date": "2017-10-15",
+      "why_not_requested": "dormant: last marginal 2017-10-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "GEAISA_IMP",
+      "pollster": "Grupo de Economistas y Asociados & Indagaciones y Soluciones Avanzadas, S.C. (Gobernar)",
+      "last_marginal_date": "2021-09-05",
+      "why_not_requested": "dormant: last marginal 2021-09-05"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "GEAISA_OPIN",
+      "pollster": "Grupo de Economistas y Asociados & Indagaciones y Soluciones Avanzadas, S.C. (Personal)",
+      "last_marginal_date": "2021-09-05",
+      "why_not_requested": "dormant: last marginal 2021-09-05"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "INDEMERC",
+      "pollster": "INDEMERC (Gobernar)",
+      "last_marginal_date": "2019-08-15",
+      "why_not_requested": "dormant: last marginal 2019-08-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "INDEMERC5",
+      "pollster": "INDEMERC (Trabajo)",
+      "last_marginal_date": "1994-04-11",
+      "why_not_requested": "dormant: last marginal 1994-04-11"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "IPSOSBIMSA",
+      "pollster": "IPSOS-BIMSA (Trabajo)",
+      "last_marginal_date": "2017-06-15",
+      "why_not_requested": "dormant: last marginal 2017-06-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2021-07-11",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2023-03-07",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "MASSIVECALLER",
+      "pollster": "Massive Caller (Trabajo)",
+      "last_marginal_date": "2024-03-13",
+      "why_not_requested": "dormant: last marginal 2024-03-13"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "MITOFSKY",
+      "pollster": "Consulta Mitofsky (Gobernar)",
+      "last_marginal_date": "2024-02-15",
+      "why_not_requested": "dormant: last marginal 2024-02-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRM3VIVACDGOB2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Gobernar, 3 cities, home)",
+      "last_marginal_date": "1994-12-23",
+      "why_not_requested": "dormant: last marginal 1994-12-23"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRM4VIVACDGOB2",
+      "pollster": "OPOPRM4VIVACDGOB2",
+      "last_marginal_date": "1990-08-18",
+      "why_not_requested": "dormant: last marginal 1990-08-18"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRM4VIVGUS2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Gustar, 4 cities, home)",
+      "last_marginal_date": "1990-01-14",
+      "why_not_requested": "dormant: last marginal 1990-01-14"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRM5TELAPPTRAB3",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Trabajo, 5 states, home)",
+      "last_marginal_date": "2008-02-08",
+      "why_not_requested": "dormant: last marginal 2008-02-08"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRM6VIVACDGOB2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Gobernar, 6 cities, home)",
+      "last_marginal_date": "1996-09-28",
+      "why_not_requested": "dormant: last marginal 1996-09-28"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRM8VIVAPPTRAB3",
+      "pollster": "OPOPRM8VIVAPPTRAB3",
+      "last_marginal_date": "2008-07-31",
+      "why_not_requested": "dormant: last marginal 2008-07-31"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRM9VIVACDGOB2",
+      "pollster": "OPOPRM9VIVACDGOB2",
+      "last_marginal_date": "1994-01-30",
+      "why_not_requested": "dormant: last marginal 1994-01-30"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNTELACDGOB2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Gobernar, national, telephone)",
+      "last_marginal_date": "2006-11-29",
+      "why_not_requested": "dormant: last marginal 2006-11-29"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNTELAPPDES2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Desempeño2, national, telephone)",
+      "last_marginal_date": "2006-11-07",
+      "why_not_requested": "dormant: last marginal 2006-11-07"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNTELAPPDES3",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Desempeño3, national, telephone)",
+      "last_marginal_date": "2006-04-06",
+      "why_not_requested": "dormant: last marginal 2006-04-06"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNTELAPPTRAB3",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Trabajo, national, telephone)",
+      "last_marginal_date": "2010-12-15",
+      "why_not_requested": "dormant: last marginal 2010-12-15"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNVIVACDGOB2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Gobernar, national, home)",
+      "last_marginal_date": "2006-11-30",
+      "why_not_requested": "dormant: last marginal 2006-11-30"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNVIVAPPDES2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Desempeño2, national, home)",
+      "last_marginal_date": "2004-07-12",
+      "why_not_requested": "dormant: last marginal 2004-07-12"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNVIVAPPGOB2",
+      "pollster": "OPOPRMNVIVAPPGOB2",
+      "last_marginal_date": "2004-04-23",
+      "why_not_requested": "dormant: last marginal 2004-04-23"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNVIVAPPGOB3",
+      "pollster": "OPOPRMNVIVAPPGOB3",
+      "last_marginal_date": "2007-06-21",
+      "why_not_requested": "dormant: last marginal 2007-06-21"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNVIVAPPTRAB3",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Trabajo, national, home)",
+      "last_marginal_date": "2010-12-16",
+      "why_not_requested": "dormant: last marginal 2010-12-16"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "OPOPRMNVIVCONFDES2",
+      "pollster": "Opinión Pública de la Oficina de la Presidencia de la República Mexicana (Desempeño2, national, home)",
+      "last_marginal_date": "2003-11-13",
+      "why_not_requested": "dormant: last marginal 2003-11-13"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "REFORMA",
+      "pollster": "Reforma (Trabajo)",
+      "last_marginal_date": "2024-03-12",
+      "why_not_requested": "dormant: last marginal 2024-03-12"
+    },
+    {
+      "country_key": "Mexico",
+      "series": "SIMO",
+      "pollster": "Simo Consulting/El Pais",
+      "last_marginal_date": "2024-03-12",
+      "why_not_requested": "dormant: last marginal 2024-03-12"
+    }
+  ]
+}

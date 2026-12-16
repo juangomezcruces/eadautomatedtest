@@ -1,0 +1,1247 @@
+{
+  "brief_version": 1,
+  "country": "France",
+  "as_of": "2026-12-15",
+  "offices": {
+    "France": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)",
+    "France_PM": "Prime Minister (head of government)",
+    "France_Pres": "President (head of state)"
+  },
+  "series": [
+    {
+      "country_key": "France",
+      "series": "MorningConsult",
+      "pollster": "MorningConsult",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-07-15",
+      "last_marginal_date": "2025-07-14",
+      "typical_interval_days": 98.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-06-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 28.0,
+          "neutral": null,
+          "negative": 66.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-01-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-04-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 19.0,
+          "neutral": null,
+          "negative": 73.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-07-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 20.0,
+          "neutral": null,
+          "negative": 73.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "France_PM",
+      "series": "BVA Group",
+      "pollster": "BVA Group Monthly Barometer",
+      "office": "prime_minister",
+      "question_type": "Opinion",
+      "question_wording": "\"Quelle opinion avez-vous d'{X] en tant que premier ministre de la République ?\" - \"What is your opinion of [X] as Prime Minister of the Republic?\"",
+      "method": "Mixed (phone and Internet)",
+      "search_from": "2025-06-21",
+      "last_marginal_date": "2025-06-20",
+      "typical_interval_days": 71.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.95
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-09-21",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 28.0,
+          "neutral": null,
+          "negative": 72.0,
+          "source": "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-rtl-septembre-2023/?utm_source"
+        },
+        {
+          "date": "2023-11-17",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 67.0,
+          "source": "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-rtl-novembre-2023/"
+        },
+        {
+          "date": "2024-10-02",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-xsight-rtl-octobre-2024/"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 78.0,
+          "source": "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-xsight-rtl-juin-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-xsight-rtl-juin-2025/",
+        "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-xsight-rtl-octobre-2024/",
+        "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-rtl-novembre-2023/",
+        "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-rtl-septembre-2023/?utm_source",
+        "https://www.bva-xsight.com/sondages/observatoire-de-politique-nationale-bva-rtl-juin-2023/"
+      ],
+      "known_source_domains": [
+        "bva-group.com",
+        "staticswww.bva-group.com",
+        "bva-xsight.com"
+      ]
+    },
+    {
+      "country_key": "France_PM",
+      "series": "ELABE",
+      "pollster": "ELABE",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-08-01",
+      "last_marginal_date": "2025-07-31",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.241
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-02",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 17.0,
+          "neutral": 9.0,
+          "negative": 74.0,
+          "source": "https://elabe.fr/barometre-politique-mai-2025/"
+        },
+        {
+          "date": "2025-06-05",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 17.0,
+          "neutral": 11.0,
+          "negative": 72.0,
+          "source": "https://elabe.fr/barometre-politique-juin-2025/"
+        },
+        {
+          "date": "2025-07-03",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 14.0,
+          "neutral": 11.0,
+          "negative": 75.0,
+          "source": "https://elabe.fr/barometre-politique-juillet-2025/"
+        },
+        {
+          "date": "2025-07-31",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 12.0,
+          "neutral": 8.0,
+          "negative": 80.0,
+          "source": "https://elabe.fr/barometre-politique-aout2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://elabe.fr/barometre-politique-aout2025/",
+        "https://elabe.fr/barometre-politique-juillet-2025/",
+        "https://elabe.fr/barometre-politique-juin-2025/",
+        "https://elabe.fr/barometre-politique-mai-2025/",
+        "https://elabe.fr/barometre-politique-avril-2025/"
+      ],
+      "known_source_domains": [
+        "elabe.fr"
+      ]
+    },
+    {
+      "country_key": "France_PM",
+      "series": "IFOP",
+      "pollster": "IFOP",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2024-12-27",
+      "last_marginal_date": "2024-12-26",
+      "typical_interval_days": 34.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.428,
+        "share_with_neutral": 0.239
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-07-06",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": ""
+        },
+        {
+          "date": "2024-05-21",
+          "date_precision": "day",
+          "sample_size": 1982,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.ifop.com/wp-content/uploads/2024/05/120529-Indices-de-popularite-Mai-2024.pdf"
+        },
+        {
+          "date": "2024-06-24",
+          "date_precision": "day",
+          "sample_size": 1992,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://www.ifop.com/wp-content/uploads/2024/06/120529-Indices-de-popularite-Juin-2024.pdf"
+        },
+        {
+          "date": "2024-12-26",
+          "date_precision": "day",
+          "sample_size": 2004,
+          "positive": 34.0,
+          "neutral": null,
+          "negative": 66.0,
+          "source": "https://www.ifop.com/wp-content/uploads/2024/12/120529-Indices-de-popularite-Decembre-2024_-.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ifop.com/wp-content/uploads/2024/12/120529-Indices-de-popularite-Decembre-2024_-.pdf",
+        "https://www.ifop.com/wp-content/uploads/2024/06/120529-Indices-de-popularite-Juin-2024.pdf",
+        "https://www.ifop.com/wp-content/uploads/2024/05/120529-Indices-de-popularite-Mai-2024.pdf",
+        "https://www.ifop.com/wp-content/uploads/2023/06/Tableau-de-bord-des-personnalites-juin-2023.pdf",
+        "https://www.ifop.com/wp-content/uploads/2023/05/Tableau-de-bord-des-personnalites-Mai-2023.pdf"
+      ],
+      "known_source_domains": [
+        "ifop.com"
+      ]
+    },
+    {
+      "country_key": "France_PM",
+      "series": "IFOP-Opinion",
+      "pollster": "IFOP-FIDUCIAL Opinion",
+      "office": "prime_minister",
+      "question_type": "Opinion",
+      "question_wording": "Pour chacune des personnalités suivantes, dites-moi si vous en avez une excellente opinion, une bonne opinion, une mauvaise opinion, une très mauvaise opinion ou si vous ne la connaissez pas suffisamment ?",
+      "method": null,
+      "search_from": "2026-09-22",
+      "last_marginal_date": "2026-09-21",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-04-01",
+          "date_precision": "day",
+          "sample_size": 998,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.ifop.com/wp-content/uploads/2021/04/Tableau-de-bord-des-personnalites-Avril-2021.pdf"
+        },
+        {
+          "date": "2021-05-06",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://www.ifop.com/wp-content/uploads/2021/05/Tableau-de-bord-des-personnalites-Mai-2021.pdf"
+        },
+        {
+          "date": "2021-06-03",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://www.ifop.com/wp-content/uploads/2021/06/Tableau-de-bord-des-personnalites-Juin-2021.pdf"
+        },
+        {
+          "date": "2026-09-21",
+          "date_precision": "day",
+          "sample_size": 1956,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 55.0,
+          "source": "https://www.ifopgroup.com/en/article/popularity-ratings-ifop-opinion-barometer-september-2026"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ifopgroup.com/en/article/popularity-ratings-ifop-opinion-barometer-september-2026",
+        "https://www.ifop.com/wp-content/uploads/2021/06/Tableau-de-bord-des-personnalites-Juin-2021.pdf",
+        "https://www.ifop.com/wp-content/uploads/2021/05/Tableau-de-bord-des-personnalites-Mai-2021.pdf",
+        "https://www.ifop.com/wp-content/uploads/2021/04/Tableau-de-bord-des-personnalites-Avril-2021.pdf",
+        "https://www.ifop.com/wp-content/uploads/2021/02/Tableau-de-bord-des-personnalit%C3%A9s-F%C3%A9vrier-2021.pdf"
+      ],
+      "known_source_domains": [
+        "ifop.com",
+        "ifopgroup.com"
+      ]
+    },
+    {
+      "country_key": "France_PM",
+      "series": "IPSOS",
+      "pollster": "IPSOS Popularity",
+      "office": "prime_minister",
+      "question_type": "Judgement",
+      "question_wording": "\"Quel jugement portez-vous sur l'action des personnalités politiques suivantes ?\" - \"What is your judgment on the action of the following political figures?\"",
+      "method": "Phone",
+      "search_from": "2025-08-02",
+      "last_marginal_date": "2025-08-01",
+      "typical_interval_days": 25.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-14",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 27.0,
+          "neutral": null,
+          "negative": 68.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-03/Ipsos-CESI-La-Tribune-Dimanche-Barometre-Politique-Mars-2025-web.pdf"
+        },
+        {
+          "date": "2025-05-23",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 26.0,
+          "neutral": null,
+          "negative": 74.0,
+          "source": "https://www.bloomberg.com/news/articles/2025-06-06/macron-s-approval-rating-rises-slightly-to-29-ifop-poll-shows#:~:text=French%20President%20Emmanuel%20Macron's%20approval,of%20error%20around%202.3%20points."
+        },
+        {
+          "date": "2025-07-10",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 42.0,
+          "neutral": null,
+          "negative": 31.0,
+          "source": "https://www.ipsos.com/fr-fr/barometre-politique-ipsos-bva-la-tribune-dimanche"
+        },
+        {
+          "date": "2025-08-01",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "https://www.statista.com/statistics/1456852/world-leader-approval-ratings/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.statista.com/statistics/1456852/world-leader-approval-ratings/",
+        "https://www.ipsos.com/fr-fr/barometre-politique-ipsos-bva-la-tribune-dimanche",
+        "https://www.bloomberg.com/news/articles/2025-06-06/macron-s-approval-rating-rises-slightly-to-29-ifop-poll-shows#:~:text=French%20President%20Emmanuel%20Macron's%20approval,of%20error%20around%202.3%20points.",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-03/Ipsos-CESI-La-Tribune-Dimanche-Barometre-Politique-Mars-2025-web.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-02/Ipsos-CESI-La-Tribune-Dimanche-Barometre-Politique-Fevrier-2025-web.pdf"
+      ],
+      "known_source_domains": [
+        "ipsos.com",
+        "harris-interactive.fr",
+        "elabe.fr",
+        "ifop.com",
+        "bva-xsight.com"
+      ]
+    },
+    {
+      "country_key": "France_PM",
+      "series": "Odoxa",
+      "pollster": "Odoxa Political Barometer",
+      "office": "prime_minister",
+      "question_type": "Approval",
+      "question_wording": "\"Diriez-vous que [X] est un bon Premier ministre?\" - \"Do/would you say that [X] is a good Prime Minister?\"",
+      "method": "Internet",
+      "search_from": "2026-10-28",
+      "last_marginal_date": "2026-10-27",
+      "typical_interval_days": 29.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.462
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-11-22",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": 69.0,
+          "source": ""
+        },
+        {
+          "date": "2023-12-14",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": 70.0,
+          "source": ""
+        },
+        {
+          "date": "2026-09-29",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": null,
+          "neutral": null,
+          "negative": 82.0,
+          "source": "https://www.odoxa.fr/sondage/sortie-de-route-de-lexecutif-sur-les-aides-aux-gros-rouleurs-pour-les-francais-le-compte-ny-est-pas-du-tout-et-la-popularite-du-president-et-du-premier-ministre-en-p/"
+        },
+        {
+          "date": "2026-10-27",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 16.0,
+          "neutral": null,
+          "negative": 83.0,
+          "source": "https://www.odoxa.fr/sondage/la-colere-du-17-octobre-fait-seffondrer-le-president-et-le-centre-et-propulse-marine-le-pen-et-jean-luc-melenchon/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.odoxa.fr/sondage/la-colere-du-17-octobre-fait-seffondrer-le-president-et-le-centre-et-propulse-marine-le-pen-et-jean-luc-melenchon/",
+        "https://www.odoxa.fr/sondage/sortie-de-route-de-lexecutif-sur-les-aides-aux-gros-rouleurs-pour-les-francais-le-compte-ny-est-pas-du-tout-et-la-popularite-du-president-et-du-premier-ministre-en-p/",
+        "https://www.odoxa.fr/sondage/le-rn-met-la-nupes-ko-grace-a-la-sequence-reforme-des-retraites/",
+        "https://www.odoxa.fr/sondage/8-francais-sur-10-favorables-au-renforcement-des-sanctions-pour-violences-contre-les-elus/",
+        "https://www.odoxa.fr/sondage/11469-2/"
+      ],
+      "known_source_domains": [
+        "odoxa.fr"
+      ]
+    },
+    {
+      "country_key": "France_PM",
+      "series": "Politico",
+      "pollster": "Politico",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-19",
+      "last_marginal_date": "2026-10-18",
+      "typical_interval_days": 42.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-09-06",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 76.0,
+          "source": "https://www.politico.eu/europe-poll-of-polls/france/"
+        },
+        {
+          "date": "2026-10-18",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 80.0,
+          "source": "https://www.politico.eu/europe-poll-of-polls/france/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.politico.eu/europe-poll-of-polls/france/"
+      ],
+      "known_source_domains": [
+        "politico.eu"
+      ]
+    },
+    {
+      "country_key": "France_PM",
+      "series": "Verian (Formerly TNS)",
+      "pollster": "Verian (Formerly TNS)",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-02",
+      "last_marginal_date": "2026-10-01",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-09-03",
+          "date_precision": "day",
+          "sample_size": 1020,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.veriangroup.com/fr/news-and-insights/barom%C3%A8tre-politique-verian-pour-le-figaro-magazine-septembre-2026"
+        },
+        {
+          "date": "2026-10-01",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.veriangroup.com/fr/news-and-insights/barom%C3%A8tre-politique-verian-pour-le-figaro-magazine-octobre-2026"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.veriangroup.com/fr/news-and-insights/barom%C3%A8tre-politique-verian-pour-le-figaro-magazine-octobre-2026",
+        "https://www.veriangroup.com/fr/news-and-insights/barom%C3%A8tre-politique-verian-pour-le-figaro-magazine-septembre-2026"
+      ],
+      "known_source_domains": [
+        "veriangroup.com"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "BVA Group",
+      "pollster": "BVA Group Monthly Barometer",
+      "office": "president",
+      "question_type": "Opinion",
+      "question_wording": "\"Quelle opinion avez-vous d'[NAME] en tant que président de la République ?\" - \"What is your opinion of [X] as President of the Republic?\"",
+      "method": "Mixed (phone and Internet)",
+      "search_from": "2025-03-21",
+      "last_marginal_date": "2025-03-20",
+      "typical_interval_days": 34.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-14",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 24.0,
+          "neutral": 76.0,
+          "negative": 0.0,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Emmanuel_Macron_presidency"
+        },
+        {
+          "date": "2025-01-17",
+          "date_precision": "day",
+          "sample_size": 1003,
+          "positive": 26.0,
+          "neutral": 73.0,
+          "negative": 1.0,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Emmanuel_Macron_presidency"
+        },
+        {
+          "date": "2025-02-20",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 27.0,
+          "neutral": 73.0,
+          "negative": 0.0,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Emmanuel_Macron_presidency"
+        },
+        {
+          "date": "2025-03-20",
+          "date_precision": "day",
+          "sample_size": 1011,
+          "positive": 29.0,
+          "neutral": 71.0,
+          "negative": 0.0,
+          "source": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Emmanuel_Macron_presidency"
+        }
+      ],
+      "known_source_urls": [
+        "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Emmanuel_Macron_presidency",
+        "https://www.bva-group.com/sondages/observatoire-de-politique-nationale-bva-orange-rtl-fevrier-2022/",
+        "https://www.bva-group.com/wp-content/uploads/2022/01/Rapport-de-resultats-BVA-Orange-RTL-Barometre-politique-Vague-154-Janv-2022.pdf",
+        "https://www.bva-group.com/wp-content/uploads/2021/12/Rapport-de-resultats-BVA-Orange-RTL-Barometre-politique-Vague-153-Dec-2021-2.pdf",
+        "https://www.bva-group.com/sondages/observatoire-de-la-politique-nationale-bva-orange-rtl-novembre-2021/"
+      ],
+      "known_source_domains": [
+        "en.wikipedia.org",
+        "bva-group.com",
+        "staticswww.bva-group.com"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "ELABE",
+      "pollster": "ELABE President Trust",
+      "office": "president",
+      "question_type": "Trust",
+      "question_wording": "Faites-vous confiance ou pas confiance au Président de la République, Emmanuel MACRON, pour affronter efficacement les principaux problèmes qui se posent au pays ?",
+      "method": null,
+      "search_from": "2026-11-05",
+      "last_marginal_date": "2026-11-04",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.227
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-07-29",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 24.0,
+          "neutral": null,
+          "negative": 71.0,
+          "source": "https://elabe.fr/fichier-pdf/13180-lobservatoire-politique-aout-2026/"
+        },
+        {
+          "date": "2026-09-02",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 20.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "https://elabe.fr/fichier-pdf/13228-20260903_elabe_les_echos_observatoire-politique/"
+        },
+        {
+          "date": "2026-09-30",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 79.0,
+          "source": "https://elabe.fr/fichier-pdf/13296-lobservatoire-politique-octobre-2026/"
+        },
+        {
+          "date": "2026-11-04",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 13.0,
+          "neutral": null,
+          "negative": 82.0,
+          "source": "https://elabe.fr/fichier-pdf/13380-lobservatoire-politique-novembre-2026/"
+        }
+      ],
+      "known_source_urls": [
+        "https://elabe.fr/fichier-pdf/13380-lobservatoire-politique-novembre-2026/",
+        "https://elabe.fr/fichier-pdf/13296-lobservatoire-politique-octobre-2026/",
+        "https://elabe.fr/fichier-pdf/13228-20260903_elabe_les_echos_observatoire-politique/",
+        "https://elabe.fr/fichier-pdf/13180-lobservatoire-politique-aout-2026/",
+        "https://elabe.fr/fichier-pdf/13131-20260702_elabe_les_echos_observatoire-politique/"
+      ],
+      "known_source_domains": [
+        "elabe.fr"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "Harris Interactive Trust",
+      "pollster": "Harris Interactive Presidential Trust Barometer",
+      "office": "president",
+      "question_type": "Trust",
+      "question_wording": "\"Faites-vous tout à fait confiance, plutôt confiance, plutôt pas confiance ou pas du tout confiance à Emmanuel Macron/ Jean Castex en tant que Président de la\nRépublique / Premier ministre pour mener une bonne politique pour la France ?\"",
+      "method": null,
+      "search_from": "2026-10-30",
+      "last_marginal_date": "2026-10-29",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.514,
+        "share_with_neutral": 0.514
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-07-30",
+          "date_precision": "day",
+          "sample_size": 1111,
+          "positive": 31.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://tolunacorporate.com/fr/barometre-de-confiance-politique-juillet-2026/"
+        },
+        {
+          "date": "2026-08-26",
+          "date_precision": "day",
+          "sample_size": 1083,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://tolunacorporate.com/fr/barometre-de-confiance-politique-aout-2026/"
+        },
+        {
+          "date": "2026-09-24",
+          "date_precision": "day",
+          "sample_size": 1017,
+          "positive": 30.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://tolunacorporate.com/fr/barometre-de-confiance-politique-septembre-2026/"
+        },
+        {
+          "date": "2026-10-29",
+          "date_precision": "day",
+          "sample_size": 1041,
+          "positive": 25.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://tolunacorporate.com/fr/barometre-de-confiance-politique-octobre-2026/"
+        }
+      ],
+      "known_source_urls": [
+        "https://tolunacorporate.com/fr/barometre-de-confiance-politique-octobre-2026/",
+        "https://tolunacorporate.com/fr/barometre-de-confiance-politique-septembre-2026/",
+        "https://tolunacorporate.com/fr/barometre-de-confiance-politique-aout-2026/",
+        "https://tolunacorporate.com/fr/barometre-de-confiance-politique-juillet-2026/",
+        "https://tolunacorporate.com/fr/barometre-de-confiance-politique-3/"
+      ],
+      "known_source_domains": [
+        "harris-interactive.fr",
+        "tolunacorporate.com",
+        "slideshare.net"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "IFOP-SATISFAIT",
+      "pollster": "IFOP Satisfaction",
+      "office": "president",
+      "question_type": "Satisfaction",
+      "question_wording": "\"Êtes-vous satisfait ou mécontent de [NAME] comme Président de la République ?\" - \"Are you satisfied or dissatisfied with X as President of the Republic ?\"",
+      "method": "Mixed (phone and Internet)",
+      "search_from": "2026-11-21",
+      "last_marginal_date": "2026-11-20",
+      "typical_interval_days": 35.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.848
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-08-27",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 21.0,
+          "neutral": null,
+          "negative": 79.0,
+          "source": "https://www.ifopgroup.com/wp-content/uploads/2026/08/122185-indices-de-popularite-aout-2026.pdf"
+        },
+        {
+          "date": "2026-09-17",
+          "date_precision": "day",
+          "sample_size": 1956,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 83.0,
+          "source": "https://www.ifopgroup.com/wp-content/uploads/2026/09/122185-indices-de-popularite-septembre-2026.pdf"
+        },
+        {
+          "date": "2026-10-16",
+          "date_precision": "day",
+          "sample_size": 1951,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 83.0,
+          "source": "https://www.ifopgroup.com/wp-content/uploads/2026/10/122185-indices-de-popularite-octobre-2026.pdf"
+        },
+        {
+          "date": "2026-11-20",
+          "date_precision": "day",
+          "sample_size": 1967,
+          "positive": 14.0,
+          "neutral": null,
+          "negative": 86.0,
+          "source": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122185-indices-de-popularite-novembre-2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ifopgroup.com/wp-content/uploads/2026/11/122185-indices-de-popularite-novembre-2026.pdf",
+        "https://www.ifopgroup.com/wp-content/uploads/2026/10/122185-indices-de-popularite-octobre-2026.pdf",
+        "https://www.ifopgroup.com/wp-content/uploads/2026/09/122185-indices-de-popularite-septembre-2026.pdf",
+        "https://www.ifopgroup.com/wp-content/uploads/2026/08/122185-indices-de-popularite-aout-2026.pdf",
+        "https://www.ifopgroup.com/wp-content/uploads/2026/07/122185-indices-de-popularite-juillet-2026.pdf"
+      ],
+      "known_source_domains": [
+        "ifop.com",
+        "ifopgroup.com",
+        "ifopwebsiterecette.ifop.com"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "IPSOS",
+      "pollster": "IPSOS Popularity",
+      "office": "president",
+      "question_type": "Judgement",
+      "question_wording": "\"Quel jugement portez-vous sur l'action des personnalités politiques suivantes ?\" - \"What is your judgment on the action of the following political figures?\"",
+      "method": "Phone",
+      "search_from": "2026-11-13",
+      "last_marginal_date": "2026-11-12",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.325
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-07-15",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 21.0,
+          "neutral": 5.0,
+          "negative": 74.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-07/Ipsos%20bva%20CESI%20Ecole%20d%26%23039%3Bing%C3%A9nieurs%20pour%20La%20Tribune-%20Barom%C3%A8tre%20politique%20-%20Juillet%202026.pdf"
+        },
+        {
+          "date": "2026-09-09",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 16.0,
+          "neutral": 3.0,
+          "negative": 81.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-septembre-2026-web.pdf"
+        },
+        {
+          "date": "2026-10-07",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 15.0,
+          "neutral": 3.0,
+          "negative": 82.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-10/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-octobre-2026.pdf"
+        },
+        {
+          "date": "2026-11-12",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 14.0,
+          "neutral": 3.0,
+          "negative": 83.0,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-11/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-novembre-2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-11/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-novembre-2026.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-10/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-octobre-2026.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-09/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-septembre-2026-web.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-07/Ipsos%20bva%20CESI%20Ecole%20d%26%23039%3Bing%C3%A9nieurs%20pour%20La%20Tribune-%20Barom%C3%A8tre%20politique%20-%20Juillet%202026.pdf",
+        "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-07/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-juin-2026-web.pdf"
+      ],
+      "known_source_domains": [
+        "ipsos.com"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "president",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.065
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 13.0,
+          "neutral": 8.0,
+          "negative": 79.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 12.0,
+          "neutral": 7.0,
+          "negative": 80.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 13.0,
+          "neutral": 7.0,
+          "negative": 80.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 15.0,
+          "neutral": 8.0,
+          "negative": 77.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh26",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "morningconsult.com",
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "Odoxa",
+      "pollster": "Odoxa Political Barometer",
+      "office": "president",
+      "question_type": "Performance",
+      "question_wording": "\"Diriez-vous que [X] est un bon président de la République?\" - \"Would you say that [X] is a good president of the Republic?\"",
+      "method": "Internet",
+      "search_from": "2026-11-20",
+      "last_marginal_date": "2026-11-19",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.691
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-06-25",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 25.0,
+          "neutral": null,
+          "negative": 74.0,
+          "source": "https://www.odoxa.fr/wp-content/uploads/2026/06/Barometre-Politique-Odoxa-Juin-2026.pdf"
+        },
+        {
+          "date": "2026-09-24",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 82.0,
+          "source": "https://www.odoxa.fr/wp-content/uploads/2026/09/Barometre-Politique-Odoxa-Septembre-2026.pdf"
+        },
+        {
+          "date": "2026-10-22",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 16.0,
+          "neutral": null,
+          "negative": 83.0,
+          "source": "https://www.odoxa.fr/wp-content/uploads/2026/10/Barometre-Politique-Odoxa-Octobre-2026.pdf"
+        },
+        {
+          "date": "2026-11-19",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 16.0,
+          "neutral": 1.0,
+          "negative": 83.0,
+          "source": "https://www.odoxa.fr/wp-content/uploads/2026/11/Barometre-Politique-Odoxa-Novembre-2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.odoxa.fr/wp-content/uploads/2026/11/Barometre-Politique-Odoxa-Novembre-2026.pdf",
+        "https://www.odoxa.fr/wp-content/uploads/2026/10/Barometre-Politique-Odoxa-Octobre-2026.pdf",
+        "https://www.odoxa.fr/wp-content/uploads/2026/09/Barometre-Politique-Odoxa-Septembre-2026.pdf",
+        "https://www.odoxa.fr/wp-content/uploads/2026/06/Barometre-Politique-Odoxa-Juin-2026.pdf",
+        "https://www.odoxa.fr/wp-content/uploads/2026/05/Barometre-Politique-Odoxa-_-Mai-2026.pdf"
+      ],
+      "known_source_domains": [
+        "odoxa.fr"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "TNS",
+      "pollster": "TNS Monthly Political Barometer",
+      "office": "president",
+      "question_type": "Trust",
+      "question_wording": "\"Faites-vous tout à fait confiance, plutôt confiance, plutôt pas confiance ou pas du tout confiance à [X] pour résoudre les problèmes qui se posent en France actuellement ?\" - \"Do you trust, rather trust, rather not trust or not at all trust [X] to solve the problems in France today?\"",
+      "method": "Face-to-face interviews",
+      "search_from": "2026-11-04",
+      "last_marginal_date": "2026-11-03",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.943
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-07-10",
+          "date_precision": "day",
+          "sample_size": 1047,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 74.0,
+          "source": "https://www.veriangroup.com/hubfs/07%20-%20Barom%C3%A8tre_FIGMAG-Verian_Juillet2026.pdf"
+        },
+        {
+          "date": "2026-09-01",
+          "date_precision": "day",
+          "sample_size": 1020,
+          "positive": 17.0,
+          "neutral": null,
+          "negative": 78.0,
+          "source": "https://www.veriangroup.com/hubfs/09%20-%20Barom%C3%A8tre_FIGMAG-Verian_Septembre2026.pdf"
+        },
+        {
+          "date": "2026-09-29",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 78.0,
+          "source": "https://www.veriangroup.com/hubfs/10%20-%20Barom%C3%A8tre_FIGMAG-Verian_Octobre2026.pdf"
+        },
+        {
+          "date": "2026-11-03",
+          "date_precision": "day",
+          "sample_size": 1011,
+          "positive": 14.0,
+          "neutral": null,
+          "negative": 82.0,
+          "source": "https://www.veriangroup.com/hubfs/11%20-%20Barom%C3%A8tre_FIGMAG-Verian_Novembre2026.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.veriangroup.com/hubfs/11%20-%20Barom%C3%A8tre_FIGMAG-Verian_Novembre2026.pdf",
+        "https://www.veriangroup.com/hubfs/10%20-%20Barom%C3%A8tre_FIGMAG-Verian_Octobre2026.pdf",
+        "https://www.veriangroup.com/hubfs/09%20-%20Barom%C3%A8tre_FIGMAG-Verian_Septembre2026.pdf",
+        "https://www.veriangroup.com/hubfs/07%20-%20Barom%C3%A8tre_FIGMAG-Verian_Juillet2026.pdf",
+        "https://www.veriangroup.com/hubfs/06%20-%20Barom%C3%A8tre_FIGMAG-Verian_Juin2026.pdf"
+      ],
+      "known_source_domains": [
+        "veriangroup.com",
+        "tns-sofres.com",
+        "lefigaro.fr"
+      ]
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGovEuroTrack_Gov",
+      "office": "president",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-07-26",
+      "last_marginal_date": "2025-07-25",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-17",
+          "date_precision": "day",
+          "sample_size": 1002,
+          "positive": 12.0,
+          "neutral": null,
+          "negative": 77.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Apr25_w.pdf"
+        },
+        {
+          "date": "2025-05-26",
+          "date_precision": "day",
+          "sample_size": 1010,
+          "positive": 16.0,
+          "neutral": null,
+          "negative": 73.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_May25_w.pdf"
+        },
+        {
+          "date": "2025-06-27",
+          "date_precision": "day",
+          "sample_size": 1008,
+          "positive": 13.0,
+          "neutral": null,
+          "negative": 73.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Jun25_w.pdf"
+        },
+        {
+          "date": "2025-07-25",
+          "date_precision": "day",
+          "sample_size": 1025,
+          "positive": 14.0,
+          "neutral": null,
+          "negative": 74.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Jul25_w.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Jul25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Jun25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_May25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Apr25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Mar25_w.pdf"
+      ],
+      "known_source_domains": [
+        "d3nkl3psvxxpe9.cloudfront.net",
+        "ygo-assets-websites-editorial-emea.yougov.net"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "France",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2023-06-30",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "France_PM",
+      "series": "IFOP-FIDUCIAL",
+      "pollster": "IFOP-FIDUCIAL",
+      "last_marginal_date": "2022-01-07",
+      "why_not_requested": "dormant: last marginal 2022-01-07"
+    },
+    {
+      "country_key": "France_PM",
+      "series": "Ipsos",
+      "pollster": "IPSOS Popularity",
+      "last_marginal_date": "2023-12-15",
+      "why_not_requested": "dormant: last marginal 2023-12-15"
+    },
+    {
+      "country_key": "France_PM",
+      "series": "TNS",
+      "pollster": "TNS Monthly Political Barometer (Trust)",
+      "last_marginal_date": "2020-11-30",
+      "why_not_requested": "dormant: last marginal 2020-11-30"
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "CNEP",
+      "pollster": "CNEP",
+      "last_marginal_date": "2017-05-15",
+      "why_not_requested": "dormant: last marginal 2017-05-15"
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "GALLUPWORLD_LDR",
+      "last_marginal_date": "2025-09-19",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2025-09-19",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "Gallup",
+      "pollster": "Gallup",
+      "last_marginal_date": "1996-03-25",
+      "why_not_requested": "dormant: last marginal 1996-03-25"
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "IFOP",
+      "pollster": "IFOP",
+      "last_marginal_date": "2005-12-15",
+      "why_not_requested": "dormant: last marginal 2005-12-15"
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "IFOP-APPROUVEZ",
+      "pollster": "IFOP-FIDUCIAL Approval",
+      "last_marginal_date": "2024-05-31",
+      "why_not_requested": "dormant: last marginal 2024-05-31"
+    },
+    {
+      "country_key": "France_Pres",
+      "series": "Ipsos",
+      "pollster": "IPSOS Popularity",
+      "last_marginal_date": "2022-02-15",
+      "why_not_requested": "dormant: last marginal 2022-02-15"
+    }
+  ]
+}

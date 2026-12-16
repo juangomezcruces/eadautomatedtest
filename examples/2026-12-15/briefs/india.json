@@ -1,0 +1,428 @@
+{
+  "brief_version": 1,
+  "country": "India",
+  "as_of": "2026-12-15",
+  "offices": {
+    "India": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "India",
+      "series": "IPSOS",
+      "pollster": "IPSOS IndiaBus Survey",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "Exact wording not available",
+      "method": null,
+      "search_from": "2025-03-14",
+      "last_marginal_date": "2025-03-13",
+      "typical_interval_days": 184.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-01-27",
+          "date_precision": "day",
+          "sample_size": 2074,
+          "positive": 60.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.ipsos.com/en-in/pm-modi-gets-overall-approval-rating-60-maiden-survey-his-performance-ipsos-indiabus-approval"
+        },
+        {
+          "date": "2024-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 70.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.ipsos.com/en-in/indiabus/slight-dip-may-2024-yet-mr-modi-gets-high-approval-rating-70-showing-citizens-rate-him-high"
+        },
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 70.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.ipsos.com/en-in/indiabus/pm-modis-approval-rating-ar-remains-steady-70-november-2024-ipsos-indiabus-pm-modis-approval-rating"
+        },
+        {
+          "date": "2025-03-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 68.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.ipsos.com/en-in/indiabus/pm-displays-strong-performance-his-approval-rating-women-rating-him-higher-men-ipsos-indiabus-pms"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.ipsos.com/en-in/indiabus/pm-displays-strong-performance-his-approval-rating-women-rating-him-higher-men-ipsos-indiabus-pms",
+        "https://www.ipsos.com/en-in/indiabus/pm-modis-approval-rating-ar-remains-steady-70-november-2024-ipsos-indiabus-pm-modis-approval-rating",
+        "https://www.ipsos.com/en-in/indiabus/slight-dip-may-2024-yet-mr-modi-gets-high-approval-rating-70-showing-citizens-rate-him-high",
+        "https://www.ipsos.com/en-in/pm-modi-gets-overall-approval-rating-60-maiden-survey-his-performance-ipsos-indiabus-approval"
+      ],
+      "known_source_domains": [
+        "ipsos.com"
+      ]
+    },
+    {
+      "country_key": "India",
+      "series": "ITG-CVoter PM",
+      "pollster": "India Today Group CVoter Prime Minister Performance",
+      "office": "executive",
+      "question_type": "Performance",
+      "question_wording": "How do you rate the performance of Manmohan singh as Prime Minister?",
+      "method": null,
+      "search_from": "2025-02-10",
+      "last_marginal_date": "2025-02-09",
+      "typical_interval_days": 212.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.727,
+        "share_with_neutral": 0.636
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-08-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 65.5,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.indiatoday.in/mood-of-the-nation/story/five-messages-from-mood-of-nation-poll-nreandra-modi-government-1987832-2022-08-14"
+        },
+        {
+          "date": "2023-08-25",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 62.7,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.indiatoday.in/magazine/editor-s-note/story/20230904-letter-from-the-editor-in-chief-2426488-2023-08-25"
+        },
+        {
+          "date": "2024-02-09",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 60.5,
+          "neutral": null,
+          "negative": 23.6,
+          "source": "https://www.indiatoday.in/amp/magazine/cover-story/story/20240219-mood-of-the-nation-poll-pm-modi-and-the-bjp-heading-for-a-hat-trick-2499624-2024-02-09"
+        },
+        {
+          "date": "2025-02-09",
+          "date_precision": "day",
+          "sample_size": 54418,
+          "positive": 61.8,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.indiatoday.in/amp/magazine/cover-story/story/20250224-back-with-a-bang-mood-of-the-nation-february-2025-2679928-2025-02-14"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.indiatoday.in/amp/magazine/cover-story/story/20250224-back-with-a-bang-mood-of-the-nation-february-2025-2679928-2025-02-14",
+        "https://www.indiatoday.in/amp/magazine/cover-story/story/20240219-mood-of-the-nation-poll-pm-modi-and-the-bjp-heading-for-a-hat-trick-2499624-2024-02-09",
+        "https://www.indiatoday.in/magazine/editor-s-note/story/20230904-letter-from-the-editor-in-chief-2426488-2023-08-25",
+        "https://www.indiatoday.in/mood-of-the-nation/story/five-messages-from-mood-of-nation-poll-nreandra-modi-government-1987832-2022-08-14"
+      ],
+      "known_source_domains": [
+        "indiatoday.in"
+      ]
+    },
+    {
+      "country_key": "India",
+      "series": "ITG-KI MOTN GOV",
+      "pollster": "India Today Group Karvy Insight Mood of the Nation GOV",
+      "office": "executive",
+      "question_type": "Performace",
+      "question_wording": "How satisfied are you with the overall performance of the NDA government ?",
+      "method": null,
+      "search_from": "2025-08-15",
+      "last_marginal_date": "2025-08-14",
+      "typical_interval_days": 194.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2020-07-27",
+          "date_precision": "day",
+          "sample_size": 12021,
+          "positive": 72.0,
+          "neutral": 19.0,
+          "negative": 8.0,
+          "source": "https://www.indiatoday.in/mood-of-the-nation/story/72-happy-with-modi-government-s-performance-mood-of-the-nation-poll-1708945-2020-08-07"
+        },
+        {
+          "date": "2021-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 66.0,
+          "neutral": 21.0,
+          "negative": 11.0,
+          "source": "ITG KI MOTN NDA PERFORMANCE"
+        },
+        {
+          "date": "2022-01-20",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 58.7,
+          "neutral": 12.2,
+          "negative": 25.6,
+          "source": "https://www.indiatoday.in/mood-of-the-nation/story/motn-survey-modi-on-top-but-challenges-persist-as-bjp-cms-score-low-mamata-rahul-gandhi-kejriwal-1902609-2022-01-21"
+        },
+        {
+          "date": "2025-08-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.4,
+          "neutral": 15.3,
+          "negative": 2.7,
+          "source": "https://www.indiatoday.in/mood-of-the-nation/story/pm-modis-popularity-plateaus-drop-for-nda-suggests-mood-of-the-nation-2778351-2025-08-28"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.indiatoday.in/mood-of-the-nation/story/pm-modis-popularity-plateaus-drop-for-nda-suggests-mood-of-the-nation-2778351-2025-08-28",
+        "https://www.indiatoday.in/mood-of-the-nation/story/motn-survey-modi-on-top-but-challenges-persist-as-bjp-cms-score-low-mamata-rahul-gandhi-kejriwal-1902609-2022-01-21",
+        "https://www.indiatoday.in/mood-of-the-nation/story/72-happy-with-modi-government-s-performance-mood-of-the-nation-poll-1708945-2020-08-07",
+        "https://www.indiatoday.in/magazine/web-exclusive/story/20190204-motn-poll-nda-government-overall-performance-1439403-2019-01-25",
+        "https://www.indiatoday.in/magazine/cover-story/story/20180827-on-a-slippery-slope-1315660-2018-08-18"
+      ],
+      "known_source_domains": [
+        "indiatoday.in"
+      ]
+    },
+    {
+      "country_key": "India",
+      "series": "ITG-KI MOTN PM",
+      "pollster": "India Today Group Karvy Insights Mood of the Nation PM",
+      "office": "executive",
+      "question_type": "Performace",
+      "question_wording": "How do you rate the performance of Narendra Modi as a Prime Minister ?",
+      "method": null,
+      "search_from": "2025-08-15",
+      "last_marginal_date": "2025-08-14",
+      "typical_interval_days": 199.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.846,
+        "share_with_neutral": 0.692
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-01-20",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 62.8,
+          "neutral": null,
+          "negative": 20.5,
+          "source": "https://www.indiatoday.in/mood-of-the-nation/story/motn-survey-modi-on-top-but-challenges-persist-as-bjp-cms-score-low-mamata-rahul-gandhi-kejriwal-1902609-2022-01-21"
+        },
+        {
+          "date": "2023-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 72.0,
+          "neutral": 10.0,
+          "negative": 16.0,
+          "source": "https://www.indiatoday.in/magazine/cover-story/story/20230206-mood-of-the-nation-poll-narendra-modi-all-the-way-2327064-2023-01-27"
+        },
+        {
+          "date": "2024-08-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 58.6,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.indiatoday.in/india-today-insight/story/india-today-mood-of-the-nation-poll-modi-steady-rahul-emerges-2588207-2024-08-26"
+        },
+        {
+          "date": "2025-08-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 58.0,
+          "neutral": null,
+          "negative": 26.4,
+          "source": "https://www.indiatoday.in/mood-of-the-nation/story/pm-modis-popularity-plateaus-drop-for-nda-suggests-mood-of-the-nation-2778351-2025-08-28"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.indiatoday.in/mood-of-the-nation/story/pm-modis-popularity-plateaus-drop-for-nda-suggests-mood-of-the-nation-2778351-2025-08-28",
+        "https://www.indiatoday.in/india-today-insight/story/india-today-mood-of-the-nation-poll-modi-steady-rahul-emerges-2588207-2024-08-26",
+        "https://www.indiatoday.in/magazine/cover-story/story/20230206-mood-of-the-nation-poll-narendra-modi-all-the-way-2327064-2023-01-27",
+        "https://www.indiatoday.in/mood-of-the-nation/story/motn-survey-modi-on-top-but-challenges-persist-as-bjp-cms-score-low-mamata-rahul-gandhi-kejriwal-1902609-2022-01-21",
+        "https://www.indiatoday.in/amp/magazine/cover-story/story/20210823-mood-of-the-nation-poll-economy-the-big-worry-1841399-2021-08-16"
+      ],
+      "known_source_domains": [
+        "indiatoday.in"
+      ]
+    },
+    {
+      "country_key": "India",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-02-09",
+      "last_marginal_date": "2026-02-08",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.056
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 71.0,
+          "neutral": 7.0,
+          "negative": 22.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 71.0,
+          "neutral": 7.0,
+          "negative": 22.0,
+          "source": "https://archive.ph/0b9Jg"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 70.0,
+          "neutral": 7.0,
+          "negative": 23.0,
+          "source": "https://archive.ph/0b9Jg"
+        },
+        {
+          "date": "2026-02-08",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 67.0,
+          "neutral": 7.0,
+          "negative": 26.0,
+          "source": "https://archive.ph/dkhGj"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/dkhGj",
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/NOUh9",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://www.visualcapitalist.com/charted-approval-ratings-of-24-world-leaders-in-2025/#google_vignette"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "morningconsult.com",
+        "archive.ph",
+        "timesofindia.indiatimes.com",
+        "statista.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "India",
+      "series": "Firstpost-IPSOS",
+      "pollster": "Firstpost -IPSOS National  Trust Survey",
+      "last_marginal_date": "2024-09-15",
+      "why_not_requested": "dormant: last marginal 2024-09-15"
+    },
+    {
+      "country_key": "India",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "India",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2023-12-27",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "India",
+      "series": "ITG-CVoter GOV",
+      "pollster": "India Today Group CVoter Government Performance",
+      "last_marginal_date": "2014-01-15",
+      "why_not_requested": "dormant: last marginal 2014-01-15"
+    },
+    {
+      "country_key": "India",
+      "series": "LOKNITI CSDS GOV",
+      "pollster": "Lokniti Centre for the Study of Developing Societies Govenment Satisfaction",
+      "last_marginal_date": "2019-05-21",
+      "why_not_requested": "dormant: last marginal 2019-05-21"
+    },
+    {
+      "country_key": "India",
+      "series": "LOKNITI CSDS PM",
+      "pollster": "Lokniti Centre for the Study of Developing Societies PM Satisfaction",
+      "last_marginal_date": "2014-01-15",
+      "why_not_requested": "dormant: last marginal 2014-01-15"
+    },
+    {
+      "country_key": "India",
+      "series": "LOKNITI CSDS PM LIKE",
+      "pollster": "Lokniti Centre for the Study of Developing Societies PM Likeability",
+      "last_marginal_date": "2023-05-19",
+      "why_not_requested": "dormant: last marginal 2023-05-19"
+    },
+    {
+      "country_key": "India",
+      "series": "LOKNITI CSDS PM PER",
+      "pollster": "Lokniti Centre for the Study of Developing Societies PM Performance",
+      "last_marginal_date": "1971-02-15",
+      "why_not_requested": "dormant: last marginal 1971-02-15"
+    },
+    {
+      "country_key": "India",
+      "series": "LOKNITI SOTN GOV",
+      "pollster": "Lokniti State of the  Nation Survey Government Satisfaction",
+      "last_marginal_date": "2011-07-31",
+      "why_not_requested": "dormant: last marginal 2011-07-31"
+    },
+    {
+      "country_key": "India",
+      "series": "LOKNITI SOTN PM",
+      "pollster": "Lokniti State of the Nation Survey PM Satisfaction",
+      "last_marginal_date": "2011-07-31",
+      "why_not_requested": "dormant: last marginal 2011-07-31"
+    },
+    {
+      "country_key": "India",
+      "series": "LOKNITI-MOTN",
+      "pollster": "Lokniti Mood of the Nation Govt Performance",
+      "last_marginal_date": "2018-05-17",
+      "why_not_requested": "dormant: last marginal 2018-05-17"
+    },
+    {
+      "country_key": "India",
+      "series": "PRC-PMSupport",
+      "pollster": "Pew Research Centre - Prime Minister Support",
+      "last_marginal_date": "2023-08-29",
+      "why_not_requested": "dormant: last marginal 2023-08-29"
+    }
+  ]
+}

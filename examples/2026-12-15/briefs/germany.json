@@ -1,0 +1,511 @@
+{
+  "brief_version": 1,
+  "country": "Germany",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Germany": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Germany",
+      "series": "ARD-DeutschlandTREND/Infratest dimap",
+      "pollster": "Kanzlerzufriedenheit (satisfaction with political work of the Chancellor; \"Skalometer\")",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "\"And now it is about your opinion of several leading politicians. What about ...? Are  you with his/her political work very satisfied, satisfied, less satisfied or not satisfied at all?\" \"Sind sie mit der Arbeit von ... zufrieden / nicht zufrieden?\"",
+      "method": "telephone (CATI)",
+      "search_from": "2026-01-08",
+      "last_marginal_date": "2026-01-07",
+      "typical_interval_days": 28.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.265,
+        "share_with_neutral": 0.028
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-01",
+          "date_precision": "day",
+          "sample_size": 1306,
+          "positive": 27.0,
+          "neutral": 4.0,
+          "negative": 69.0,
+          "source": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2025/oktober/"
+        },
+        {
+          "date": "2025-11-05",
+          "date_precision": "day",
+          "sample_size": 1300,
+          "positive": 26.0,
+          "neutral": 3.0,
+          "negative": 71.0,
+          "source": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2025/november/"
+        },
+        {
+          "date": "2025-12-03",
+          "date_precision": "day",
+          "sample_size": 1306,
+          "positive": 23.0,
+          "neutral": 3.0,
+          "negative": 74.0,
+          "source": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2025/dezember/"
+        },
+        {
+          "date": "2026-01-07",
+          "date_precision": "day",
+          "sample_size": 1323,
+          "positive": 24.0,
+          "neutral": 3.0,
+          "negative": 73.0,
+          "source": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2026/januar/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2026/januar/",
+        "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2025/dezember/",
+        "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2025/november/",
+        "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2025/oktober/",
+        "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2025/september/"
+      ],
+      "known_source_domains": [
+        "infratest-dimap.de",
+        "tagesschau.de"
+      ]
+    },
+    {
+      "country_key": "Germany",
+      "series": "DW",
+      "pollster": "DW",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-03",
+      "last_marginal_date": "2026-10-02",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-10-02",
+          "date_precision": "day",
+          "sample_size": 1303,
+          "positive": 18.0,
+          "neutral": null,
+          "negative": 76.0,
+          "source": "https://www.dw.com/en/german-chancellor-friedrich-merz-approval-rating-social-reforms-gas-prices-survey/a-79515172"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.dw.com/en/german-chancellor-friedrich-merz-approval-rating-social-reforms-gas-prices-survey/a-79515172"
+      ],
+      "known_source_domains": [
+        "dw.com"
+      ]
+    },
+    {
+      "country_key": "Germany",
+      "series": "LAO DONG",
+      "pollster": "LAO DONG",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-11-10",
+      "last_marginal_date": "2026-11-09",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-11-09",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 13.0,
+          "neutral": null,
+          "negative": 82.0,
+          "source": "https://news.laodong.vn/the-gioi/ti-le-bat-man-voi-thu-tuong-duc-tang-len-muc-ky-luc-1797279.ldo"
+        }
+      ],
+      "known_source_urls": [
+        "https://news.laodong.vn/the-gioi/ti-le-bat-man-voi-thu-tuong-duc-tang-len-muc-ky-luc-1797279.ldo"
+      ],
+      "known_source_domains": [
+        "news.laodong.vn"
+      ]
+    },
+    {
+      "country_key": "Germany",
+      "series": "MorningConsult",
+      "pollster": "Morning Consult",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.052
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 24.0,
+          "neutral": null,
+          "negative": 70.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-13",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 29.0,
+          "neutral": 6.0,
+          "negative": 65.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": 5.0,
+          "negative": 60.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 31.0,
+          "neutral": 5.0,
+          "negative": 64.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/NOUh17",
+        "https://pro.morningconsult.com/trackers/global-leader-approval?utm_source=newsletter&utm_medium=email&utm_campaign=our_best_intel&utm_content=071125",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "pro.morningconsult.com",
+        "archive.ph",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Germany",
+      "series": "PolitbarEast+West",
+      "pollster": "Politbarometer, national sample (government  satisfaction)",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "How satisfied are you with the accomplishments of the government in Berlin, from fully satisfied to fully unsatisfied? -5: fully unsatisfied, 5: fully satisfied",
+      "method": "telephone",
+      "search_from": "2025-02-15",
+      "last_marginal_date": "2025-02-14",
+      "typical_interval_days": 27.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.843
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-07-12",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "GESIS"
+        },
+        {
+          "date": "2024-08-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 58.0,
+          "source": "GESIS"
+        },
+        {
+          "date": "2025-02-07",
+          "date_precision": "day",
+          "sample_size": 1341,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://www.zdf.de/nachrichten/politik/politbarometer-umfrage-parteien-bundestagswahl-migrationsdebatte-100.html"
+        },
+        {
+          "date": "2025-02-14",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 57.0,
+          "source": "https://de.statista.com/statistik/daten/studie/1295763/umfrage/bewertung-der-arbeit-von-olaf-scholz-als-bundeskanzler/"
+        }
+      ],
+      "known_source_urls": [
+        "https://de.statista.com/statistik/daten/studie/1295763/umfrage/bewertung-der-arbeit-von-olaf-scholz-als-bundeskanzler/",
+        "https://www.zdf.de/nachrichten/politik/politbarometer-umfrage-parteien-bundestagswahl-migrationsdebatte-100.html"
+      ],
+      "known_source_domains": [
+        "de.statista.com",
+        "zdf.de"
+      ]
+    },
+    {
+      "country_key": "Germany",
+      "series": "SBS News",
+      "pollster": "SBS News",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-10-03",
+      "last_marginal_date": "2026-10-02",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2026-10-02",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 10.0,
+          "neutral": null,
+          "negative": 89.0,
+          "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008781435"
+        }
+      ],
+      "known_source_urls": [
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008781435"
+      ],
+      "known_source_domains": [
+        "news.sbs.co.kr"
+      ]
+    },
+    {
+      "country_key": "Germany",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "\"Do you approve or disapprove of the government's record to date?\"",
+      "method": null,
+      "search_from": "2026-11-06",
+      "last_marginal_date": "2026-11-05",
+      "typical_interval_days": 29.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.014
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-14",
+          "date_precision": "day",
+          "sample_size": 2241,
+          "positive": 15.0,
+          "neutral": 8.0,
+          "negative": 77.0,
+          "source": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Feb25_Zy6Rw4I.pdf"
+        },
+        {
+          "date": "2025-02-10",
+          "date_precision": "day",
+          "sample_size": 2591,
+          "positive": 13.0,
+          "neutral": 7.0,
+          "negative": 80.0,
+          "source": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Feb25_Zy6Rw4I.pdf"
+        },
+        {
+          "date": "2026-10-02",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 12.0,
+          "neutral": null,
+          "negative": 85.0,
+          "source": "https://yougov.com/articles/55676-how-popular-are-national-leaders-in-europe-september-2026"
+        },
+        {
+          "date": "2026-11-05",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 11.0,
+          "neutral": null,
+          "negative": 84.0,
+          "source": "https://yougov.com/articles/55904-how-popular-are-national-leaders-in-europe-october-2026"
+        }
+      ],
+      "known_source_urls": [
+        "https://yougov.com/articles/55904-how-popular-are-national-leaders-in-europe-october-2026",
+        "https://yougov.com/articles/55676-how-popular-are-national-leaders-in-europe-september-2026",
+        "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Feb25_Zy6Rw4I.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec24.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Oct24.pdf"
+      ],
+      "known_source_domains": [
+        "d3nkl3psvxxpe9.cloudfront.net",
+        "docs.cdn.yougov.com",
+        "ygo-assets-websites-editorial-emea.yougov.net",
+        "yougov.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Germany",
+      "series": "CSES",
+      "pollster": "Comparative Study of Electoral Systems (government assessment)",
+      "last_marginal_date": "2017-11-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Germany",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-27",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Germany",
+      "series": "ESS",
+      "pollster": "ESS",
+      "last_marginal_date": "2003-05-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Germany",
+      "series": "Federal Election Study 53-57",
+      "pollster": "Federal Election Study for the years 1953 and 1957 (agreement with policies/politcs of the Chancellor)",
+      "last_marginal_date": "1957-11-15",
+      "why_not_requested": "dormant: last marginal 1957-11-15"
+    },
+    {
+      "country_key": "Germany",
+      "series": "Federal Parliament Election Study",
+      "pollster": "Federal Parliament Election Study (Chancellor opinion / government performance)",
+      "last_marginal_date": "1969-09-15",
+      "why_not_requested": "dormant: last marginal 1969-09-15"
+    },
+    {
+      "country_key": "Germany",
+      "series": "Forschungsgruppe Wahlen",
+      "pollster": "Forschungsgruppe Wahlen",
+      "last_marginal_date": "2024-02-02",
+      "why_not_requested": "dormant: last marginal 2024-02-02"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-10-11",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-10-11",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GLES Campaign Panel",
+      "pollster": "GLES Short-term panel accompanying the last months before the federal election (opinion on leading politicians; \"Skalometer\")",
+      "last_marginal_date": "2017-10-09",
+      "why_not_requested": "dormant: last marginal 2017-10-09"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GLES Cross-section",
+      "pollster": "GLES Pre- and post-election cross-section study (opinion on leading politicians; \"Skalometer\")",
+      "last_marginal_date": "2017-11-30",
+      "why_not_requested": "dormant: last marginal 2017-11-30"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GLES Long-term Panel 02-05-09",
+      "pollster": "GLES Long-term panel in the year of the federal election (opinion on leading politicians)",
+      "last_marginal_date": "2009-12-14",
+      "why_not_requested": "dormant: last marginal 2009-12-14"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GLES Long-term Panel 05-09-13",
+      "pollster": "GLES Long-term panel in the year of the federal election (opinion on leading politicians)",
+      "last_marginal_date": "2013-12-11",
+      "why_not_requested": "dormant: last marginal 2013-12-11"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GLES Long-term Panel 09-13-17",
+      "pollster": "GLES Long-term panel in the year of the federal election (opinion on leading politicians)",
+      "last_marginal_date": "2013-12-11",
+      "why_not_requested": "dormant: last marginal 2013-12-11"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GLES Online-Tracking",
+      "pollster": "GLES Cross-section study several times a year (opinion on leading politicians; \"Skalometer\")",
+      "last_marginal_date": "2017-12-15",
+      "why_not_requested": "dormant: last marginal 2017-12-15"
+    },
+    {
+      "country_key": "Germany",
+      "series": "GLES Rolling Cross-section",
+      "pollster": "GLES  Weekly rolling cross-section study pre-election (opinion on leading politicians; \"Skalometer\")",
+      "last_marginal_date": "2017-10-05",
+      "why_not_requested": "dormant: last marginal 2017-10-05"
+    },
+    {
+      "country_key": "Germany",
+      "series": "German Election Study",
+      "pollster": "Reoccuring surveys in relation to federal elections (government satisfaction)",
+      "last_marginal_date": "1990-05-07",
+      "why_not_requested": "dormant: last marginal 1990-05-07"
+    },
+    {
+      "country_key": "Germany",
+      "series": "INFRATEST_GOV",
+      "pollster": "Infratest dimap (government approval/satisfaction)",
+      "last_marginal_date": "2022-02-02",
+      "why_not_requested": "dormant: last marginal 2022-02-02"
+    },
+    {
+      "country_key": "Germany",
+      "series": "IfD-Allensbach",
+      "pollster": "IfD-Allensbach Kanzlertrend (agreement with policies/politics of the Chancellor)",
+      "last_marginal_date": "2024-01-18",
+      "why_not_requested": "dormant: last marginal 2024-01-18"
+    }
+  ]
+}

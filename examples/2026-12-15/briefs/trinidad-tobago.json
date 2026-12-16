@@ -1,0 +1,68 @@
+{
+  "brief_version": 1,
+  "country": "Trinidad & Tobago",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Trinidad & Tobago_PM": "Prime Minister (head of government)"
+  },
+  "series": [
+    {
+      "country_key": "Trinidad & Tobago_PM",
+      "series": "BisramNACTA",
+      "pollster": "BisramNACTA",
+      "office": "prime_minister",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-06-16",
+      "last_marginal_date": "2025-06-15",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 84.0,
+          "neutral": 7.0,
+          "negative": 9.0,
+          "source": "https://icdn.today/nacta-poll-kamlas-popularity-as-pm-in-trinidad-and-tobago-reaches-record-high/"
+        }
+      ],
+      "known_source_urls": [
+        "https://icdn.today/nacta-poll-kamlas-popularity-as-pm-in-trinidad-and-tobago-reaches-record-high/"
+      ],
+      "known_source_domains": [
+        "icdn.today"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Trinidad & Tobago_GOV",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "GALLUPWORLD_LSHP",
+      "last_marginal_date": "2017-07-15",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Trinidad & Tobago_GOV",
+      "series": "SBS",
+      "pollster": "Solutions by Simulation/Nigel Henry",
+      "last_marginal_date": "2014-05-21",
+      "why_not_requested": "dormant: last marginal 2014-05-21"
+    },
+    {
+      "country_key": "Trinidad & Tobago_PM",
+      "series": "SBS",
+      "pollster": "Solutions by Simulation/Nigel Henry",
+      "last_marginal_date": "2021-08-12",
+      "why_not_requested": "dormant: last marginal 2021-08-12"
+    }
+  ]
+}

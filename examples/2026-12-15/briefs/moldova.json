@@ -1,0 +1,119 @@
+{
+  "brief_version": 1,
+  "country": "Moldova",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Moldova_Gov": "The national government / cabinet"
+  },
+  "series": [
+    {
+      "country_key": "Moldova_Gov",
+      "series": "IRI",
+      "pollster": "International Republican Institute",
+      "office": "government",
+      "question_type": "Approval",
+      "question_wording": "Do you approve or disapprove of the [NAME] government? (Strongly Approve, Somewhat Approve, Somewhat Disapprove, Strongly Disapprove) || Do you approve or disapprove of the activities of the President of Moldova, [Name]?",
+      "method": null,
+      "search_from": "2025-05-19",
+      "last_marginal_date": "2025-05-18",
+      "typical_interval_days": 226.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-07-01",
+          "date_precision": "day",
+          "sample_size": 1225,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "Pdf: NationalSurveyMoldova2024_May"
+        },
+        {
+          "date": "2024-02-22",
+          "date_precision": "day",
+          "sample_size": 1247,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "Pdf: NationalSurveyMoldova2024_May"
+        },
+        {
+          "date": "2024-06-13",
+          "date_precision": "day",
+          "sample_size": 1225,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "Pdf: NationalSurveyMoldova2024_May"
+        },
+        {
+          "date": "2025-05-18",
+          "date_precision": "day",
+          "sample_size": 1206,
+          "positive": 61.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "Pdf: MDA-25-NS-01-PT-For-Publication"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Moldova_Gov",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-06-24",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Moldova_Gov",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-24",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Moldova_Gov",
+      "series": "IRI-past",
+      "pollster": "International Republican Institute",
+      "last_marginal_date": "2024-06-13",
+      "why_not_requested": "dormant: last marginal 2024-06-13"
+    },
+    {
+      "country_key": "Moldova_PM",
+      "series": "AVANGARDE_PMTRUST",
+      "pollster": "AVANGARDE_PMTRUST",
+      "last_marginal_date": "2024-10-10",
+      "why_not_requested": "dormant: last marginal 2024-10-10"
+    },
+    {
+      "country_key": "Moldova_PM",
+      "series": "IRI",
+      "pollster": "International Republican Institute",
+      "last_marginal_date": "2024-06-13",
+      "why_not_requested": "dormant: last marginal 2024-06-13"
+    },
+    {
+      "country_key": "Moldova_Pres",
+      "series": "AVANGARDE_PRESTRUST",
+      "pollster": "Avangarde - President Trust",
+      "last_marginal_date": "2024-10-10",
+      "why_not_requested": "dormant: last marginal 2024-10-10"
+    },
+    {
+      "country_key": "Moldova_Pres",
+      "series": "IRI",
+      "pollster": "International Republican Institute",
+      "last_marginal_date": "2024-06-13",
+      "why_not_requested": "dormant: last marginal 2024-06-13"
+    }
+  ]
+}

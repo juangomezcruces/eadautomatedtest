@@ -1,0 +1,249 @@
+{
+  "brief_version": 1,
+  "country": "Indonesia",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Indonesia": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Indonesia",
+      "series": "IKPI",
+      "pollster": "Indonesian Political Indicators Survey Instititue (IKPI)",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "In general, are you very satisfied, somewhat satisfied, somewhat dissatisfied, or not at all satisfied with President Prabowo Subianto's work?",
+      "method": null,
+      "search_from": "2025-09-10",
+      "last_marginal_date": "2025-09-09",
+      "typical_interval_days": 58.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.31,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-07-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 82.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.usnews.com/news/world/articles/2024-10-04/poll-shows-indonesia-presidents-approval-rating-falls-after-protests-but-still-popular"
+        },
+        {
+          "date": "2024-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 75.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.usnews.com/news/world/articles/2024-10-04/poll-shows-indonesia-presidents-approval-rating-falls-after-protests-but-still-popular"
+        },
+        {
+          "date": "2025-01-21",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 79.3,
+          "neutral": null,
+          "negative": 16.9,
+          "source": "https://news.detik.com/berita/d-7751938/survei-indikator-79-3-responden-puas-100-hari-kinerja-prabowo"
+        },
+        {
+          "date": "2025-09-09",
+          "date_precision": "day",
+          "sample_size": 1220,
+          "positive": 59.8,
+          "neutral": null,
+          "negative": 39.6,
+          "source": "https://indonesiabusinesspost.com/5323/Politics/survey-shows-public-satisfaction-with-president-prabowo-drops-to-58-9-percent"
+        }
+      ],
+      "known_source_urls": [
+        "https://indonesiabusinesspost.com/5323/Politics/survey-shows-public-satisfaction-with-president-prabowo-drops-to-58-9-percent",
+        "https://news.detik.com/berita/d-7751938/survei-indikator-79-3-responden-puas-100-hari-kinerja-prabowo",
+        "https://www.usnews.com/news/world/articles/2024-10-04/poll-shows-indonesia-presidents-approval-rating-falls-after-protests-but-still-popular",
+        "https://20.detik.com/detikupdate/20240421-240421089/indikator-politik-kepuasan-terhadap-kinerja-jokowi-77-2",
+        "https://news.detik.com/pemilu/d-7216548/survei-indikator-76-6-responden-puas-kinerja-jokowi"
+      ],
+      "known_source_domains": [
+        "news.detik.com",
+        "20.detik.com",
+        "usnews.com",
+        "indonesiabusinesspost.com"
+      ]
+    },
+    {
+      "country_key": "Indonesia",
+      "series": "KOMPASS_APP",
+      "pollster": "Kompas - Presidential Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-01-11",
+      "last_marginal_date": "2025-01-10",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-10",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 80.9,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.reuters.com/world/asia-pacific/indonesia-president-gets-81-approval-rating-after-first-100-days-poll-shows-2025-01-20/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.reuters.com/world/asia-pacific/indonesia-president-gets-81-approval-rating-after-first-100-days-poll-shows-2025-01-20/"
+      ],
+      "known_source_domains": [
+        "reuters.com"
+      ]
+    },
+    {
+      "country_key": "Indonesia",
+      "series": "KOMPASS_IMG",
+      "pollster": "Kompass - President Image",
+      "office": "executive",
+      "question_type": "Image",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-01-11",
+      "last_marginal_date": "2025-01-10",
+      "typical_interval_days": null,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-10",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 94.1,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.reuters.com/world/asia-pacific/indonesia-president-gets-81-approval-rating-after-first-100-days-poll-shows-2025-01-20/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.reuters.com/world/asia-pacific/indonesia-president-gets-81-approval-rating-after-first-100-days-poll-shows-2025-01-20/"
+      ],
+      "known_source_domains": [
+        "reuters.com"
+      ]
+    },
+    {
+      "country_key": "Indonesia",
+      "series": "LSI",
+      "pollster": "Lingkaran Survei Indonesia",
+      "office": "executive",
+      "question_type": "Satisfaction",
+      "question_wording": "In general, so far, are you very satisfied, quite satisfied, not satisfied, or not at all satisfied with the work of? [President's Name] / Secara umum, apakah sejauh ini Ibu/Bapak sangat puas, cukup puas, kurang puas, atau tidak puas sama sekali dengan kerja Presiden Joko Widodo (Jokowi)?",
+      "method": null,
+      "search_from": "2025-06-01",
+      "last_marginal_date": "2025-05-31",
+      "typical_interval_days": 61.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.021,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-01-15",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 76.2,
+          "neutral": null,
+          "negative": null,
+          "source": "https://thediplomat.com/2023/01/indonesias-jokowi-registers-all-time-high-approval-rating/"
+        },
+        {
+          "date": "2024-10-03",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 80.8,
+          "neutral": null,
+          "negative": null,
+          "source": "https://jakartaglobe.id/news/survey-shows-808-pct-approval-rating-for-jokowi-as-term-nears-end#goog_rewarded"
+        },
+        {
+          "date": "2025-03-26",
+          "date_precision": "day",
+          "sample_size": 1214,
+          "positive": 88.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.asia-pacific-solidarity.net/news/2025-04-14/lsi-survey-shows-high-public-trust-prabowo-reaches-88-percent.html"
+        },
+        {
+          "date": "2025-05-31",
+          "date_precision": "day",
+          "sample_size": 1200,
+          "positive": 81.2,
+          "neutral": null,
+          "negative": 18.3,
+          "source": "https://nasional.kompas.com/read/2025/06/04/15585331/survei-lsi-denny-ja-tingkat-kepuasan-publik-pada-prabowo-gibran-capai-81-2"
+        }
+      ],
+      "known_source_urls": [
+        "https://nasional.kompas.com/read/2025/06/04/15585331/survei-lsi-denny-ja-tingkat-kepuasan-publik-pada-prabowo-gibran-capai-81-2",
+        "https://www.asia-pacific-solidarity.net/news/2025-04-14/lsi-survey-shows-high-public-trust-prabowo-reaches-88-percent.html",
+        "https://jakartaglobe.id/news/survey-shows-808-pct-approval-rating-for-jokowi-as-term-nears-end#goog_rewarded",
+        "https://thediplomat.com/2023/01/indonesias-jokowi-registers-all-time-high-approval-rating/",
+        "https://www.thejakartapost.com/paper/2022/09/19/fuel-price-hike-hits-jokowis-popularity.html"
+      ],
+      "known_source_domains": [
+        "thejakartapost.com",
+        "thediplomat.com",
+        "jakartaglobe.id",
+        "asia-pacific-solidarity.net",
+        "nasional.kompas.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Indonesia",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Indonesia",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-01",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Indonesia",
+      "series": "PUSDEHAM",
+      "pollster": "Pusat Studi Demokrasi dan Hak Asasi Manusia",
+      "last_marginal_date": "2024-02-15",
+      "why_not_requested": "dormant: last marginal 2024-02-15"
+    },
+    {
+      "country_key": "Indonesia",
+      "series": "SMRC",
+      "pollster": "SMRC",
+      "last_marginal_date": "2024-10-26",
+      "why_not_requested": "dormant: last marginal 2024-10-26"
+    }
+  ]
+}

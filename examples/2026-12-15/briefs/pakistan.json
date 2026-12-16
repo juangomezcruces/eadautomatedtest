@@ -1,0 +1,103 @@
+{
+  "brief_version": 1,
+  "country": "Pakistan",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Pakistan": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Pakistan",
+      "series": "GALLUPPAK",
+      "pollster": "Gallup Pakistan",
+      "office": "executive",
+      "question_type": "Opinion",
+      "question_wording": "What is your opinion on prime minister (name)'s overall performance? (range from very good, good, bad, very bad)",
+      "method": null,
+      "search_from": "2025-06-16",
+      "last_marginal_date": "2025-06-15",
+      "typical_interval_days": 143.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.026
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-04-09",
+          "date_precision": "day",
+          "sample_size": 800,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://web.archive.org/web/20220407020559/https://gallup.com.pk/wp/wp-content/uploads/2022/04/Snap-National-Poll-National-ASSEMBLY-DISSOLUTION-and-Views-of-Pakistani-Public-.pdf"
+        },
+        {
+          "date": "2023-02-21",
+          "date_precision": "day",
+          "sample_size": 1760,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 65.0,
+          "source": "https://web.archive.org/web/20230307054519/https://gallup.com.pk/wp/wp-content/uploads/2023/03/public-pulse-06.03.23.pdf"
+        },
+        {
+          "date": "2024-01-23",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 22.0,
+          "neutral": null,
+          "negative": 75.0,
+          "source": "https://news.gallup.com/poll/701651/signs-recovery-pakistan.aspx?utm_source=chatgpt.com"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 61.0,
+          "source": "https://news.gallup.com/poll/701651/signs-recovery-pakistan.aspx?utm_source=chatgpt.com"
+        }
+      ],
+      "known_source_urls": [
+        "https://news.gallup.com/poll/701651/signs-recovery-pakistan.aspx?utm_source=chatgpt.com",
+        "https://web.archive.org/web/20230307054519/https://gallup.com.pk/wp/wp-content/uploads/2023/03/public-pulse-06.03.23.pdf",
+        "https://web.archive.org/web/20220407020559/https://gallup.com.pk/wp/wp-content/uploads/2022/04/Snap-National-Poll-National-ASSEMBLY-DISSOLUTION-and-Views-of-Pakistani-Public-.pdf",
+        "https://gallup.com.pk/post/33081",
+        "https://www.gallup.com.pk/post/32893"
+      ],
+      "known_source_domains": [
+        "gallup.com.pk",
+        "web.archive.org",
+        "news.gallup.com",
+        "iri.org",
+        "ipor.com.pk"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Pakistan",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-10",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Pakistan",
+      "series": "IRI",
+      "pollster": "International Republican Institute",
+      "last_marginal_date": "2018-11-22",
+      "why_not_requested": "dormant: last marginal 2018-11-22"
+    },
+    {
+      "country_key": "Pakistan",
+      "series": "Pulse Consultant",
+      "pollster": "Pulse Consultant",
+      "last_marginal_date": "2018-11-28",
+      "why_not_requested": "dormant: last marginal 2018-11-28"
+    }
+  ]
+}

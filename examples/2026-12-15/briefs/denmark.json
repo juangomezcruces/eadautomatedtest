@@ -1,0 +1,443 @@
+{
+  "brief_version": 1,
+  "country": "Denmark",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Denmark": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Denmark",
+      "series": "EPINION",
+      "pollster": "Epinion",
+      "office": "executive",
+      "question_type": "PM job",
+      "question_wording": "How is the Prime Minister doing her job, very well + well poorly+very poorly?",
+      "method": null,
+      "search_from": "2025-11-16",
+      "last_marginal_date": "2025-11-15",
+      "typical_interval_days": 39.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.2
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 2034,
+          "positive": 39.0,
+          "neutral": null,
+          "negative": 32.0,
+          "source": "https://www.dr.dk/nyheder/politik/ny-maaling-giver-socialdemokratiet-den-daarligste-opbakning-under-mette-frederiksen"
+        },
+        {
+          "date": "2025-08-15",
+          "date_precision": "day",
+          "sample_size": 2034,
+          "positive": 36.0,
+          "neutral": null,
+          "negative": 34.0,
+          "source": "https://www.dr.dk/nyheder/politik/ny-maaling-giver-socialdemokratiet-den-daarligste-opbakning-under-mette-frederiksen"
+        },
+        {
+          "date": "2025-10-15",
+          "date_precision": "day",
+          "sample_size": 2034,
+          "positive": 38.0,
+          "neutral": null,
+          "negative": 33.0,
+          "source": "https://www.dr.dk/nyheder/politik/ny-maaling-giver-socialdemokratiet-den-daarligste-opbakning-under-mette-frederiksen"
+        },
+        {
+          "date": "2025-11-15",
+          "date_precision": "day",
+          "sample_size": 2034,
+          "positive": 29.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "https://www.dr.dk/nyheder/politik/ny-maaling-giver-socialdemokratiet-den-daarligste-opbakning-under-mette-frederiksen"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.dr.dk/nyheder/politik/ny-maaling-giver-socialdemokratiet-den-daarligste-opbakning-under-mette-frederiksen",
+        "https://archive.ph/XUc3R",
+        "https://www.dr.dk/nyheder/politik/ny-maaling-trumps-angreb-rammer-vidt-forskelligt-i-den-danske-regering",
+        "https://indblik.dk/ny-maaling-mette-frederiksen-har-aldrig-vaeret-saa-upopulaer-som-nu/",
+        "https://ditoverblik.dk/mette-frederiksen-mere-upopulaer-end-nogensinde/"
+      ],
+      "known_source_domains": [
+        "dr.dk",
+        "statista.com",
+        "ditoverblik.dk",
+        "indblik.dk",
+        "archive.ph"
+      ]
+    },
+    {
+      "country_key": "Denmark",
+      "series": "PrimeTime_Gov",
+      "pollster": "PrimeTime_Gov",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-05",
+      "last_marginal_date": "2025-02-04",
+      "typical_interval_days": 364.5,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.2,
+        "share_with_neutral": 0.2
+      },
+      "recent_marginals": [
+        {
+          "date": "2022-02-24",
+          "date_precision": "day",
+          "sample_size": 1145,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2023/03/PRIMETIME_TILLIDSBAROMETER_2022.pdf?media=1759827253"
+        },
+        {
+          "date": "2023-02-06",
+          "date_precision": "day",
+          "sample_size": 1043,
+          "positive": 35.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2023/03/PRIMETIME_TILLIDSBAROMETER_2023.pdf?media=1759827253"
+        },
+        {
+          "date": "2024-02-08",
+          "date_precision": "day",
+          "sample_size": 1021,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2024/03/PRIMETIME_TILLIDSBAROMETER_2024.pdf?media=1759827253"
+        },
+        {
+          "date": "2025-02-04",
+          "date_precision": "day",
+          "sample_size": 1018,
+          "positive": 40.0,
+          "neutral": 16.0,
+          "negative": 44.0,
+          "source": "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2025/04/PRIMETIME_TILLIDSBAROMETER_2025.pdf?media=1759827253"
+        }
+      ],
+      "known_source_urls": [
+        "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2025/04/PRIMETIME_TILLIDSBAROMETER_2025.pdf?media=1759827253",
+        "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2024/03/PRIMETIME_TILLIDSBAROMETER_2024.pdf?media=1759827253",
+        "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2023/03/PRIMETIME_TILLIDSBAROMETER_2023.pdf?media=1759827253",
+        "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2023/03/PRIMETIME_TILLIDSBAROMETER_2022.pdf?media=1759827253",
+        "https://usercontent.one/wp/primetime.dk/wp-content/uploads/2022/03/PRIMETIME_TILLIDSBAROMETER_2021.pdf"
+      ],
+      "known_source_domains": [
+        "usercontent.one"
+      ]
+    },
+    {
+      "country_key": "Denmark",
+      "series": "Voxmeter",
+      "pollster": "Voxmeter",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-02-09",
+      "last_marginal_date": "2026-02-08",
+      "typical_interval_days": 28.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-12-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 33.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://voxmeter.dk/meningsmalinger/"
+        },
+        {
+          "date": "2026-01-11",
+          "date_precision": "day",
+          "sample_size": 1001,
+          "positive": 41.2,
+          "neutral": null,
+          "negative": null,
+          "source": "https://voxmeter.dk/meningsmalinger/"
+        },
+        {
+          "date": "2026-01-25",
+          "date_precision": "day",
+          "sample_size": 1035,
+          "positive": 40.9,
+          "neutral": null,
+          "negative": null,
+          "source": "https://www.kristeligt-dagblad.dk/danmark/regeringen-faar-bedste-voxmeter-maaling-i-aar-midt-i-groenland-krise"
+        },
+        {
+          "date": "2026-02-08",
+          "date_precision": "day",
+          "sample_size": 1007,
+          "positive": 46.1,
+          "neutral": null,
+          "negative": null,
+          "source": "https://voxmeter.dk/meningsmalinger/"
+        }
+      ],
+      "known_source_urls": [
+        "https://voxmeter.dk/meningsmalinger/",
+        "https://www.kristeligt-dagblad.dk/danmark/regeringen-faar-bedste-voxmeter-maaling-i-aar-midt-i-groenland-krise"
+      ],
+      "known_source_domains": [
+        "voxmeter.dk",
+        "kristeligt-dagblad.dk"
+      ]
+    },
+    {
+      "country_key": "Denmark",
+      "series": "YouGovEuroTrack_Gov",
+      "pollster": "YouGov Eurotrack/Handelsblatt Government Approval",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": "\"Do you approve or disapprove of the government's record to date?\"",
+      "method": null,
+      "search_from": "2026-01-28",
+      "last_marginal_date": "2026-01-27",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.02
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-21",
+          "date_precision": "day",
+          "sample_size": 999,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 39.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Mar25_w_dKHbIBf.pdf"
+        },
+        {
+          "date": "2025-11-22",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 34.0,
+          "neutral": 18.0,
+          "negative": 48.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf"
+        },
+        {
+          "date": "2025-12-11",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 30.0,
+          "neutral": 16.0,
+          "negative": 54.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf"
+        },
+        {
+          "date": "2026-01-27",
+          "date_precision": "day",
+          "sample_size": 1007,
+          "positive": 42.0,
+          "neutral": 19.0,
+          "negative": 40.0,
+          "source": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Jan26_w.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Jan26_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Mar25_w_dKHbIBf.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Feb25_Zy6Rw4I.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec24.pdf"
+      ],
+      "known_source_domains": [
+        "d3nkl3psvxxpe9.cloudfront.net",
+        "docs.cdn.yougov.com",
+        "ygo-assets-websites-editorial-emea.yougov.net"
+      ]
+    },
+    {
+      "country_key": "Denmark",
+      "series": "YouGovEuroTrack_PM",
+      "pollster": "YouGovEuroTrack_PM",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-28",
+      "last_marginal_date": "2026-01-27",
+      "typical_interval_days": 47.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-03-21",
+          "date_precision": "day",
+          "sample_size": 999,
+          "positive": 45.0,
+          "neutral": 6.0,
+          "negative": 50.0,
+          "source": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Mar25_w_dKHbIBf.pdf"
+        },
+        {
+          "date": "2025-11-22",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 38.0,
+          "neutral": 4.0,
+          "negative": 58.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf"
+        },
+        {
+          "date": "2025-12-11",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 34.0,
+          "neutral": 3.0,
+          "negative": 63.0,
+          "source": "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf"
+        },
+        {
+          "date": "2026-01-27",
+          "date_precision": "day",
+          "sample_size": 1007,
+          "positive": 44.0,
+          "neutral": 4.0,
+          "negative": 52.0,
+          "source": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Jan26_w.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Jan26_w.pdf",
+        "https://d3nkl3psvxxpe9.cloudfront.net/documents/Topline_Eurotrack_Dec25_w.pdf",
+        "https://ygo-assets-websites-editorial-emea.yougov.net/documents/Topline_Eurotrack_Mar25_w_dKHbIBf.pdf"
+      ],
+      "known_source_domains": [
+        "ygo-assets-websites-editorial-emea.yougov.net",
+        "d3nkl3psvxxpe9.cloudfront.net"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Denmark",
+      "series": "CSES",
+      "pollster": "Comparative Survey of Electoral Systems (CSES)",
+      "last_marginal_date": "2022-02-15",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "EES-GOV",
+      "pollster": "EES-GOV",
+      "last_marginal_date": "2014-06-25",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "ESS",
+      "pollster": "ESS",
+      "last_marginal_date": "2019-01-07",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-08-11",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-08-11",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "GREENS-ANALYSEINSTITUT",
+      "pollster": "GREENS-ANALYSEINSTITUT",
+      "last_marginal_date": "2019-11-15",
+      "why_not_requested": "dormant: last marginal 2019-11-15"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "Gallup-Govt",
+      "pollster": "Gallup Govt Performance",
+      "last_marginal_date": "2006-11-02",
+      "why_not_requested": "dormant: last marginal 2006-11-02"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "IFKA-GOVPERF",
+      "pollster": "Institut for Konjunktur Analyse (IFKA) Govt. Performance",
+      "last_marginal_date": "1988-03-15",
+      "why_not_requested": "dormant: last marginal 1988-03-15"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "IFKA-GOVTRUST",
+      "pollster": "Institut for Konjunktur Analyse (IFKA) Govt. Confidence",
+      "last_marginal_date": "2000-03-15",
+      "why_not_requested": "dormant: last marginal 2000-03-15"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "IFKA-PMCRED",
+      "pollster": "Institut for Konjunktur Analyse (IFKA) PM Credibility",
+      "last_marginal_date": "1998-12-15",
+      "why_not_requested": "dormant: last marginal 1998-12-15"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "OBSERVAGOVT",
+      "pollster": "Observa Govt Work Rating",
+      "last_marginal_date": "1989-07-09",
+      "why_not_requested": "dormant: last marginal 1989-07-09"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "SONARGOVT",
+      "pollster": "Sonar Govt Work",
+      "last_marginal_date": "1997-06-15",
+      "why_not_requested": "dormant: last marginal 1997-06-15"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "SONARPMRATE",
+      "pollster": "Sonar Prime Minister Rating",
+      "last_marginal_date": "1998-06-08",
+      "why_not_requested": "dormant: last marginal 1998-06-08"
+    },
+    {
+      "country_key": "Denmark",
+      "series": "SONARPMWORK",
+      "pollster": "Sonar Prime Minister Work",
+      "last_marginal_date": "1994-11-27",
+      "why_not_requested": "dormant: last marginal 1994-11-27"
+    }
+  ]
+}

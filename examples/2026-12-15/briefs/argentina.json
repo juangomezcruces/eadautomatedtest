@@ -1,0 +1,2538 @@
+{
+  "brief_version": 1,
+  "country": "Argentina",
+  "as_of": "2026-12-15",
+  "offices": {
+    "Argentina": "The chief executive (the president in presidential systems, the prime minister in parliamentary ones)"
+  },
+  "series": [
+    {
+      "country_key": "Argentina",
+      "series": "ANALOGIASGES",
+      "pollster": "Analogías Investigación y Estrategia (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Qué evaluación de gobierno hace usted hasta ahora del gobierno de (Nombre del Presidente)?",
+      "method": null,
+      "search_from": "2025-09-29",
+      "last_marginal_date": "2025-09-28",
+      "typical_interval_days": 40.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-28",
+          "date_precision": "day",
+          "sample_size": 2758,
+          "positive": 36.2,
+          "neutral": null,
+          "negative": 45.3,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-08-28",
+          "date_precision": "day",
+          "sample_size": 2896,
+          "positive": 37.8,
+          "neutral": null,
+          "negative": 45.9,
+          "source": "https://www.as-coa.org/articles/approval-tracker-argentinas-president-javier-milei"
+        },
+        {
+          "date": "2025-09-28",
+          "date_precision": "day",
+          "sample_size": 2896,
+          "positive": 37.8,
+          "neutral": null,
+          "negative": 45.9,
+          "source": "https://www.as-coa.org/articles/approval-tracker-argentinas-president-javier-milei"
+        },
+        {
+          "date": "2025-09-28",
+          "date_precision": "day",
+          "sample_size": 2896,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "Approval Tracker: Argentina's President Javier Milei | AS/COA"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.as-coa.org/articles/approval-tracker-argentinas-president-javier-milei",
+        "https://www.primerplanoonline.com.ar/index.php/2020/04/14/la-imagen-positiva-de-alberto-fernandez-por-las-nubes-segun-la-consultora-analogias-alcanzo-el-91-por-el-efecto-pandemia/",
+        "https://www.perfil.com/noticias/politica/encuesta-imagen-positiva-alberto-fernandez-escala-en-medio-pandemia-coronavirus.phtml",
+        "https://www.grupolaprovincia.com/argentina/encuesta-como-continua-la-aceptacion-de-macri-entre-los-argentinos-188406"
+      ],
+      "known_source_domains": [
+        "as-coa.org",
+        "grupolaprovincia.com",
+        "perfil.com",
+        "primerplanoonline.com.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ANALOGIASIMAG",
+      "pollster": "Analogías Investigación y Estrategia (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: positiva v. negativa v. ns/nc",
+      "method": null,
+      "search_from": "2025-04-29",
+      "last_marginal_date": "2025-04-28",
+      "typical_interval_days": 59.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.774,
+        "share_with_neutral": 0.29
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-31",
+          "date_precision": "day",
+          "sample_size": 2689,
+          "positive": 47.7,
+          "neutral": null,
+          "negative": 46.7,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-12-09",
+          "date_precision": "day",
+          "sample_size": 2612,
+          "positive": 44.7,
+          "neutral": null,
+          "negative": 43.4,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-28",
+          "date_precision": "day",
+          "sample_size": 2733,
+          "positive": 49.7,
+          "neutral": null,
+          "negative": 47.9,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-04-28",
+          "date_precision": "day",
+          "sample_size": 2758,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 48.5,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.perfil.com/noticias/politica/encuesta-javier-milei-consolida-su-imagen-positiva-pero-crece-el-descontento-social-por-el-ajuste-y-la-dolarizacion.phtml",
+        "https://analogiasconsultora.com/wp-content/uploads/2022/12/Analogias-Consultora-Estudio-Nacional-Noviembre-2022.pdf",
+        "https://analogiasconsultora.com/wp-content/uploads/2022/11/Informe-nacional-octubre-2022.pdf",
+        "https://spartanitarg.sharepoint.com/sites/AnalogiasConsultora/Publicaciones%20Analogias/Forms/AllItems.aspx?id=%2Fsites%2FAnalogiasConsultora%2FPublicaciones%20Analogias%2FPublicaciones%20web%2F2022%2FAnalogias%2DEstudio%2DNacional%2DSeptiembre%2D2022%2Epdf&parent=%2Fsites%2FAnalogiasConsultora%2FPublicaciones%20Analogias%2FPublicaciones%20web%2F2022&p=true&ga=1",
+        "https://spartanitarg.sharepoint.com/sites/AnalogiasConsultora/Publicaciones%20Analogias/Forms/AllItems.aspx?id=%2Fsites%2FAnalogiasConsultora%2FPublicaciones%20Analogias%2FPublicaciones%20web%2F2022%2FAnalog%C3%ADas%20%2D%20Estudio%20Nacional%20Agosto%202022%2Epdf&parent=%2Fsites%2FAnalogiasConsultora%2FPublicaciones%20Analogias%2FPublicaciones%20web%2F2022&p=true&ga=1"
+      ],
+      "known_source_domains": [
+        "spartanitarg.sharepoint.com",
+        "lanacion.com.ar",
+        "informepolitico.com.ar",
+        "analogias.com.ar",
+        "grupolaprovincia.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ARESCO",
+      "pollster": "Aurelio Aresco (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "Gestión: muy/buena v. regular v. muy/mala",
+      "method": null,
+      "search_from": "2025-03-16",
+      "last_marginal_date": "2025-03-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.943,
+        "share_with_neutral": 0.34
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.5,
+          "neutral": null,
+          "negative": 46.6,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 55.9,
+          "neutral": null,
+          "negative": 42.1,
+          "source": "https://www.instagram.com/senador.liberal/p/DD50Mvht1i1/?img_index=1"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 56.7,
+          "neutral": null,
+          "negative": 41.4,
+          "source": "https://www.instagram.com/senador.liberal/p/DD50Mvht1i1/?img_index=1"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": 3000,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": 45.7,
+          "source": "https://elintransigente.com/2025/03/una-consultora-cercana-a-javier-milei-revelo-que-su-imagen-positiva-bajo-durante-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://elintransigente.com/2025/03/una-consultora-cercana-a-javier-milei-revelo-que-su-imagen-positiva-bajo-durante-2025/",
+        "https://www.instagram.com/senador.liberal/p/DD50Mvht1i1/?img_index=1",
+        "https://urgente24.com/actualidad/milei-sostiene-su-imagen-pero-es-todo-expectativa-tiene-que-haber-resultados-n576342",
+        "https://aresco.com/como-esta-la-imagen-del-presidente-milei-25-03-2024/",
+        "https://www.infobae.com/politica/2024/02/27/que-dice-la-encuesta-que-compartio-javier-milei-imagen-expectativas-economicas-y-la-polemica-con-los-artistas/"
+      ],
+      "known_source_domains": [
+        "yaesta.blogspot.com",
+        "lanacion.com.ar",
+        "pilarpolitico.com.ar",
+        "letrap.com.ar",
+        "instagram.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ATLASINTELAPP",
+      "pollster": "Atlas Intel (Approval)",
+      "office": "executive",
+      "question_type": "Conduciendo",
+      "question_wording": "¿Usted aprueba o desaprueba la forma en que [nombre] está conduciendo el Gobierno del Ecuador?",
+      "method": null,
+      "search_from": "2025-02-01",
+      "last_marginal_date": "2025-01-31",
+      "typical_interval_days": 91.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-15",
+          "date_precision": "day",
+          "sample_size": 1839,
+          "positive": 42.8,
+          "neutral": null,
+          "negative": 50.7,
+          "source": "https://cdn.atlasintel.org/de275f0b-8199-4ff9-9fbd-4ac737020b90.pdf"
+        },
+        {
+          "date": "2024-11-27",
+          "date_precision": "day",
+          "sample_size": 1621,
+          "positive": 46.9,
+          "neutral": null,
+          "negative": 45.8,
+          "source": "https://cdn.atlasintel.org/670c554a-61d8-4db0-b919-dea6dc316e35.pdf"
+        },
+        {
+          "date": "2024-12-31",
+          "date_precision": "day",
+          "sample_size": 1842,
+          "positive": 47.4,
+          "neutral": null,
+          "negative": 45.0,
+          "source": "https://cdn.atlasintel.org/b4cc7103-78dd-4c78-8e93-d09a111b9e13.pdf"
+        },
+        {
+          "date": "2025-01-31",
+          "date_precision": "day",
+          "sample_size": 1748,
+          "positive": 46.8,
+          "neutral": null,
+          "negative": 49.9,
+          "source": "https://cdn.atlasintel.org/df60c308-0a68-4d5f-b0b7-36ac08012588.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/df60c308-0a68-4d5f-b0b7-36ac08012588.pdf",
+        "https://cdn.atlasintel.org/b4cc7103-78dd-4c78-8e93-d09a111b9e13.pdf",
+        "https://cdn.atlasintel.org/670c554a-61d8-4db0-b919-dea6dc316e35.pdf",
+        "https://cdn.atlasintel.org/de275f0b-8199-4ff9-9fbd-4ac737020b90.pdf",
+        "https://atlasintel.org/poll/latam-pulse-comparative-report-october-2024-2024-10-31"
+      ],
+      "known_source_domains": [
+        "cdn.atlasintel.org",
+        "atlasintel.org"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ATLASINTELGES",
+      "pollster": "Atlas Intel (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-02-01",
+      "last_marginal_date": "2025-01-31",
+      "typical_interval_days": 38.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-15",
+          "date_precision": "day",
+          "sample_size": 1839,
+          "positive": 34.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://cdn.atlasintel.org/de275f0b-8199-4ff9-9fbd-4ac737020b90.pdf"
+        },
+        {
+          "date": "2024-11-27",
+          "date_precision": "day",
+          "sample_size": 1621,
+          "positive": 40.4,
+          "neutral": null,
+          "negative": 42.8,
+          "source": "https://cdn.atlasintel.org/670c554a-61d8-4db0-b919-dea6dc316e35.pdf"
+        },
+        {
+          "date": "2024-12-31",
+          "date_precision": "day",
+          "sample_size": 1842,
+          "positive": 40.1,
+          "neutral": null,
+          "negative": 45.3,
+          "source": "https://cdn.atlasintel.org/b4cc7103-78dd-4c78-8e93-d09a111b9e13.pdf"
+        },
+        {
+          "date": "2025-01-31",
+          "date_precision": "day",
+          "sample_size": 1748,
+          "positive": 41.7,
+          "neutral": null,
+          "negative": 45.4,
+          "source": "https://cdn.atlasintel.org/8168fe13-6b6d-4c51-a09d-7bc35b544458.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/8168fe13-6b6d-4c51-a09d-7bc35b544458.pdf",
+        "https://cdn.atlasintel.org/b4cc7103-78dd-4c78-8e93-d09a111b9e13.pdf",
+        "https://cdn.atlasintel.org/670c554a-61d8-4db0-b919-dea6dc316e35.pdf",
+        "https://cdn.atlasintel.org/de275f0b-8199-4ff9-9fbd-4ac737020b90.pdf",
+        "https://www.lanacion.com.ar/politica/por-una-decima-una-encuesta-evaluo-el-nivel-de-rechazo-y-aprobacion-de-la-gestion-de-milei-en-sus-nid19032024/"
+      ],
+      "known_source_domains": [
+        "cdn.atlasintel.org",
+        "lanacion.com.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ATLASINTELIMG",
+      "pollster": "Atlas Intel (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen positiva o negativa de los siguientes líderes?",
+      "method": null,
+      "search_from": "2025-12-14",
+      "last_marginal_date": "2025-12-13",
+      "typical_interval_days": 211.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.333
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-10-15",
+          "date_precision": "day",
+          "sample_size": 1839,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://cdn.atlasintel.org/de275f0b-8199-4ff9-9fbd-4ac737020b90.pdf"
+        },
+        {
+          "date": "2024-12-31",
+          "date_precision": "day",
+          "sample_size": 1842,
+          "positive": 54.0,
+          "neutral": 4.0,
+          "negative": 42.0,
+          "source": "https://cdn.atlasintel.org/b4cc7103-78dd-4c78-8e93-d09a111b9e13.pdf"
+        },
+        {
+          "date": "2025-01-31",
+          "date_precision": "day",
+          "sample_size": 1748,
+          "positive": 55.0,
+          "neutral": 4.0,
+          "negative": 41.0,
+          "source": "https://cdn.atlasintel.org/8168fe13-6b6d-4c51-a09d-7bc35b544458.pdf"
+        },
+        {
+          "date": "2025-12-13",
+          "date_precision": "day",
+          "sample_size": 5139,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "Approval Tracker: Argentina's President Javier Milei | AS/COA"
+        }
+      ],
+      "known_source_urls": [
+        "https://cdn.atlasintel.org/8168fe13-6b6d-4c51-a09d-7bc35b544458.pdf",
+        "https://cdn.atlasintel.org/b4cc7103-78dd-4c78-8e93-d09a111b9e13.pdf",
+        "https://cdn.atlasintel.org/de275f0b-8199-4ff9-9fbd-4ac737020b90.pdf",
+        "https://www.lanacion.com.ar/politica/por-una-decima-una-encuesta-evaluo-el-nivel-de-rechazo-y-aprobacion-de-la-gestion-de-milei-en-sus-nid19032024/"
+      ],
+      "known_source_domains": [
+        "cdn.atlasintel.org",
+        "lanacion.com.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ATLASINTELLATAMPULSE",
+      "pollster": "Atlas Intel Latam Pulse (Desempeño)",
+      "office": "executive",
+      "question_type": "Desempeño",
+      "question_wording": "¿Apruebas o desapruebas la gestión del gobierno de Javier Milei?",
+      "method": null,
+      "search_from": "2025-05-27",
+      "last_marginal_date": "2025-05-26",
+      "typical_interval_days": 32.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-24",
+          "date_precision": "day",
+          "sample_size": 1681,
+          "positive": 41.8,
+          "neutral": null,
+          "negative": 47.5,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-05-26",
+          "date_precision": "day",
+          "sample_size": 2031,
+          "positive": 45.3,
+          "neutral": null,
+          "negative": 45.9,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [],
+      "known_source_domains": []
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CBIMAG",
+      "pollster": "CB Consultora (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Muy buena + Buena, Mala + Muy Mala",
+      "method": null,
+      "search_from": "2025-08-23",
+      "last_marginal_date": "2025-08-22",
+      "typical_interval_days": 33.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-05-22",
+          "date_precision": "day",
+          "sample_size": 1325,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 48.3,
+          "source": "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/"
+        },
+        {
+          "date": "2025-06-20",
+          "date_precision": "day",
+          "sample_size": 1337,
+          "positive": 53.5,
+          "neutral": null,
+          "negative": 44.3,
+          "source": "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-07-25",
+          "date_precision": "day",
+          "sample_size": 1134,
+          "positive": 49.5,
+          "neutral": null,
+          "negative": 47.9,
+          "source": "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/"
+        },
+        {
+          "date": "2025-08-22",
+          "date_precision": "day",
+          "sample_size": 1163,
+          "positive": 46.1,
+          "neutral": null,
+          "negative": 51.5,
+          "source": "https://cbconsultoraop.com/agosto-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/"
+        }
+      ],
+      "known_source_urls": [
+        "https://cbconsultoraop.com/agosto-2025-ranking-presidentes-de-sudamerica-ranking-ministros-nac-pais-por-pais/",
+        "https://cbconsultoraop.com/julio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/junio-2025-ranking-presidentes-de-sudamerica/",
+        "https://cbconsultoraop.com/ranking-presidentes-de-sudamerica-mayo-2025/",
+        "https://cbconsultoraop.com/abril-2025-ranking-presidentes-de-sudamerica-ranking-de-parlamentarios-pais-por-pais/"
+      ],
+      "known_source_domains": [
+        "cbconsultoraop.com",
+        "infobae.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CEOP",
+      "pollster": "CEOP/Centro de Estudios de Opinión Pública (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "Gestión: aprueba v. desaprueba || Evaluación de la gestión de (Nombre del Presidente): positiva v. negativa v. ns/nc",
+      "method": null,
+      "search_from": "2025-04-09",
+      "last_marginal_date": "2025-04-08",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.707,
+        "share_with_neutral": 0.171
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177722"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177722"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177722"
+        },
+        {
+          "date": "2025-04-08",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 43.5,
+          "neutral": null,
+          "negative": 54.3,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177722"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177722",
+        "https://www.clarin.com/politica/encuestas-circulan-rosada-arranque-alberto-fernandez-dato-inquietante-cristina-kirchner_0_BrMSTku7.html",
+        "https://www.pagina12.com.ar/120622-para-tres-de-cada-cuatro-es-mala-gestion-y-no-ganga",
+        "https://informedigital.com.ar/noticia/185971",
+        "https://www.pagina12.com.ar/diario/ultimas/20-311617-2016-10-12.html"
+      ],
+      "known_source_domains": [
+        "lv12.com.ar",
+        "informedigital.com.ar",
+        "momento24.com",
+        "pagina12.com.ar",
+        "lanacion.com.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CEOPIMAG",
+      "pollster": "CEOP/Centro de Estudios de Opinión Pública (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen del Presidente: positiva v. negativa v. ns/nc",
+      "method": null,
+      "search_from": "2025-04-09",
+      "last_marginal_date": "2025-04-08",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.705,
+        "share_with_neutral": 0.246
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177725"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177726"
+        },
+        {
+          "date": "2025-02-16",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 43.0,
+          "neutral": null,
+          "negative": 56.0,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177727"
+        },
+        {
+          "date": "2025-04-08",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 42.4,
+          "neutral": null,
+          "negative": 57.4,
+          "source": "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177728"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177728",
+        "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177727",
+        "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177726",
+        "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177725",
+        "https://www.lv12.com.ar/milei/un-informe-senala-que-la-imagen-milei-descendio-56-puntos-n177724"
+      ],
+      "known_source_domains": [
+        "pagina12.com.ar",
+        "lv12.com.ar",
+        "lanacion.com.ar",
+        "fcen.uba.ar",
+        "26noticias.com.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "DAIYB",
+      "pollster": "D'Alessio IROL y Berensztein (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Cómo evalúa la gestión del Gobierno nacional en su conjunto hasta este momento? Muy buena, buena, mala, muy mala",
+      "method": null,
+      "search_from": "2025-05-01",
+      "last_marginal_date": "2025-04-30",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.297
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": 44.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-04-30",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.perfil.com/noticias/politica/el-gobierno-de-milei-llego-a-noviembre-con-50-de-desaprobacion.phtml",
+        "https://www.laprensa.com.ar/Que-piensan-los-argentinos-545759.note.aspx",
+        "https://www.laprensa.com.ar/Monitor-de-humor-social-y-politico-544464.note.aspx",
+        "https://www.perfil.com/noticias/politica/inseguridad-aprobacion-del-76-y-preferencia-por-villarruel-y-bullrich-que-piensan-los-votantes-de-milei-a-122-dias-de-su-asuncion.phtml",
+        "https://www.dalessio.com.ar/el-gobierno-transita-la-etapa-mas-critica-de-su-gestion/"
+      ],
+      "known_source_domains": [
+        "dalessio.com.ar",
+        "es-us.vida-estilo.yahoo.com",
+        "perfil.com",
+        "laprensa.com.ar",
+        "iprofesional.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "DAIYBIM",
+      "pollster": "D'Alessio IROL y Berensztein (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen y posicionamiento de (Nombre): Imagen positiva (Muy Buena + Buena) v. Imagen Negativa (Mala + Muy Mala)",
+      "method": null,
+      "search_from": "2025-05-01",
+      "last_marginal_date": "2025-04-30",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.951,
+        "share_with_neutral": 0.574
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 49.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-04-30",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 44.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.perfil.com/noticias/politica/el-gobierno-de-milei-llego-a-noviembre-con-50-de-desaprobacion.phtml",
+        "https://www.mdzol.com/politica/2024/6/17/segun-una-encuesta-este-es-el-politico-argentino-con-peor-imagen-435755.html",
+        "https://www.laprensa.com.ar/Monitor-de-humor-social-y-politico-544464.note.aspx",
+        "https://www.perfil.com/noticias/politica/inseguridad-aprobacion-del-76-y-preferencia-por-villarruel-y-bullrich-que-piensan-los-votantes-de-milei-a-122-dias-de-su-asuncion.phtml",
+        "https://www.dalessio.com.ar/el-gobierno-transita-la-etapa-mas-critica-de-su-gestion/"
+      ],
+      "known_source_domains": [
+        "dalessio.com.ar",
+        "tn.com.ar",
+        "perfil.com",
+        "notimerica.com",
+        "iprofesional.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "DELFOS_GES",
+      "pollster": "DELFOS Opinion Publica e Informacion de Mercado (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "Respecto de la gestión del presidente [nombre] ¿usted aprueba o desaprueba?",
+      "method": null,
+      "search_from": "2025-05-16",
+      "last_marginal_date": "2025-05-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.4
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 50.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://delfoscba.com.ar/politica/como-llega-el-presidente-javier-milei-a-junio-segun-las-ultimas-encuestas/"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 37.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://delfoscba.com.ar/politica/como-llega-el-presidente-javier-milei-a-junio-segun-las-ultimas-encuestas/"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 41.0,
+          "neutral": null,
+          "negative": 59.0,
+          "source": "https://delfoscba.com.ar/politica/como-llega-el-presidente-javier-milei-a-junio-segun-las-ultimas-encuestas/"
+        },
+        {
+          "date": "2025-05-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 51.0,
+          "source": "https://delfoscba.com.ar/politica/como-llega-el-presidente-javier-milei-a-junio-segun-las-ultimas-encuestas/"
+        }
+      ],
+      "known_source_urls": [
+        "https://delfoscba.com.ar/politica/como-llega-el-presidente-javier-milei-a-junio-segun-las-ultimas-encuestas/",
+        "https://delfoscba.com.ar/politica/aprobacion-de-gestion-y-evaluacion-de-la-economia-en-las-ultimas-encuestas/",
+        "https://3.bp.blogspot.com/-ei6uiGyICCw/WkPrj5w-S_I/AAAAAAAAFuw/HkPIxBDRk00Rr6lwcrV3oAOiwrtADkSqwCLcBGAs/s1600/MACRI%2BDICIEMBRE%2B2017%2B2.jpg"
+      ],
+      "known_source_domains": [
+        "delfoscba.com.ar",
+        "3.bp.blogspot.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "DELFOS_IMG",
+      "pollster": "DELFOS Opinion Publica e Informacion de Mercado (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Que imagen tien de la gestión del presidente [nombre]?",
+      "method": null,
+      "search_from": "2025-02-17",
+      "last_marginal_date": "2025-02-16",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": 3.0,
+          "negative": 49.0,
+          "source": "https://delfoscba.com.ar/politica/el-impacto-del-criptogate-en-la-imagen-de-milei-segun-las-ultimas-mediciones/"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": 5.0,
+          "negative": 50.0,
+          "source": "https://delfoscba.com.ar/politica/el-impacto-del-criptogate-en-la-imagen-de-milei-segun-las-ultimas-mediciones/"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": 4.0,
+          "negative": 45.0,
+          "source": "https://delfoscba.com.ar/politica/el-impacto-del-criptogate-en-la-imagen-de-milei-segun-las-ultimas-mediciones/"
+        },
+        {
+          "date": "2025-02-16",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": 5.0,
+          "negative": 50.0,
+          "source": "https://delfoscba.com.ar/politica/el-impacto-del-criptogate-en-la-imagen-de-milei-segun-las-ultimas-mediciones/"
+        }
+      ],
+      "known_source_urls": [
+        "https://delfoscba.com.ar/politica/el-impacto-del-criptogate-en-la-imagen-de-milei-segun-las-ultimas-mediciones/",
+        "https://climadeopinion.blogspot.com/2024/12/la-imagen-de-milei-segun-las-ultimas.html"
+      ],
+      "known_source_domains": [
+        "delfoscba.com.ar",
+        "climadeopinion.blogspot.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "DELFOS_OPIN",
+      "pollster": "DELFOS Opinion Publica e Informacion de Mercado (Opinión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "Conoce a estos dirigentes nacionales? Si es ais, ¿que opinión tiene de ellos, buena, regular, o mala?",
+      "method": null,
+      "search_from": "2024-12-16",
+      "last_marginal_date": "2024-12-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-09-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.0,
+          "neutral": 7.0,
+          "negative": 51.0,
+          "source": "https://climadeopinion.blogspot.com/2024/12/"
+        },
+        {
+          "date": "2024-10-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 42.0,
+          "neutral": 4.0,
+          "negative": 53.0,
+          "source": "https://climadeopinion.blogspot.com/2024/12/"
+        },
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": 3.0,
+          "negative": 49.0,
+          "source": "https://climadeopinion.blogspot.com/2024/12/"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.0,
+          "neutral": 3.0,
+          "negative": 50.0,
+          "source": "https://climadeopinion.blogspot.com/2024/12/"
+        }
+      ],
+      "known_source_urls": [
+        "https://climadeopinion.blogspot.com/2024/12/"
+      ],
+      "known_source_domains": [
+        "climadeopinion.blogspot.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "GIACOBBE",
+      "pollster": "Giacobbe y Asociados (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen: Positiva, regular, negativa, no lo conozco, NS/NC",
+      "method": null,
+      "search_from": "2025-02-19",
+      "last_marginal_date": "2025-02-18",
+      "typical_interval_days": 31.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.971,
+        "share_with_neutral": 0.857
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-28",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 54.7,
+          "neutral": 5.3,
+          "negative": 38.9,
+          "source": "https://giacobbeconsultores.com/descargas/Informe%20Público%20Junio%202024.pdf"
+        },
+        {
+          "date": "2024-07-28",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 48.3,
+          "neutral": 10.1,
+          "negative": 41.2,
+          "source": "https://www.iprofesional.com/politica/410964-por-que-cayo-imagen-javier-milei-segun-nuevas-encuestas"
+        },
+        {
+          "date": "2024-08-25",
+          "date_precision": "day",
+          "sample_size": 2500,
+          "positive": 45.2,
+          "neutral": null,
+          "negative": 41.4,
+          "source": "https://www.enorsai.com.ar/politica/41880-derrumbe--javier-milei-cae-abruptamente-en-las-encuestas-y-el-gobierno-tambalea.html"
+        },
+        {
+          "date": "2025-02-18",
+          "date_precision": "day",
+          "sample_size": 1500,
+          "positive": 49.6,
+          "neutral": 2.9,
+          "negative": 46.6,
+          "source": "https://www.lanacion.com.ar/politica/subio-la-imagen-negativa-de-javier-milei-luego-del-escandalo-libra-segun-revelo-una-encuesta-nid19022025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.lanacion.com.ar/politica/subio-la-imagen-negativa-de-javier-milei-luego-del-escandalo-libra-segun-revelo-una-encuesta-nid19022025/",
+        "https://www.enorsai.com.ar/politica/41880-derrumbe--javier-milei-cae-abruptamente-en-las-encuestas-y-el-gobierno-tambalea.html",
+        "https://www.iprofesional.com/politica/410964-por-que-cayo-imagen-javier-milei-segun-nuevas-encuestas",
+        "https://giacobbeconsultores.com/descargas/Informe%20Público%20Junio%202024.pdf",
+        "https://giacobbeconsultores.com/descargas/Informe%20Público%20Mayo%202024.pdf"
+      ],
+      "known_source_domains": [
+        "giacobbeconsultores.com",
+        "la5pata.com",
+        "eldebate.com.ar",
+        "slideshare.net",
+        "es.slideshare.net"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MGTFITAPP",
+      "pollster": "Management & Fit (Conducir)",
+      "office": "executive",
+      "question_type": "Conduciendo",
+      "question_wording": "¿Usted aprueba o desaprueba la forma en que [nombre] está conduciendo el gobierno nacional?",
+      "method": null,
+      "search_from": "2025-03-16",
+      "last_marginal_date": "2025-03-15",
+      "typical_interval_days": 29.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.96,
+        "share_with_neutral": 0.008
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-10-30",
+          "date_precision": "day",
+          "sample_size": 2200,
+          "positive": 26.6,
+          "neutral": null,
+          "negative": 65.9,
+          "source": "https://www.cronista.com/economia-politica/encuesta-como-llegan-juntos-por-el-cambio-y-el-frente-de-todos-a-las-generales/"
+        },
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 52.5,
+          "neutral": null,
+          "negative": 43.8,
+          "source": "https://eleconomista.com.ar/politica/el-criptogate-afecto-poco-imagen-javier-milei-n82917"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 46.2,
+          "source": "https://eleconomista.com.ar/politica/el-criptogate-afecto-poco-imagen-javier-milei-n82917"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.6,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "https://eleconomista.com.ar/politica/el-criptogate-afecto-poco-imagen-javier-milei-n82917"
+        }
+      ],
+      "known_source_urls": [
+        "https://eleconomista.com.ar/politica/el-criptogate-afecto-poco-imagen-javier-milei-n82917",
+        "https://www.cronista.com/economia-politica/encuesta-como-llegan-juntos-por-el-cambio-y-el-frente-de-todos-a-las-generales/",
+        "https://www.cronista.com/economia-politica/nueva-encuesta-cae-la-aprobacion-del-gobierno-y-uno-de-cada-cinco-podria-cambiar-su-voto/",
+        "http://marcelolongobardi.cienradios.com/entrevistas/mariel-fornoni-esta-en-39-el-nivel-de-aprobacion-del-gobierno-nacional/",
+        "https://www.cronista.com/economia-politica/la-imagen-del-gobierno-de-alberto-fernandez-esta-en-su-peor-momento-segun-una-encuesta/"
+      ],
+      "known_source_domains": [
+        "cronista.com",
+        "eleconomista.com.ar",
+        "climadeopinion.blogspot.com",
+        "clarin.com",
+        "marcelolongobardi.cienradios.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MGTFITGES",
+      "pollster": "Management & Fit (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o desaprueba la gestión del presidente?",
+      "method": null,
+      "search_from": "2025-04-16",
+      "last_marginal_date": "2025-04-15",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.972,
+        "share_with_neutral": 0.042
+      },
+      "recent_marginals": [
+        {
+          "date": "2023-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 18.3,
+          "neutral": null,
+          "negative": 75.4,
+          "source": "https://myfconsultora.com.ar/gestion-nacional/"
+        },
+        {
+          "date": "2024-06-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 45.5,
+          "neutral": null,
+          "negative": 52.3,
+          "source": "https://www.scribd.com/document/745375953/Informa-Nacional-0624-Percepcio-n-general-a-medio-an-o-de-gestio-n#fullscreen&from_embed"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://loquepasa.net/2025/04/30/milei-en-baja-la-imagen-del-presidente-cayo-por-tercer-mes-consecutivo-segun-una-encuesta-de-management-fit/"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.3,
+          "neutral": null,
+          "negative": null,
+          "source": "https://loquepasa.net/2025/04/30/milei-en-baja-la-imagen-del-presidente-cayo-por-tercer-mes-consecutivo-segun-una-encuesta-de-management-fit/"
+        }
+      ],
+      "known_source_urls": [
+        "https://loquepasa.net/2025/04/30/milei-en-baja-la-imagen-del-presidente-cayo-por-tercer-mes-consecutivo-segun-una-encuesta-de-management-fit/",
+        "https://www.scribd.com/document/745375953/Informa-Nacional-0624-Percepcio-n-general-a-medio-an-o-de-gestio-n#fullscreen&from_embed",
+        "https://myfconsultora.com.ar/gestion-nacional/",
+        "https://www.clarin.com/politica/crece-desaprobacion-alberto-fernandez-mauricio-macri-peor-momento_0_Dyuyc7cxxv.html",
+        "https://www.cronista.com/economia-politica/nueva-encuesta-cae-la-aprobacion-del-gobierno-y-uno-de-cada-cinco-podria-cambiar-su-voto/"
+      ],
+      "known_source_domains": [
+        "myfconsultora.com.ar",
+        "cronista.com",
+        "clarin.com",
+        "grupolaprovincia.com",
+        "loquepasa.net"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MGTFITIMAG",
+      "pollster": "Management & Fit (Image)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Cuál es su percepción de la imagen de [nombre]? Buena, regular, mala",
+      "method": null,
+      "search_from": "2025-04-16",
+      "last_marginal_date": "2025-04-15",
+      "typical_interval_days": 146.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.745,
+        "share_with_neutral": 0.059
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-14",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.8,
+          "neutral": 8.3,
+          "negative": 42.9,
+          "source": "https://www.scribd.com/document/745375953/Informa-Nacional-0624-Percepcio-n-general-a-medio-an-o-de-gestio-n#fullscreen&from_embed"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.5,
+          "neutral": null,
+          "negative": null,
+          "source": "https://loquepasa.net/2025/04/30/milei-en-baja-la-imagen-del-presidente-cayo-por-tercer-mes-consecutivo-segun-una-encuesta-de-management-fit/"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 44.5,
+          "neutral": null,
+          "negative": 42.9,
+          "source": "https://eleconomista.com.ar/politica/el-criptogate-afecto-poco-imagen-javier-milei-n82917"
+        },
+        {
+          "date": "2025-04-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 40.8,
+          "neutral": null,
+          "negative": null,
+          "source": "https://loquepasa.net/2025/04/30/milei-en-baja-la-imagen-del-presidente-cayo-por-tercer-mes-consecutivo-segun-una-encuesta-de-management-fit/"
+        }
+      ],
+      "known_source_urls": [
+        "https://loquepasa.net/2025/04/30/milei-en-baja-la-imagen-del-presidente-cayo-por-tercer-mes-consecutivo-segun-una-encuesta-de-management-fit/",
+        "https://eleconomista.com.ar/politica/el-criptogate-afecto-poco-imagen-javier-milei-n82917",
+        "https://www.scribd.com/document/745375953/Informa-Nacional-0624-Percepcio-n-general-a-medio-an-o-de-gestio-n#fullscreen&from_embed",
+        "https://www.infobae.com/politica/2020/12/21/encuesta-una-mayoria-desaprueba-la-gestion-de-alberto-fernandez-y-considera-que-cristina-kirchner-tiene-mas-poder-dentro-del-gobierno/",
+        "https://www.cronista.com/elecciones2017/Elecciones-como-evaluan-los-votantes-al-Gobierno-y-que-los-preocupa-20170707-0058.html"
+      ],
+      "known_source_domains": [
+        "riojapolitica.com",
+        "myfconsultora.com.ar",
+        "tiempo.elargentino.com",
+        "cadena3.com",
+        "clarin.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MorningConsult",
+      "pollster": "MORNING CONSULT",
+      "office": "executive",
+      "question_type": "Approval",
+      "question_wording": null,
+      "method": null,
+      "search_from": "2026-01-05",
+      "last_marginal_date": "2026-01-04",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.444
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-10-07",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 48.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-11-12",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 56.0,
+          "neutral": 4.0,
+          "negative": 40.0,
+          "source": "https://archive.ph/kgyad"
+        },
+        {
+          "date": "2025-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 55.0,
+          "neutral": 4.0,
+          "negative": 41.0,
+          "source": "https://archive.ph/JY3ZF"
+        },
+        {
+          "date": "2026-01-04",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 60.0,
+          "neutral": 3.0,
+          "negative": 37.0,
+          "source": "https://archive.ph/0b9Jg"
+        }
+      ],
+      "known_source_urls": [
+        "https://archive.ph/0b9Jg",
+        "https://archive.ph/JY3ZF",
+        "https://archive.ph/kgyad",
+        "https://archive.ph/NOUh9",
+        "https://pro.morningconsult.com/trackers/global-leader-approval"
+      ],
+      "known_source_domains": [
+        "archive.ph",
+        "pro.morningconsult.com",
+        "statista.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OAGES",
+      "pollster": "Opina Argentina (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "¿Usted aprueba o desaprueba la Gestión del gobierno?",
+      "method": null,
+      "search_from": "2025-04-14",
+      "last_marginal_date": "2025-04-13",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.125
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-01-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": 43.0,
+          "source": "https://x.com/Opinargentina/status/1916896204891263127"
+        },
+        {
+          "date": "2025-02-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://x.com/Opinargentina/status/1916896204891263127"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 52.0,
+          "source": "https://x.com/Opinargentina/status/1916896204891263127"
+        },
+        {
+          "date": "2025-04-13",
+          "date_precision": "day",
+          "sample_size": 1449,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://x.com/Opinargentina/status/1916896204891263127"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/Opinargentina/status/1916896204891263127",
+        "https://twitter.com/Opinargentina/status/1764685991183311037/photo/1",
+        "https://www.diariopopular.com.ar/politica/macri-conserva-un-elevado-nivel-imagen-positiva-n272394"
+      ],
+      "known_source_domains": [
+        "x.com",
+        "diariopopular.com.ar",
+        "twitter.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OAIMAG",
+      "pollster": "Opina Argentina (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen muy buena, buena, mala o muy mala de [nombre]?",
+      "method": null,
+      "search_from": "2025-07-03",
+      "last_marginal_date": "2025-07-02",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.613
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-04-10",
+          "date_precision": "day",
+          "sample_size": 1982,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 54.0,
+          "source": "https://x.com/Opinargentina/status/1915771073557131469"
+        },
+        {
+          "date": "2025-05-02",
+          "date_precision": "day",
+          "sample_size": 1164,
+          "positive": 46.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://x.com/Opinargentina/status/1925214401327403095"
+        },
+        {
+          "date": "2025-06-04",
+          "date_precision": "day",
+          "sample_size": 1242,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://x.com/Opinargentina/status/1937193088054628792"
+        },
+        {
+          "date": "2025-07-02",
+          "date_precision": "day",
+          "sample_size": 2281,
+          "positive": 47.0,
+          "neutral": null,
+          "negative": 53.0,
+          "source": "https://x.com/Opinargentina/status/1943331154091733105"
+        }
+      ],
+      "known_source_urls": [
+        "https://x.com/Opinargentina/status/1943331154091733105",
+        "https://x.com/Opinargentina/status/1937193088054628792",
+        "https://x.com/Opinargentina/status/1925214401327403095",
+        "https://x.com/Opinargentina/status/1915771073557131469",
+        "https://www.infobae.com/politica/2025/03/08/en-marzo-milei-volvio-a-ser-el-politico-argentino-con-mejor-imagen/"
+      ],
+      "known_source_domains": [
+        "marcelobonelli.cienradios.com",
+        "diariopopular.com.ar",
+        "x.com",
+        "761b6f02-2853-490f-8ebf-b60e11417c5e.filesusr.com",
+        "twitter.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OEIMAG",
+      "pollster": "Observatorio Electoral (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen muy buena, buena, mala o muy mala de [nombre]?",
+      "method": null,
+      "search_from": "2024-12-17",
+      "last_marginal_date": "2024-12-16",
+      "typical_interval_days": 31.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 1.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2017-02-28",
+          "date_precision": "day",
+          "sample_size": 1104,
+          "positive": 38.8,
+          "neutral": 25.6,
+          "negative": 35.6,
+          "source": "http://www.argentinaelections.com/2017/05/top-tendencias-de-opinion-publica-encuesta-del-28-al-30-de-abril-de-2017/"
+        },
+        {
+          "date": "2017-03-30",
+          "date_precision": "day",
+          "sample_size": 1104,
+          "positive": 39.3,
+          "neutral": 22.6,
+          "negative": 38.1,
+          "source": "http://www.argentinaelections.com/2017/05/top-tendencias-de-opinion-publica-encuesta-del-28-al-30-de-abril-de-2017/"
+        },
+        {
+          "date": "2017-04-30",
+          "date_precision": "day",
+          "sample_size": 1104,
+          "positive": 43.5,
+          "neutral": 14.6,
+          "negative": 41.9,
+          "source": "TOP Abril 2017 Nacional Observatorio Electoral.pdf"
+        },
+        {
+          "date": "2024-12-16",
+          "date_precision": "day",
+          "sample_size": 1104,
+          "positive": 41.7,
+          "neutral": 25.1,
+          "negative": 33.2,
+          "source": "http://www.argentinaelections.com/2017/05/top-tendencias-de-opinion-publica-encuesta-del-28-al-30-de-abril-de-2017/"
+        }
+      ],
+      "known_source_urls": [
+        "http://www.argentinaelections.com/2017/05/top-tendencias-de-opinion-publica-encuesta-del-28-al-30-de-abril-de-2017/",
+        "http://docplayer.es/89384777-Tendencias-de-opinion-publica.html"
+      ],
+      "known_source_domains": [
+        "argentinaelections.com",
+        "docplayer.es"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OPINAARGENTINA_IMG",
+      "pollster": "Opina Argentina (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Imagen “muy positiva” + “positiva” ; “algo negativa” + “muy negativa”",
+      "method": null,
+      "search_from": "2024-12-16",
+      "last_marginal_date": "2024-12-15",
+      "typical_interval_days": 30.0,
+      "coding": {
+        "reports_negative": false,
+        "reports_neutral": false,
+        "share_with_negative": 0.25,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://noticias.perfil.com/noticias/politica/encuesta-milei-con-la-misma-aprobacion-que-macri-y-fernandez-pero-en-subida.phtml"
+        },
+        {
+          "date": "2024-11-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 49.0,
+          "neutral": null,
+          "negative": 50.0,
+          "source": "https://www.infobae.com/politica/2024/12/08/volvio-a-crecer-la-imagen-de-javier-milei-y-cumple-un-ano-de-gobierno-en-su-mejor-momento-segun-una-encuesta/"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": null,
+          "source": "https://noticias.perfil.com/noticias/politica/encuesta-milei-con-la-misma-aprobacion-que-macri-y-fernandez-pero-en-subida.phtml"
+        },
+        {
+          "date": "2024-12-15",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": 46.0,
+          "source": "https://www.infobae.com/politica/2024/12/08/volvio-a-crecer-la-imagen-de-javier-milei-y-cumple-un-ano-de-gobierno-en-su-mejor-momento-segun-una-encuesta/"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.infobae.com/politica/2024/12/08/volvio-a-crecer-la-imagen-de-javier-milei-y-cumple-un-ano-de-gobierno-en-su-mejor-momento-segun-una-encuesta/",
+        "https://noticias.perfil.com/noticias/politica/encuesta-milei-con-la-misma-aprobacion-que-macri-y-fernandez-pero-en-subida.phtml",
+        "https://www.infobae.com/politica/2024/06/09/a-6-meses-de-llegar-al-poder-se-mantiene-intacta-la-imagen-positiva-de-javier-milei/",
+        "https://www.infobae.com/politica/2024/05/19/la-imagen-positiva-de-javier-milei-crecio-segun-una-medicion-de-mayo/"
+      ],
+      "known_source_domains": [
+        "noticias.perfil.com",
+        "infobae.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OPINAIAIMAG",
+      "pollster": "Opinaia Valentin Nabel (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "¿Usted tiene una imagen muy buena, buena, mala o muy mala de [nombre]?",
+      "method": null,
+      "search_from": "2025-06-16",
+      "last_marginal_date": "2025-06-15",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 0.971,
+        "share_with_neutral": 0.229
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-04-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-05-10",
+          "date_precision": "day",
+          "sample_size": null,
+          "positive": 53.0,
+          "neutral": null,
+          "negative": 47.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2024-06-05",
+          "date_precision": "day",
+          "sample_size": 1720,
+          "positive": 52.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-06-15",
+          "date_precision": "day",
+          "sample_size": 1000,
+          "positive": 51.0,
+          "neutral": null,
+          "negative": 48.0,
+          "source": "https://lu17.com/contenido/87295/quienes-son-los-politicos-y-dirigentes-con-mejor-y-peor-imagen-de-argentina"
+        }
+      ],
+      "known_source_urls": [
+        "https://lu17.com/contenido/87295/quienes-son-los-politicos-y-dirigentes-con-mejor-y-peor-imagen-de-argentina",
+        "https://www.lanacion.com.ar/politica/milei-pierde-imagen-positiva-y-aprobacion-de-gestion-aunque-se-mantiene-como-el-dirigente-mas-nid27022024/",
+        "https://www.scribd.com/document/521190389/OPINAIA-Termo-metro-Ciudadano-Ago-2021#fullscreen&from_embed",
+        "https://www.lanacion.com.ar/politica/encuesta-crece-pesimismo-economia-cambia-reparto-culpas-nid2487751",
+        "https://www.clarin.com/politica/encuesta-incomoda-alberto-fernandez-cristina-kirchner-toma-decisiones-honesto-capaz-_0_ollgk9dFp.html"
+      ],
+      "known_source_domains": [
+        "lanacion.com.ar",
+        "perfil.com",
+        "clarin.com",
+        "scribd.com",
+        "lu17.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "PULSO_GES",
+      "pollster": "Pulso (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "Hasta el momento, como usted evalua la gestión del gobierno de Javier Milei?",
+      "method": null,
+      "search_from": "2025-05-12",
+      "last_marginal_date": "2025-05-11",
+      "typical_interval_days": 30.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-07",
+          "date_precision": "day",
+          "sample_size": 1777,
+          "positive": 51.6,
+          "neutral": null,
+          "negative": 42.4,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-11",
+          "date_precision": "day",
+          "sample_size": 1805,
+          "positive": 45.9,
+          "neutral": null,
+          "negative": 46.3,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-04-09",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 42.2,
+          "neutral": null,
+          "negative": 51.4,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-05-11",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 47.1,
+          "neutral": null,
+          "negative": 46.3,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.cronista.com/economia-politica/una-encuesta-hace-festejar-a-milei-y-deja-una-preocupante-pregunta-en-la-oposicion/",
+        "https://mega975.com.ar/el-ajuste-de-javier-milei-lo-estan-pagando-los-ciudadanos-y-crece-su-imagen-negativa/",
+        "https://www.letrap.com.ar/politica/encuesta-quienes-son-las-diez-figuras-politicas-mejor-imagen-el-pais-n5407631"
+      ],
+      "known_source_domains": [
+        "cronista.com",
+        "mega975.com.ar",
+        "letrap.com.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "PULSO_IMG",
+      "pollster": "Pulso (Imagen)",
+      "office": "executive",
+      "question_type": "Imagen",
+      "question_wording": "Ahora voy a mencionarle algunas personalidades politicas. Podria indicarme si los conoce y que imagen tiene de ellos?",
+      "method": null,
+      "search_from": "2025-05-12",
+      "last_marginal_date": "2025-05-11",
+      "typical_interval_days": 32.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2025-02-07",
+          "date_precision": "day",
+          "sample_size": 1777,
+          "positive": 54.3,
+          "neutral": null,
+          "negative": 42.9,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-03-11",
+          "date_precision": "day",
+          "sample_size": 1805,
+          "positive": 46.4,
+          "neutral": null,
+          "negative": 47.2,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-04-09",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 47.1,
+          "neutral": null,
+          "negative": 50.1,
+          "source": "(internal file)"
+        },
+        {
+          "date": "2025-05-11",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 48.2,
+          "neutral": null,
+          "negative": 47.1,
+          "source": "(internal file)"
+        }
+      ],
+      "known_source_urls": [
+        "https://www.letrap.com.ar/politica/encuesta-quienes-son-las-diez-figuras-politicas-mejor-imagen-el-pais-n5407631"
+      ],
+      "known_source_domains": [
+        "letrap.com.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "UDESAGOB",
+      "pollster": "Universidad de San Andres con IPSOS (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "En general, ¿aprobás o desaprobás al gobierno del presidente Alberto Fernández?",
+      "method": null,
+      "search_from": "2025-07-18",
+      "last_marginal_date": "2025-07-17",
+      "typical_interval_days": 59.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": true,
+        "share_with_negative": 0.984,
+        "share_with_neutral": 0.619
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-11-21",
+          "date_precision": "day",
+          "sample_size": 1004,
+          "positive": 54.0,
+          "neutral": 2.0,
+          "negative": 44.0,
+          "source": "https://images.udesa.edu.ar/sites/default/files/2024-12/43.%20UdeSA%20ESPOP%20Noviembre%202024.pdf"
+        },
+        {
+          "date": "2025-03-15",
+          "date_precision": "day",
+          "sample_size": 1020,
+          "positive": 52.0,
+          "neutral": 2.0,
+          "negative": 45.0,
+          "source": "https://images.udesa.edu.ar/sites/default/files/2025-03/44.%20UdeSA%20ESPOP%20Marzo%202025.pdf"
+        },
+        {
+          "date": "2025-05-25",
+          "date_precision": "day",
+          "sample_size": 1005,
+          "positive": 49.0,
+          "neutral": 3.0,
+          "negative": 48.0,
+          "source": "https://images.udesa.edu.ar/sites/default/files/2025-06/45.%20UdeSA%20ESPOP%20Mayo%202025.pdf"
+        },
+        {
+          "date": "2025-07-17",
+          "date_precision": "day",
+          "sample_size": 1012,
+          "positive": 42.0,
+          "neutral": 3.0,
+          "negative": 55.0,
+          "source": "https://images.udesa.edu.ar/sites/default/files/2025-07/46.%20UdeSA%20ESPOP%20Julio%202025.pdf"
+        }
+      ],
+      "known_source_urls": [
+        "https://images.udesa.edu.ar/sites/default/files/2025-07/46.%20UdeSA%20ESPOP%20Julio%202025.pdf",
+        "https://images.udesa.edu.ar/sites/default/files/2025-06/45.%20UdeSA%20ESPOP%20Mayo%202025.pdf",
+        "https://images.udesa.edu.ar/sites/default/files/2025-03/44.%20UdeSA%20ESPOP%20Marzo%202025.pdf",
+        "https://images.udesa.edu.ar/sites/default/files/2024-12/43.%20UdeSA%20ESPOP%20Noviembre%202024.pdf",
+        "https://images.udesa.edu.ar/sites/default/files/2024-05/40.%20UdeSA%20ESPOP%20MAYO%202024.pdf"
+      ],
+      "known_source_domains": [
+        "udesa.edu.ar",
+        "images.udesa.edu.ar",
+        "clarin.com",
+        "infobae.com",
+        "home.udesa.edu.ar"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ZUBANCORDOBA_GES",
+      "pollster": "Zuban Cordoba y Asociados (Gestión)",
+      "office": "executive",
+      "question_type": "Gestión",
+      "question_wording": "Aprobación de la gestión de [nombre]: totalmente aprueba, algo aprueba, algo desaprueba, totalmente desaprueba",
+      "method": null,
+      "search_from": "2025-08-11",
+      "last_marginal_date": "2025-08-10",
+      "typical_interval_days": 50.5,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2021-12-21",
+          "date_precision": "day",
+          "sample_size": 2100,
+          "positive": 37.4,
+          "neutral": null,
+          "negative": 63.0,
+          "source": "https://zubancordoba.com/portfolio/informe-nacional-diciembre-2021/"
+        },
+        {
+          "date": "2022-03-14",
+          "date_precision": "day",
+          "sample_size": 1300,
+          "positive": 32.0,
+          "neutral": null,
+          "negative": 65.3,
+          "source": "https://zubancordoba.com/portfolio/informe-nacional-marzo-2022/"
+        },
+        {
+          "date": "2022-05-27",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 30.9,
+          "neutral": null,
+          "negative": 68.5,
+          "source": "https://zubancordoba.com/portfolio/informe-nacional-mayo-2022/"
+        },
+        {
+          "date": "2025-08-10",
+          "date_precision": "day",
+          "sample_size": 2000,
+          "positive": 41.8,
+          "neutral": null,
+          "negative": 57.8,
+          "source": "https://zubancordoba.com/portfolio/informe-nacional-agosto-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://zubancordoba.com/portfolio/informe-nacional-agosto-2025/",
+        "https://zubancordoba.com/portfolio/informe-nacional-mayo-2022/",
+        "https://zubancordoba.com/portfolio/informe-nacional-marzo-2022/",
+        "https://zubancordoba.com/portfolio/informe-nacional-diciembre-2021/",
+        "https://zubancordoba.com/portfolio/informe-argentina-setiembre-2021/"
+      ],
+      "known_source_domains": [
+        "zubancordoba.com",
+        "cronista.com"
+      ]
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ZUBANCORDOBA_GES_GOB",
+      "pollster": "ZUBANCORDOBA_GES_GOB",
+      "office": "executive",
+      "question_type": null,
+      "question_wording": null,
+      "method": null,
+      "search_from": "2025-07-16",
+      "last_marginal_date": "2025-07-15",
+      "typical_interval_days": 42.0,
+      "coding": {
+        "reports_negative": true,
+        "reports_neutral": false,
+        "share_with_negative": 1.0,
+        "share_with_neutral": 0.0
+      },
+      "recent_marginals": [
+        {
+          "date": "2024-06-08",
+          "date_precision": "day",
+          "sample_size": 1400,
+          "positive": 45.6,
+          "neutral": null,
+          "negative": 54.4,
+          "source": "https://zubancordoba.com/portfolio/adelanto-informe-nacional-junio-2024/"
+        },
+        {
+          "date": "2024-11-20",
+          "date_precision": "day",
+          "sample_size": 1800,
+          "positive": 47.3,
+          "neutral": null,
+          "negative": 52.7,
+          "source": "https://zubancordoba.com/portfolio/informe-nacional-diciembre-2024/"
+        },
+        {
+          "date": "2025-03-14",
+          "date_precision": "day",
+          "sample_size": 1600,
+          "positive": 41.6,
+          "neutral": null,
+          "negative": 58.4,
+          "source": "https://zubancordoba.com/portfolio/informe-nacional-marzo-2025/"
+        },
+        {
+          "date": "2025-07-15",
+          "date_precision": "day",
+          "sample_size": 1300,
+          "positive": 42.8,
+          "neutral": null,
+          "negative": 56.8,
+          "source": "https://zubancordoba.com/portfolio/informe-nacional-julio-2025/"
+        }
+      ],
+      "known_source_urls": [
+        "https://zubancordoba.com/portfolio/informe-nacional-julio-2025/",
+        "https://zubancordoba.com/portfolio/informe-nacional-marzo-2025/",
+        "https://zubancordoba.com/portfolio/informe-nacional-diciembre-2024/",
+        "https://zubancordoba.com/portfolio/adelanto-informe-nacional-junio-2024/",
+        "https://zubancordoba.com/portfolio/informe-nacional-mayo-2024/"
+      ],
+      "known_source_domains": [
+        "zubancordoba.com"
+      ]
+    }
+  ],
+  "known_series_not_requested": [
+    {
+      "country_key": "Argentina",
+      "series": "ACIERTO_GES",
+      "pollster": "Acierto (Gestión)",
+      "last_marginal_date": "2021-07-30",
+      "why_not_requested": "dormant: last marginal 2021-07-30"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ACIERTO_IMG",
+      "pollster": "Acierto (Imagen)",
+      "last_marginal_date": "2021-07-30",
+      "why_not_requested": "dormant: last marginal 2021-07-30"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "AGORA_GES",
+      "pollster": "Ágora Consultores (Gestión)",
+      "last_marginal_date": "2024-10-15",
+      "why_not_requested": "dormant: last marginal 2024-10-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "AGORA_IMG",
+      "pollster": "Ágora Consultores (Imagen)",
+      "last_marginal_date": "2024-04-11",
+      "why_not_requested": "dormant: last marginal 2024-04-11"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ANALIADFCDESEMP",
+      "pollster": "Analia del Franco Consultores (Desempeño)",
+      "last_marginal_date": "2019-04-17",
+      "why_not_requested": "dormant: last marginal 2019-04-17"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ANALIADFCIMAG",
+      "pollster": "Analia del Franco Consultores (Imagen)",
+      "last_marginal_date": "2019-06-17",
+      "why_not_requested": "dormant: last marginal 2019-06-17"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ANALITYCA",
+      "pollster": "Analityca (Gestión del gobierno)",
+      "last_marginal_date": "2017-09-15",
+      "why_not_requested": "dormant: last marginal 2017-09-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ARAGON",
+      "pollster": "Raúl G. Aragón & Asociados (Opinion)",
+      "last_marginal_date": "2020-06-03",
+      "why_not_requested": "dormant: last marginal 2020-06-03"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ARAGONGES",
+      "pollster": "ARAGONGES",
+      "last_marginal_date": "2020-05-03",
+      "why_not_requested": "dormant: last marginal 2020-05-03"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ARESCOIMAG",
+      "pollster": "Aurelio Aresco (Imagen)",
+      "last_marginal_date": "2024-11-15",
+      "why_not_requested": "dormant: last marginal 2024-11-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ATLASINTELDES",
+      "pollster": "Atlas Intel (Desempeño)",
+      "last_marginal_date": "2024-03-18",
+      "why_not_requested": "dormant: last marginal 2024-03-18"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CARLOSFARA",
+      "pollster": "Carlos Fara (Gestión)",
+      "last_marginal_date": "2016-02-21",
+      "why_not_requested": "dormant: last marginal 2016-02-21"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CATTERBERG",
+      "pollster": "Edgardo Catterberg (Image)",
+      "last_marginal_date": "1989-04-15",
+      "why_not_requested": "dormant: last marginal 1989-04-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CBGES",
+      "pollster": "CB Consultora (Gestión)",
+      "last_marginal_date": "2022-07-28",
+      "why_not_requested": "dormant: last marginal 2022-07-28"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CELAGIMAG",
+      "pollster": "CELAG (Gestión)",
+      "last_marginal_date": "2021-08-23",
+      "why_not_requested": "dormant: last marginal 2021-08-23"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CIDGALLUPAPP",
+      "pollster": "CIDGALLUP (Gestión)",
+      "last_marginal_date": "2024-05-15",
+      "why_not_requested": "dormant: last marginal 2024-05-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CIRCUITOS_IMG",
+      "pollster": "Circuitos (Imagen)",
+      "last_marginal_date": "2024-10-26",
+      "why_not_requested": "dormant: last marginal 2024-10-26"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "CLIVAJES",
+      "pollster": "CLIVAJES (Imagen)",
+      "last_marginal_date": "2022-02-21",
+      "why_not_requested": "dormant: last marginal 2022-02-21"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "DATAMATICA",
+      "pollster": "Datamática Política y Gobierno (Gestión)",
+      "last_marginal_date": "2013-06-30",
+      "why_not_requested": "dormant: last marginal 2013-06-30"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "DICEN",
+      "pollster": "Consultora Dicen (Imagen)",
+      "last_marginal_date": "2017-04-15",
+      "why_not_requested": "dormant: last marginal 2017-04-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ELYPSIS",
+      "pollster": "Elypsis (Imagen)",
+      "last_marginal_date": "2019-07-15",
+      "why_not_requested": "dormant: last marginal 2019-07-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "EQUIS",
+      "pollster": "Equis (Image)",
+      "last_marginal_date": "2023-05-15",
+      "why_not_requested": "dormant: last marginal 2023-05-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "FEDGONZALEZ_IMG",
+      "pollster": "Federico González y Asociados (Imagen)",
+      "last_marginal_date": "2021-10-24",
+      "why_not_requested": "dormant: last marginal 2021-10-24"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "FIXER",
+      "pollster": "Fixer (Imagen)",
+      "last_marginal_date": "2024-10-15",
+      "why_not_requested": "dormant: last marginal 2024-10-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "FRAGA",
+      "pollster": "Rosendo Fraga/Nueva Mayoría (Image, Capital Federal/Gran Buenos Aires)",
+      "last_marginal_date": "2005-03-15",
+      "why_not_requested": "dormant: last marginal 2005-03-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "GALLUPAPP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Gestión)",
+      "last_marginal_date": "2011-03-15",
+      "why_not_requested": "dormant: last marginal 2011-03-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "GALLUPDESEMP",
+      "pollster": "Barómetro Iberoamericano de Gobernabilidad (Desempeño)",
+      "last_marginal_date": "2011-04-15",
+      "why_not_requested": "dormant: last marginal 2011-04-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "GALLUPWORLD_LDR",
+      "pollster": "Gallup World Poll (leader)",
+      "last_marginal_date": "2025-07-31",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "GALLUPWORLD_LSHP",
+      "pollster": "Gallup World Poll (leadership)",
+      "last_marginal_date": "2025-07-31",
+      "why_not_requested": "manual: licensed data (Gallup World Poll); collect from Gallup Analytics"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "GDOP",
+      "pollster": "Grupo de Opinion Publica (Imagen)",
+      "last_marginal_date": "2016-10-15",
+      "why_not_requested": "dormant: last marginal 2016-10-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "GUSTAVOCYAIM",
+      "pollster": "Gustavo Cordoba y Asociados (Imagen)",
+      "last_marginal_date": "2019-10-15",
+      "why_not_requested": "dormant: last marginal 2019-10-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "HUGOHAIME_GES",
+      "pollster": "Hugo Haime (Gestión)",
+      "last_marginal_date": "2024-08-15",
+      "why_not_requested": "dormant: last marginal 2024-08-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "HUGOHAIME_IMAG2",
+      "pollster": "Hugo Haime (Image, 2 categories)",
+      "last_marginal_date": "2020-09-15",
+      "why_not_requested": "dormant: last marginal 2020-09-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "HUGOHAIME_IMAG3",
+      "pollster": "Hugo Haime (Image, 3 categories)",
+      "last_marginal_date": "2018-02-15",
+      "why_not_requested": "dormant: last marginal 2018-02-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "IBAROMETRO_GOB",
+      "pollster": "Ibarómetro (Image President's Government)",
+      "last_marginal_date": "2016-08-08",
+      "why_not_requested": "dormant: last marginal 2016-08-08"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "IBAROMETRO_IMG",
+      "pollster": "Ibarómetro (Image President)",
+      "last_marginal_date": "2012-03-04",
+      "why_not_requested": "dormant: last marginal 2012-03-04"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "INTELIGENCIAANALITICA_DES",
+      "pollster": "Inteligencia Analítica (Desempeño)",
+      "last_marginal_date": "2020-03-22",
+      "why_not_requested": "dormant: last marginal 2020-03-22"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "INTELIGENCIAANALITICA_IMG",
+      "pollster": "Inteligencia Analítica (Image)",
+      "last_marginal_date": "2020-11-15",
+      "why_not_requested": "dormant: last marginal 2020-11-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "IPSOSGES",
+      "pollster": "IPSOS (Gestión)",
+      "last_marginal_date": "2020-04-15",
+      "why_not_requested": "dormant: last marginal 2020-04-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ISONOMIAGES",
+      "pollster": "Isonomía (Gestión)",
+      "last_marginal_date": "2019-06-21",
+      "why_not_requested": "dormant: last marginal 2019-06-21"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ISONOMIAIMAG",
+      "pollster": "Isonomía (Image)",
+      "last_marginal_date": "2016-06-15",
+      "why_not_requested": "dormant: last marginal 2016-06-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "LAPOP",
+      "pollster": "AmericasBarometer (Trabajo)",
+      "last_marginal_date": "2026-05-20",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "LB",
+      "pollster": "Latinobarometer (Gestión)",
+      "last_marginal_date": "2024-09-22",
+      "why_not_requested": "manual: cross-national survey wave; compute marginals from the released microdata"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MORAYARAUJOECNAC",
+      "pollster": "IPSOS Mora y Araujo (Image, National) * E. Calvo",
+      "last_marginal_date": "2015-04-15",
+      "why_not_requested": "dormant: last marginal 2015-04-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MORAYARAUJOFGNAC",
+      "pollster": "IPSOS Mora y Araujo (Image, National) * F. Gélineau",
+      "last_marginal_date": "1999-04-15",
+      "why_not_requested": "dormant: last marginal 1999-04-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MORIGES",
+      "pollster": "Equipos MORI (Gestión)",
+      "last_marginal_date": "2001-01-15",
+      "why_not_requested": "dormant: last marginal 2001-01-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MORIIMAG",
+      "pollster": "Equipos MORI (Image)",
+      "last_marginal_date": "2001-01-15",
+      "why_not_requested": "dormant: last marginal 2001-01-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MOVE_IMG",
+      "pollster": "MOVE (Image)",
+      "last_marginal_date": "2020-12-23",
+      "why_not_requested": "dormant: last marginal 2020-12-23"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "MYRASOCIADOS",
+      "pollster": "M&R Asociados (Gestión)",
+      "last_marginal_date": "2017-04-15",
+      "why_not_requested": "dormant: last marginal 2017-04-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OPINAARGENTINA_GES",
+      "pollster": "Opina Argentina (Gestión)",
+      "last_marginal_date": "2024-06-17",
+      "why_not_requested": "dormant: last marginal 2024-06-17"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OPINAIAGES",
+      "pollster": "Opinaia Valentin Nabel (Gestión)",
+      "last_marginal_date": "2024-10-23",
+      "why_not_requested": "dormant: last marginal 2024-10-23"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OPSM",
+      "pollster": "OPSM/Opinión Pública Servicios y Mercados (Gestión)",
+      "last_marginal_date": "2017-10-27",
+      "why_not_requested": "dormant: last marginal 2017-10-27"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OPSM3",
+      "pollster": "OPSM/Opinión Pública Servicios y Mercados (Image)",
+      "last_marginal_date": "2015-01-23",
+      "why_not_requested": "dormant: last marginal 2015-01-23"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "OPSMADMIN",
+      "pollster": "OPSM/Opinión Pública Servicios y Mercados (Administration)",
+      "last_marginal_date": "2015-12-19",
+      "why_not_requested": "dormant: last marginal 2015-12-19"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "POLIARQUIA",
+      "pollster": "Poliarquía (Image)",
+      "last_marginal_date": "2024-03-15",
+      "why_not_requested": "dormant: last marginal 2024-03-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "POLIARQUIAGES",
+      "pollster": "Poliarquía (Gestión)",
+      "last_marginal_date": "2024-11-14",
+      "why_not_requested": "dormant: last marginal 2024-11-14"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "QUIDDITY",
+      "pollster": "Quiddity (Gestión)",
+      "last_marginal_date": "2017-11-15",
+      "why_not_requested": "dormant: last marginal 2017-11-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "RDT",
+      "pollster": "Reale Dallatorre Consultores - RDT",
+      "last_marginal_date": "2024-01-30",
+      "why_not_requested": "dormant: last marginal 2024-01-30"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "REALTIMEDATAAPP",
+      "pollster": "Real-Time Data (Aprobacion)",
+      "last_marginal_date": "2021-05-15",
+      "why_not_requested": "dormant: last marginal 2021-05-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "REALTIMEDATAIMAG",
+      "pollster": "Real-Time Data (Imagen)",
+      "last_marginal_date": "2020-12-15",
+      "why_not_requested": "dormant: last marginal 2020-12-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ROMER",
+      "pollster": "Graciela Römer y Asociados National (Gestión)",
+      "last_marginal_date": "2008-09-15",
+      "why_not_requested": "dormant: last marginal 2008-09-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "RROUVIER",
+      "pollster": "Ricardo Rouvier (Gestión)",
+      "last_marginal_date": "2022-10-15",
+      "why_not_requested": "dormant: last marginal 2022-10-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "RROUVIERIMAG",
+      "pollster": "Ricardo Rouvier (Imagen)",
+      "last_marginal_date": "2022-10-15",
+      "why_not_requested": "dormant: last marginal 2022-10-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "SOCMERCGOVAPP",
+      "pollster": "Socmerc Govt Approval",
+      "last_marginal_date": "1995-08-15",
+      "why_not_requested": "dormant: last marginal 1995-08-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "SOCMERCPRESIMAG",
+      "pollster": "Socmerc (Image)",
+      "last_marginal_date": "1995-08-15",
+      "why_not_requested": "dormant: last marginal 1995-08-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "SOLMOIRAGO_IMG",
+      "pollster": "Solmoirago",
+      "last_marginal_date": "2023-01-17",
+      "why_not_requested": "dormant: last marginal 2023-01-17"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "SYNOPSIS",
+      "pollster": "Synopsis (Gestión)",
+      "last_marginal_date": "2022-07-11",
+      "why_not_requested": "dormant: last marginal 2022-07-11"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "SYNOPSIS_IMG",
+      "pollster": "Synopsis (Imagen)",
+      "last_marginal_date": "2021-08-15",
+      "why_not_requested": "dormant: last marginal 2021-08-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "TAQUION_GES",
+      "pollster": "Taquion (Gestión)",
+      "last_marginal_date": "2021-12-12",
+      "why_not_requested": "dormant: last marginal 2021-12-12"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "TAQUION_IMG",
+      "pollster": "Taquion (Imagen)",
+      "last_marginal_date": "2022-08-24",
+      "why_not_requested": "dormant: last marginal 2022-08-24"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "TRESPUNTOZEROGES",
+      "pollster": "Trespuntozero (Gestión)",
+      "last_marginal_date": "2024-05-15",
+      "why_not_requested": "dormant: last marginal 2024-05-15"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "TRESPUNTOZEROIM",
+      "pollster": "Trespuntozero (Imagen)",
+      "last_marginal_date": "2024-06-26",
+      "why_not_requested": "dormant: last marginal 2024-06-26"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "UDESAOPIN",
+      "pollster": "Universidad de San Andres con IPSOS (Opinión)",
+      "last_marginal_date": "2024-10-31",
+      "why_not_requested": "dormant: last marginal 2024-10-31"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "UDESASAT",
+      "pollster": "Universidad de San Andrés (Satisfacción)",
+      "last_marginal_date": "2024-11-21",
+      "why_not_requested": "dormant: last marginal 2024-11-21"
+    },
+    {
+      "country_key": "Argentina",
+      "series": "ZUBANCORDOBA_IMG",
+      "pollster": "Zuban Cordoba y Asociados (Imagen)",
+      "last_marginal_date": "2024-11-15",
+      "why_not_requested": "dormant: last marginal 2024-11-15"
+    }
+  ]
+}
