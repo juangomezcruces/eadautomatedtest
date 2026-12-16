@@ -1,0 +1,195 @@
+{
+  "country": "Ukraine",
+  "as_of": "2026-12-15",
+  "observations": [
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RATINGSGROUP",
+      "pollster": "Rating Sociological Group (Trust)",
+      "leader": "Volodymyr Zelenskyy",
+      "question_wording": "",
+      "fieldwork_start": null,
+      "fieldwork_end": null,
+      "fieldwork_month": null,
+      "publication_date": "2026-10-13",
+      "sample_size": 1000,
+      "positive": 53.0,
+      "neutral": null,
+      "negative": 40.0,
+      "other": null,
+      "categories_as_published": "trust 53%, distrust 40%",
+      "coding_note": "Automatic: 'trust' -> positive; 'distrust' -> negative. Check against the series' coding (sums of categories, middle category).",
+      "source_url": "https://www.ratinggroup.ua/en/news/socpol-oct2026",
+      "evidence_quote": "olodymyr Zelenskyy: trust – 53%, distrust – 40%",
+      "from_image": false,
+      "confidence": "medium",
+      "notes": "Read automatically by `eap-agents collect` (rules, no AI) from ratinggroup.ua. Fieldwork dates were not read: the date is the page's publication date. Check the values against the source before use."
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RATINGSGROUP",
+      "pollster": "Rating Sociological Group (Trust)",
+      "leader": "Volodymyr Zelenskyy",
+      "question_wording": "",
+      "fieldwork_start": null,
+      "fieldwork_end": null,
+      "fieldwork_month": null,
+      "publication_date": "2026-12-02",
+      "sample_size": 1000,
+      "positive": 59.0,
+      "neutral": null,
+      "negative": 39.0,
+      "other": null,
+      "categories_as_published": "trust 59%, distrust 39%",
+      "coding_note": "Automatic: 'trust' -> positive; 'distrust' -> negative. Check against the series' coding (sums of categories, middle category).",
+      "source_url": "https://www.ratinggroup.ua/en/news/socpol-nov2026",
+      "evidence_quote": "olodymyr Zelenskyy: trust – 59%, distrust – 39%",
+      "from_image": false,
+      "confidence": "medium",
+      "notes": "Read automatically by `eap-agents collect` (rules, no AI) from ratinggroup.ua. Fieldwork dates were not read: the date is the page's publication date. Check the values against the source before use."
+    }
+  ],
+  "coverage": [
+    {
+      "country_key": "Ukraine_Gov",
+      "series": "RAZUMGOVTRUST",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://razumkov.org.ua (sitemap)",
+        "https://razumkov.org.ua/novyny/anons-preskonferentsiia-strategichna-avtonomiia-yevropy-iak-chynnyk-bezpeky-ukrainy-rezultaty-ekspertnogo-opytuvannia",
+        "https://razumkov.org.ua/statti/85protsent-ukraintsiv-teper-viriat-u-peremogu-svoiei-krainy-sotsiolog-mishchenko-pro-zminy-u-gromadskii-dumtsi-ukrainy",
+        "https://razumkov.org.ua/statti/ukrainske-suspilstvo-na-piatyi-rik-viiny-dovira-ochikuvannia-nastroi",
+        "https://razumkov.org.ua/en/articles-interviews/85-of-ukrainians-now-believe-in-their-country-s-victory-sociologist-mishchenko-on-changes-in-public-opinion-in-ukraine",
+        "https://razumkov.org.ua/en/news/participation-in-the-18th-kyiv-security-forum-presentation-of-the-sociological-survey-on-war-and-peace",
+        "https://razumkov.org.ua/en/news/expert-discussion-at-the-national-institute-for-strategic-studies",
+        "https://razumkov.org.ua/novyny/uchast-u-18mu-kyivskomu-bezpekovomu-forumi-prezentatsiia-sotsiologichnogo-doslidzhennia-pro-viinu-i-myr",
+        "https://razumkov.org.ua/en/articles-interviews/public-opinion-polls-do-respondents-say-what-they-really-think",
+        "https://razumkov.org.ua/statti/sotsiologichni-doslidzhennia-chy-govoriat-respondenty-te-shcho-naspravdi-dumaiut",
+        "https://razumkov.org.ua/en/surveys/attitude-of-ukrainian-citizens-to-political-forces-the-need-for-new-political-forces-and-new-politicians-november-2025",
+        "https://razumkov.org.ua/en/surveys/religiosity-confessional-affiliation-and-inter-church-relations-in-ukrainian-society-november-2025",
+        "https://razumkov.org.ua/en/surveys/readiness-of-ukrainian-citizens-to-make-concessions-in-order-to-end-the-war-february-march-2025",
+        "https://razumkov.org.ua/en/surveys/assessment-of-the-situation-in-the-country-trust-in-social-institutions-politicians-officials-and-public-figures-attitude-to-elections-during-the-war-belief-in-victory-february-march-2025",
+        "https://razumkov.org.ua/en/surveys/red-lines-for-ukraine-public-opinion-and-national-convictions-april-may-2025",
+        "https://razumkov.org.ua/en/surveys/assessment-of-the-situation-in-the-country-trust-in-social-institutes-assessment-of-problems-faced-by-the-ukrainian-society-november-2025",
+        "https://razumkov.org.ua/en/surveys/results-of-the-all-ukrainian-survey-on-consumption-of-nicotine-containing-products-december-2025"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. 10 page(s) to check by hand are listed in leads.csv."
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "IBIF",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://ibifukraine.com (sitemap)",
+        "https://ibifukraine.com/duty-to-defend-ibif-project-survey-technical-reports/",
+        "https://ibifukraine.com/2025/01/20/ibif-project-survey-report-20-january-2025/"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on."
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "IPSOS",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://economist.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on economist.com: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "KIISTRUST",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://kiis.com.ua (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on kiis.com.ua: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RATINGSGROUP",
+      "status": "updated",
+      "latest_release_seen": "2026-12-02",
+      "checked_urls": [
+        "https://ratinggroup.ua (sitemap)",
+        "https://www.ratinggroup.ua/en/services/collective-insight-sessions",
+        "https://www.ratinggroup.ua/en/news/future-index-2026-news",
+        "https://www.ratinggroup.ua/en/news/rg-tdc-nov2026",
+        "https://www.ratinggroup.ua/en/news/socpol-nov2026",
+        "https://www.ratinggroup.ua/en/news/ua-eu-insights-sep2026",
+        "https://www.ratinggroup.ua/en",
+        "https://www.ratinggroup.ua/en/ratinglab",
+        "https://www.ratinggroup.ua/en/news/common-contours-sum-2026-1",
+        "https://www.ratinggroup.ua/en/news/future-index-2026",
+        "https://www.ratinggroup.ua/en/about-us",
+        "https://www.ratinggroup.ua/en/news/rl-religion-analytics-aug2026",
+        "https://www.ratinggroup.ua/en/services/cati",
+        "https://www.ratinggroup.ua/en/services/capi",
+        "https://www.ratinggroup.ua/en/services/cawi",
+        "https://www.ratinggroup.ua/en/services/fgd",
+        "https://www.ratinggroup.ua/en/services/idi",
+        "https://www.ratinggroup.ua/en/services/mix",
+        "https://www.ratinggroup.ua/en/news/euam-rg-nov2026",
+        "https://www.ratinggroup.ua/en/news/euam-sep2026",
+        "https://www.ratinggroup.ua/en/news/shield-of-europe-nov2026",
+        "https://www.ratinggroup.ua/en/news/wfd-aug2026",
+        "https://www.ratinggroup.ua/en/news/wfd-aug2026-ai",
+        "https://www.ratinggroup.ua/en/news/common-contours-2026-4",
+        "https://www.ratinggroup.ua/en/news/frontier-oct2026"
+      ],
+      "notes": "2 release(s) read automatically; verify before use."
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RAZUMPRSUP",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://old.razumkov.org.ua (sitemap)",
+        "https://razumkov.org.ua (sitemap)",
+        "https://razumkov.org.ua/novyny/anons-preskonferentsiia-strategichna-avtonomiia-yevropy-iak-chynnyk-bezpeky-ukrainy-rezultaty-ekspertnogo-opytuvannia",
+        "https://razumkov.org.ua/statti/85protsent-ukraintsiv-teper-viriat-u-peremogu-svoiei-krainy-sotsiolog-mishchenko-pro-zminy-u-gromadskii-dumtsi-ukrainy",
+        "https://razumkov.org.ua/en/articles-interviews/85-of-ukrainians-now-believe-in-their-country-s-victory-sociologist-mishchenko-on-changes-in-public-opinion-in-ukraine",
+        "https://razumkov.org.ua/en/news/participation-in-the-18th-kyiv-security-forum-presentation-of-the-sociological-survey-on-war-and-peace",
+        "https://razumkov.org.ua/en/news/expert-discussion-at-the-national-institute-for-strategic-studies",
+        "https://razumkov.org.ua/novyny/uchast-u-18mu-kyivskomu-bezpekovomu-forumi-prezentatsiia-sotsiologichnogo-doslidzhennia-pro-viinu-i-myr",
+        "https://razumkov.org.ua/en/articles-interviews/public-opinion-polls-do-respondents-say-what-they-really-think",
+        "https://razumkov.org.ua/statti/sotsiologichni-doslidzhennia-chy-govoriat-respondenty-te-shcho-naspravdi-dumaiut",
+        "https://razumkov.org.ua/en/surveys/attitude-of-ukrainian-citizens-to-political-forces-the-need-for-new-political-forces-and-new-politicians-november-2025",
+        "https://razumkov.org.ua/en/surveys/religiosity-confessional-affiliation-and-inter-church-relations-in-ukrainian-society-november-2025",
+        "https://razumkov.org.ua/en/surveys/readiness-of-ukrainian-citizens-to-make-concessions-in-order-to-end-the-war-february-march-2025"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. 6 page(s) to check by hand are listed in leads.csv. No sitemap or feed to read on old.razumkov.org.ua: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Ukraine_Pres",
+      "series": "RAZUMPRTRUST",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://razumkov.org.ua (sitemap)",
+        "https://razumkov.org.ua/novyny/anons-preskonferentsiia-strategichna-avtonomiia-yevropy-iak-chynnyk-bezpeky-ukrainy-rezultaty-ekspertnogo-opytuvannia",
+        "https://razumkov.org.ua/statti/85protsent-ukraintsiv-teper-viriat-u-peremogu-svoiei-krainy-sotsiolog-mishchenko-pro-zminy-u-gromadskii-dumtsi-ukrainy",
+        "https://razumkov.org.ua/statti/ukrainske-suspilstvo-na-piatyi-rik-viiny-dovira-ochikuvannia-nastroi",
+        "https://razumkov.org.ua/en/articles-interviews/85-of-ukrainians-now-believe-in-their-country-s-victory-sociologist-mishchenko-on-changes-in-public-opinion-in-ukraine",
+        "https://razumkov.org.ua/en/news/participation-in-the-18th-kyiv-security-forum-presentation-of-the-sociological-survey-on-war-and-peace",
+        "https://razumkov.org.ua/en/news/expert-discussion-at-the-national-institute-for-strategic-studies",
+        "https://razumkov.org.ua/novyny/uchast-u-18mu-kyivskomu-bezpekovomu-forumi-prezentatsiia-sotsiologichnogo-doslidzhennia-pro-viinu-i-myr",
+        "https://razumkov.org.ua/en/articles-interviews/public-opinion-polls-do-respondents-say-what-they-really-think",
+        "https://razumkov.org.ua/statti/sotsiologichni-doslidzhennia-chy-govoriat-respondenty-te-shcho-naspravdi-dumaiut",
+        "https://razumkov.org.ua/en/surveys/attitude-of-ukrainian-citizens-to-political-forces-the-need-for-new-political-forces-and-new-politicians-november-2025",
+        "https://razumkov.org.ua/en/surveys/religiosity-confessional-affiliation-and-inter-church-relations-in-ukrainian-society-november-2025",
+        "https://razumkov.org.ua/en/surveys/readiness-of-ukrainian-citizens-to-make-concessions-in-order-to-end-the-war-february-march-2025",
+        "https://razumkov.org.ua/en/surveys/assessment-of-the-situation-in-the-country-trust-in-social-institutions-politicians-officials-and-public-figures-attitude-to-elections-during-the-war-belief-in-victory-february-march-2025",
+        "https://razumkov.org.ua/en/surveys/red-lines-for-ukraine-public-opinion-and-national-convictions-april-may-2025",
+        "https://razumkov.org.ua/en/surveys/assessment-of-the-situation-in-the-country-trust-in-social-institutes-assessment-of-problems-faced-by-the-ukrainian-society-november-2025"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. 10 page(s) to check by hand are listed in leads.csv."
+    }
+  ],
+  "new_series_candidates": [],
+  "summary": "Automatic collection (rules, no AI): values read for 1 of 7 series, 2 release(s) in all, every one marked for review. 28 page(s) to check by hand are listed in leads.csv and result.md."
+}

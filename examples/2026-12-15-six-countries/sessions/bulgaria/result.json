@@ -1,0 +1,87 @@
+{
+  "country": "Bulgaria",
+  "as_of": "2026-12-15",
+  "observations": [
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "TRENDGOV",
+      "pollster": "Research center TREND (Government)",
+      "leader": "",
+      "question_wording": "Вие лично как оценявате работата на правителство...? How do you personally evaluate the work of the government?",
+      "fieldwork_start": null,
+      "fieldwork_end": null,
+      "fieldwork_month": null,
+      "publication_date": "2026-05-28",
+      "sample_size": null,
+      "positive": 45.0,
+      "neutral": null,
+      "negative": 36.0,
+      "other": null,
+      "categories_as_published": "положително 45%, негативно 36%",
+      "coding_note": "Automatic: 'положително' -> positive; 'негативно' -> negative. Check against the series' coding (sums of categories, middle category).",
+      "source_url": "https://rctrend.bg/project/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-5/",
+      "evidence_quote": "овосформираното правителство започва мандата си с 45% положително отношение, докато 36% изразяват негативно мнение.",
+      "from_image": false,
+      "confidence": "medium",
+      "notes": "Read automatically by `eap-agents collect` (rules, no AI) from rctrend.bg. Fieldwork dates were not read: the date is the page's publication date. Check the values against the source before use."
+    }
+  ],
+  "coverage": [
+    {
+      "country_key": "Bulgaria_Gov",
+      "series": "TRENDGOV",
+      "status": "updated",
+      "latest_release_seen": "2026-05-28",
+      "checked_urls": [
+        "https://rctrend.bg (sitemap)",
+        "https://rctrend.bg/project/",
+        "https://rctrend.bg/project/%d1%80%d0%be%d0%bb%d1%8f%d1%82%d0%b0-%d0%bd%d0%b0-%d1%81%d0%be%d1%86%d0%b8%d0%b0%d0%bb%d0%bd%d0%b8%d1%82%d0%b5-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b2%d1%8a%d1%80%d1%85%d1%83-%d0%bf%d0%be%d0%bb%d0%b8/",
+        "https://rctrend.bg/project/213149/",
+        "https://rctrend.bg/project/213123/",
+        "https://rctrend.bg/project/%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb-%d0%bd%d0%b0-%d0%b8%d0%b7%d0%b1%d0%b8%d1%80%d0%b0%d1%82%d0%b5%d0%bb%d1%8f-%d0%b5%d0%ba%d0%b7%d0%b8%d1%82-%d0%bf%d0%be%d0%bb-%d0%be%d1%82-%d0%b2%d1%82%d0%be%d1%80/",
+        "https://rctrend.bg/project/212997/",
+        "https://rctrend.bg/project/213033/",
+        "https://rctrend.bg/project/213075/",
+        "https://rctrend.bg/project/%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb-%d0%bd%d0%b0-%d0%b8%d0%b7%d0%b1%d0%b8%d1%80%d0%b0%d1%82%d0%b5%d0%bb%d1%8f-%d0%b5%d0%ba%d0%b7%d0%b8%d1%82-%d0%bf%d0%be%d0%bb-%d0%be%d1%82-%d0%b8%d0%b7%d0%b1%d0%be-4/",
+        "https://rctrend.bg/project/212958/",
+        "https://rctrend.bg/project/212918/",
+        "https://rctrend.bg/project/%d1%83%d0%bf%d0%be%d1%82%d1%80%d0%b5%d0%b1%d0%b0-%d0%bd%d0%b0-%d0%bd%d0%b0%d1%80%d0%ba%d0%be%d1%82%d0%b8%d1%87%d0%bd%d0%b8-%d0%b2%d0%b5%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b0-%d1%8e%d0%bd%d0%b8-2026/",
+        "https://rctrend.bg/project/212847/",
+        "https://rctrend.bg/project/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-5/",
+        "https://rctrend.bg/project/%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb-%d0%bd%d0%b0-%d0%b8%d0%b7%d0%b1%d0%b8%d1%80%d0%b0%d1%82%d0%b5%d0%bb%d1%8f-%d0%b5%d0%ba%d0%b7%d0%b8%d1%82-%d0%bf%d0%be%d0%bb-%d0%be%d1%82-%d0%b8%d0%b7%d0%b1%d0%be-3/",
+        "https://rctrend.bg/project/%d0%b5%d0%bb%d0%b5%d0%ba%d1%82%d0%be%d1%80%d0%b0%d0%bb%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%be%d1%8f-3/",
+        "https://rctrend.bg/project/%d0%b5%d0%bb%d0%b5%d0%ba%d1%82%d0%be%d1%80%d0%b0%d0%bb%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%be%d1%8f-2/"
+      ],
+      "notes": "1 release(s) read automatically; verify before use."
+    },
+    {
+      "country_key": "Bulgaria_Pres",
+      "series": "TRENDPRES",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://rctrend.bg (sitemap)",
+        "https://rctrend.bg/project/",
+        "https://rctrend.bg/project/%d1%80%d0%be%d0%bb%d1%8f%d1%82%d0%b0-%d0%bd%d0%b0-%d1%81%d0%be%d1%86%d0%b8%d0%b0%d0%bb%d0%bd%d0%b8%d1%82%d0%b5-%d0%bc%d1%80%d0%b5%d0%b6%d0%b8-%d0%b2%d1%8a%d1%80%d1%85%d1%83-%d0%bf%d0%be%d0%bb%d0%b8/",
+        "https://rctrend.bg/project/213149/",
+        "https://rctrend.bg/project/213123/",
+        "https://rctrend.bg/project/%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb-%d0%bd%d0%b0-%d0%b8%d0%b7%d0%b1%d0%b8%d1%80%d0%b0%d1%82%d0%b5%d0%bb%d1%8f-%d0%b5%d0%ba%d0%b7%d0%b8%d1%82-%d0%bf%d0%be%d0%bb-%d0%be%d1%82-%d0%b2%d1%82%d0%be%d1%80/",
+        "https://rctrend.bg/project/212997/",
+        "https://rctrend.bg/project/213033/",
+        "https://rctrend.bg/project/213075/",
+        "https://rctrend.bg/project/%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb-%d0%bd%d0%b0-%d0%b8%d0%b7%d0%b1%d0%b8%d1%80%d0%b0%d1%82%d0%b5%d0%bb%d1%8f-%d0%b5%d0%ba%d0%b7%d0%b8%d1%82-%d0%bf%d0%be%d0%bb-%d0%be%d1%82-%d0%b8%d0%b7%d0%b1%d0%be-4/",
+        "https://rctrend.bg/project/212958/",
+        "https://rctrend.bg/project/212918/",
+        "https://rctrend.bg/project/%d1%83%d0%bf%d0%be%d1%82%d1%80%d0%b5%d0%b1%d0%b0-%d0%bd%d0%b0-%d0%bd%d0%b0%d1%80%d0%ba%d0%be%d1%82%d0%b8%d1%87%d0%bd%d0%b8-%d0%b2%d0%b5%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b0-%d1%8e%d0%bd%d0%b8-2026/",
+        "https://rctrend.bg/project/212847/",
+        "https://rctrend.bg/project/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%b8%d1%82%d0%b5-5/",
+        "https://rctrend.bg/project/%d0%bf%d1%80%d0%be%d1%84%d0%b8%d0%bb-%d0%bd%d0%b0-%d0%b8%d0%b7%d0%b1%d0%b8%d1%80%d0%b0%d1%82%d0%b5%d0%bb%d1%8f-%d0%b5%d0%ba%d0%b7%d0%b8%d1%82-%d0%bf%d0%be%d0%bb-%d0%be%d1%82-%d0%b8%d0%b7%d0%b1%d0%be-3/",
+        "https://rctrend.bg/project/%d0%b5%d0%bb%d0%b5%d0%ba%d1%82%d0%be%d1%80%d0%b0%d0%bb%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%be%d1%8f-3/",
+        "https://rctrend.bg/project/%d0%b5%d0%bb%d0%b5%d0%ba%d1%82%d0%be%d1%80%d0%b0%d0%bb%d0%bd%d0%b8-%d0%bd%d0%b0%d0%b3%d0%bb%d0%b0%d1%81%d0%b8-%d1%81%d0%bf%d1%80%d1%8f%d0%bc%d0%be-%d0%bf%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%be%d1%8f-2/"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. 4 page(s) to check by hand are listed in leads.csv."
+    }
+  ],
+  "new_series_candidates": [],
+  "summary": "Automatic collection (rules, no AI): values read for 1 of 2 series, 1 release(s) in all, every one marked for review. 7 page(s) to check by hand are listed in leads.csv and result.md."
+}

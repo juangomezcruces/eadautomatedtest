@@ -1,0 +1,138 @@
+{
+  "country": "South Korea",
+  "as_of": "2026-12-15",
+  "observations": [],
+  "coverage": [
+    {
+      "country_key": "South Korea",
+      "series": "Embrain",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nesdc.go.kr (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nesdc.go.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "GALLUP-KOREA",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://gallup.co.kr (sitemap)",
+        "https://statista.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on gallup.co.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill. Problems: world.kbs.co.kr: robots.txt does not allow reading it"
+    },
+    {
+      "country_key": "South Korea",
+      "series": "GongJung",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nesdc.go.kr (sitemap)",
+        "https://koreaherald.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nesdc.go.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "Hangil",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://hgr1993.com (sitemap)",
+        "https://nesdc.go.kr (sitemap)",
+        "https://m.kukinews.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on hgr1993.com, nesdc.go.kr, m.kukinews.com: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "JoWon C&I",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nesdc.go.kr (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nesdc.go.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "KSOI",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nesdc.go.kr (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nesdc.go.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "MorningConsult",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://pro.morningconsult.com (sitemap)",
+        "https://archive.ph (sitemap)",
+        "https://statista.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on pro.morningconsult.com, archive.ph: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "NBS",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nbsurvey.kr (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nbsurvey.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "Poliwave",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://poliwave.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on poliwave.com: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "R&R",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nesdc.go.kr (sitemap)",
+        "https://english.hani.co.kr (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nesdc.go.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "REALMETER",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://koreajoongangdaily.joins.com (sitemap)",
+        "https://chosun.com (sitemap)",
+        "https://nesdc.go.kr (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nesdc.go.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "South Korea",
+      "series": "RESEARCHVIEW",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nesdc.go.kr (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nesdc.go.kr: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    }
+  ],
+  "new_series_candidates": [],
+  "summary": "Automatic collection (rules, no AI): values read for 0 of 12 series, 0 release(s) in all, every one marked for review. 0 page(s) to check by hand are listed in leads.csv and result.md."
+}

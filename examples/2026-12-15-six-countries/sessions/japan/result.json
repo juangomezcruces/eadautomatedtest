@@ -1,0 +1,234 @@
+{
+  "country": "Japan",
+  "as_of": "2026-12-15",
+  "observations": [
+    {
+      "country_key": "Japan",
+      "series": "YOMIURI",
+      "pollster": "Yomiuri Shimbun / NTV Poll",
+      "leader": "Sanae Takaichi",
+      "question_wording": "Do you approve the [name of Prime Minister] cabinet?",
+      "fieldwork_start": null,
+      "fieldwork_end": null,
+      "fieldwork_month": null,
+      "publication_date": "2026-11-15",
+      "sample_size": null,
+      "positive": 58.0,
+      "neutral": null,
+      "negative": 30.0,
+      "other": null,
+      "categories_as_published": "支持率 58%, 不支持率 30%",
+      "coding_note": "Automatic: '支持率' -> positive; '不支持率' -> negative. Check against the series' coding (sums of categories, middle category).",
+      "source_url": "https://www.yomiuri.co.jp/election/yoron-chosa/20261115-GYT1T00223/",
+      "evidence_quote": "高市内閣の支持率は５８％で前回調査（１０月１６～１８日、５７％）からほぼ横ばいだった。支持率を年代別にみると、１８～３９歳は６８％（同５９％）、４０～５９歳は５８％（同６３％）、６０歳以上は５２％（同５２％）だった。１８～３９歳の若年層は前回から９ポイント上昇し、４０～５９歳の中年層は５ポイント下落した。不支持率は３０％（同３０％）。",
+      "from_image": false,
+      "confidence": "medium",
+      "notes": "Read automatically by `eap-agents collect` (rules, no AI) from yomiuri.co.jp. Fieldwork dates were not read: the date is the page's publication date. Check the values against the source before use."
+    }
+  ],
+  "coverage": [
+    {
+      "country_key": "Japan",
+      "series": "ASAHI",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://asahi.com (sitemap)",
+        "https://biz.chosun.com (sitemap)",
+        "https://nippon.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on."
+    },
+    {
+      "country_key": "Japan",
+      "series": "ASAHISHIM",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://angus-reid.com (sitemap)",
+        "https://asahi.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on angus-reid.com: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Japan",
+      "series": "JIJI",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://jiji.com (sitemap)",
+        "https://www.jiji.com/jc/article?k=2026121500817&g=int",
+        "https://www.jiji.com/jc/article?k=2026121501271&g=int",
+        "https://www.jiji.com/jc/article?k=2026121501203&g=int",
+        "https://www.jiji.com/jc/article?k=2026121501155&g=int",
+        "https://www.jiji.com/jc/article?k=2026121501084&g=int",
+        "https://www.jiji.com/jc/article?k=2026121501029&g=int",
+        "https://www.jiji.com/jc/article?k=2026121500997&g=int",
+        "https://www.jiji.com/jc/article?k=2026121500974&g=int",
+        "https://www.jiji.com/jc/article?k=2026121500908&g=int",
+        "https://www.jiji.com/jc/article?k=2026121500816&g=int",
+        "https://www.jiji.com/jc/article?k=2026121500346&g=int",
+        "https://www.jiji.com/jc/article?k=2026121500803&g=int"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on."
+    },
+    {
+      "country_key": "Japan",
+      "series": "KYODO",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://english.kyodonews.net (sitemap)",
+        "https://angus-reid.com (sitemap)",
+        "https://japantimes.co.jp (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on angus-reid.com, japantimes.co.jp: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Japan",
+      "series": "MAINICHI",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://mainichi.jp (sitemap)",
+        "https://mdn.mainichi.jp (sitemap)",
+        "https://angus-reid.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on mainichi.jp, mdn.mainichi.jp, angus-reid.com: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Japan",
+      "series": "MorningConsult",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://pro.morningconsult.com (sitemap)",
+        "https://morningconsult.com (sitemap)",
+        "https://morningconsult.com/solutions/public-policy-polling",
+        "https://morningconsult.com/solutions/brand-health-tracking",
+        "https://morningconsult.com/solutions/campaign-effectiveness-tracking",
+        "https://morningconsult.com/solutions/reputation-tracking",
+        "https://morningconsult.com/solutions/smart-survey",
+        "https://morningconsult.com/webinars/inside-morning-consults-survey-research-technology",
+        "https://morningconsult.com/company-news/morning-consult-bloomberg-us-brands-global-survey",
+        "https://morningconsult.com/company-news/people-dont-trust-ai-they-do-yearn-for-lunchables-survey",
+        "https://morningconsult.com/company-news/poll-ai-is-transforming-how-we-think-about-music",
+        "https://morningconsult.com/company-news/ais-popularity-is-soaring-among-the-highest-income-earners",
+        "https://morningconsult.com/company-news/why-survey-data-still-powers-the-worlds-biggest-decisions-with-michael",
+        "https://morningconsult.com/company-news/ai-consumer-sentiment-and-reinventing-survey-research",
+        "https://morningconsult.com/company-news/polling-giant-morning-consult-is-using-ai-to-help-dig-through-survey-d",
+        "https://morningconsult.com/blog/brand-tracking-tools-2026-how-to",
+        "https://morningconsult.com/blog/best-alternatives-yougov-brand-tracking-2026",
+        "https://morningconsult.com/articles/most-popular-celebrities-influencers",
+        "https://morningconsult.com/articles/are-llms-taking-online-surveys-not-yet",
+        "https://morningconsult.com/articles/university-michigan-survey-consumers-confidence",
+        "https://morningconsult.com/articles/nato-greenland-public-opinion",
+        "https://morningconsult.com/articles/trump-iran-strikes-poll",
+        "https://morningconsult.com/articles/iran-strikes-anti-americanism-poll-economic-confidence",
+        "https://morningconsult.com/articles/american-economic-policy-polling",
+        "https://morningconsult.com/articles/sunoco-brand-ranking-performance-research"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. 1 page(s) to check by hand are listed in leads.csv. No sitemap or feed to read on pro.morningconsult.com: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Japan",
+      "series": "NHK",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://nhk.or.jp (sitemap)",
+        "https://www3.nhk.or.jp (sitemap)",
+        "https://news.web.nhk (sitemap)",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92164",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92148",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92147",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91819",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92144",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92138",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92087",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92116",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91678",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92091",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92105",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92099",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92089",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92123",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91874",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91920",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92000",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92008",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92019",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92016",
+        "https://news.web.nhk/newsweb/na/nd-20261215de92011",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91987"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on nhk.or.jp: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Japan",
+      "series": "NIKKEI",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://asia.nikkei.com (sitemap)",
+        "https://asia.nikkei.com/economy/tokyo-holds-no.-2-city-ranking-as-seoul-edges-singapore-out-of-top-5",
+        "https://asia.nikkei.com/opinion",
+        "https://asia.nikkei.com/opinion/predictability-wealth-and-tech-suppliers-europe-offers-asia-ai-hedge",
+        "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home",
+        "https://asia.nikkei.com/opinion/the-nikkei-view",
+        "https://asia.nikkei.com/opinion/lionel-barber2",
+        "https://angus-reid.com (sitemap)",
+        "https://nippon.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on angus-reid.com: the rules cannot list those sites' new pages, so check them by hand or with the skill. Problems: https://asia.nikkei.com/opinion/lionel-barber2: HTTP 404"
+    },
+    {
+      "country_key": "Japan",
+      "series": "SANKEI-FNN",
+      "status": "not_found",
+      "latest_release_seen": null,
+      "checked_urls": [
+        "https://japan-forward.com (sitemap)",
+        "https://biz.chosun.com (sitemap)",
+        "https://thediplomat.com (sitemap)"
+      ],
+      "notes": "No new values could be read automatically from the sites this series was found on. No sitemap or feed to read on japan-forward.com, thediplomat.com: the rules cannot list those sites' new pages, so check them by hand or with the skill."
+    },
+    {
+      "country_key": "Japan",
+      "series": "YOMIURI",
+      "status": "updated",
+      "latest_release_seen": "2026-11-15",
+      "checked_urls": [
+        "https://yomiuri.co.jp (sitemap)",
+        "https://www.yomiuri.co.jp/election/yoron-chosa/20261212-GYT1T00057/",
+        "https://www.yomiuri.co.jp/election/yoron-chosa/20261115-GYT1T00223/",
+        "https://www.yomiuri.co.jp/politics/20261215-GYT1T00383/",
+        "https://www.yomiuri.co.jp/election/yoron-chosa/20261212-GYT1T00054/",
+        "https://www.yomiuri.co.jp/politics/20261215-GYT1T00295/",
+        "https://www.yomiuri.co.jp/election/yoron-chosa/20261211-GYT1T00330/",
+        "https://www.yomiuri.co.jp/politics/20261215-GYT1T00316/",
+        "https://www.yomiuri.co.jp/election/yoron-chosa/20261211-GYT1T00269/",
+        "https://www.yomiuri.co.jp/politics/20261215-GYT1T00299/",
+        "https://www.yomiuri.co.jp/politics/20261215-GYT1T00028/",
+        "https://www.yomiuri.co.jp/politics/20261214-GYT1T00437/",
+        "https://www.yomiuri.co.jp/politics/20261214-GYT1T00387/",
+        "https://www.yomiuri.co.jp/politics/20261214-GYT1T00333/",
+        "https://www.yomiuri.co.jp/politics/20261214-GYT1T00353/",
+        "https://www.yomiuri.co.jp/election/20261214-GYT1T00321/",
+        "https://www.yomiuri.co.jp/politics/20261214-GYT1T00282/",
+        "https://www.yomiuri.co.jp/election/20261214-GYT1T00203/",
+        "https://www.yomiuri.co.jp/election/20261214-GYT1T00135/",
+        "https://www.yomiuri.co.jp/politics/20261214-GYT1T00062/",
+        "https://www.yomiuri.co.jp/politics/20261214-GYT1T00042/",
+        "https://www.yomiuri.co.jp/politics/20261212-GYT1T00451/",
+        "https://www.yomiuri.co.jp/politics/20261212-GYT1T00008/",
+        "https://www.yomiuri.co.jp/politics/20261213-GYT1T00040/",
+        "https://www.yomiuri.co.jp/politics/20261212-GYT1T00247/"
+      ],
+      "notes": "1 release(s) read automatically; verify before use."
+    }
+  ],
+  "new_series_candidates": [],
+  "summary": "Automatic collection (rules, no AI): values read for 1 of 10 series, 1 release(s) in all, every one marked for review. 2 page(s) to check by hand are listed in leads.csv and result.md."
+}

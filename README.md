@@ -330,3 +330,17 @@ The tests use synthetic data, a fake web and a fake Managed Agents client; they 
 (the Managed Agents tests are skipped when the `anthropic` package is not installed: `pip install -e '.[dev]'`).
 `src/eap_agents/container_check.py` is uploaded into every session as `check_result.py` and must stay
 standard-library only (a test enforces it).
+
+To see why the rules found a value, missed one or read a wrong one, three tools in `tools/` work from a
+plan and the page cache (pages already read come from `data/cache/`, so they are quick to rerun):
+
+```sh
+python tools/trace_series.py --plan runs/2026-12-15 --country Japan --series YOMIURI   # every page it opens
+python tools/read_page.py --plan runs/2026-12-15 --country Chile --series CADEM --url https://...
+                                       # each rating on one page, and whether the rules accept it
+python tools/show_results.py runs/2026-12-15                                          # the values a run wrote
+```
+
+`examples/2026-12-15-six-countries/` holds the output of the six-country test described above: each
+country's `result.json`, `result.md` and `leads.csv`, and what `eap-agents validate` made of them
+(`staging/review.csv` lists the 43 values to check, with their quotes and sources).
