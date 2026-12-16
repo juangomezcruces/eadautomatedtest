@@ -3,9 +3,12 @@
     eap-agents snapshot --data data/                       # copy the Master and registry sheets to CSV
     eap-agents plan     --data data/ --out runs/2026-12    # which series are due; one brief per country
     eap-agents hosts    --data data/                       # network allowlist for the agents' environment
+    eap-agents collect  --plan runs/2026-12                # free: rules, no AI (pollster and news sites)
+    eap-agents validate --plan runs/2026-12 --data data/   # check results, write rows for the Master sheet
+
+  Optional, paid (Claude Managed Agents):
     eap-agents run      --plan runs/2026-12 --dry-run      # what would run, with budgets
     eap-agents run      --plan runs/2026-12 --country Chile
-    eap-agents validate --plan runs/2026-12 --data data/   # check results, write rows for the Master sheet
 """
 
 from __future__ import annotations
@@ -129,7 +132,11 @@ def _brief_paths(plan_dir: Path, countries: list[str] | None) -> list[Path]:
 
 
 def cmd_run(args) -> int:
-    from . import runner
+    try:
+        from . import runner
+    except ImportError:
+        sys.exit("`eap-agents run` uses Claude Managed Agents (paid): pip install 'eap-agents[managed]'. "
+                 "For the free path use `eap-agents collect` and the /eap-collect skill in Claude Code.")
 
     plan_dir = Path(args.plan)
     paths = _brief_paths(plan_dir, args.country)
@@ -167,6 +174,36 @@ def cmd_run(args) -> int:
     bad = [r for r in results if r.status not in ("completed", "deadline", "budget_reached")]
     print(f"Done: {len(results) - len(bad)} of {len(results)} sessions produced a result. Log: {plan_dir / 'sessions.csv'}")
     return 1 if bad else 0
+
+
+def cmd_collect(args) -> int:
+    from . import collect, leaders
+    from .web import Fetcher
+
+    plan_dir = Path(args.plan)
+    paths = _brief_paths(plan_dir, args.country)
+    if not paths:
+        sys.exit(f"no briefs in {plan_dir / 'briefs'}")
+    briefs = [json.loads(p.read_text(encoding="utf-8")) for p in paths]
+    data = Path(args.data)
+    info = leaders.load_or_fetch([b["country"] for b in briefs], data / "leaders.json")
+    if not info:
+        print("Could not reach Wikidata for leader names; continuing without them (fewer values will be read).")
+    fetcher = Fetcher(delay=args.delay, cache_dir=data / "cache", respect_robots=True)
+    opts = collect.CollectOptions(max_pages_per_series=args.max_pages, max_sites_per_series=args.max_sites,
+                                  search_names=collect.load_search_names(args.search_names))
+    out = plan_dir / "sessions"
+    for b in briefs:
+        if (out / slug(b["country"]) / "result.json").exists() and not args.overwrite:
+            print(f"{b['country']}: result.json exists, skipped (--overwrite to redo)")
+            continue
+        print(f"{b['country']} ({len(b['series'])} series)")
+        before = fetcher.requests_made
+        result, leads = collect.collect_country(b, fetcher, info.get(b["country"]), opts)
+        dest = collect.write_country(result, leads, b, out, fetcher.requests_made - before)
+        print(f"  -> {dest / 'result.json'}")
+    print(f"Done, {fetcher.requests_made} web requests. Next: eap-agents validate --plan {plan_dir} --data {data}")
+    return 0
 
 
 def cmd_validate(args) -> int:
@@ -246,7 +283,20 @@ def build_parser() -> argparse.ArgumentParser:
                    help="unrestricted networking instead of the allowlist (the sandbox can reach any host)")
     s.set_defaults(func=cmd_hosts)
 
-    s = sub.add_parser("run", help="run one agent session per country brief")
+    s = sub.add_parser("collect", help="free collection with rules (no AI) from the sites each series was found on")
+    s.add_argument("--plan", required=True)
+    s.add_argument("--data", default="data", help="where leaders.json and the web cache are kept")
+    s.add_argument("--country", action="append")
+    s.add_argument("--delay", type=float, default=2.0, help="seconds between requests to the same host")
+    s.add_argument("--max-pages", type=int, default=0,
+                   help="pages to read per series (default: about two per release expected, 6 to 40)")
+    s.add_argument("--max-sites", type=int, default=3, help="sites (pollster's own first) to read per series")
+    s.add_argument("--search-names", default="search_names.csv",
+                   help="CSV of other names a pollster goes by (country_key, series, search_names)")
+    s.add_argument("--overwrite", action="store_true", help="redo countries that already have a result.json")
+    s.set_defaults(func=cmd_collect)
+
+    s = sub.add_parser("run", help="paid: run one Claude Managed Agents session per country brief")
     s.add_argument("--plan", required=True)
     s.add_argument("--country", action="append")
     s.add_argument("--parallel", type=int, default=3)

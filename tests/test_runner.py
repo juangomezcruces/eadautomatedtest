@@ -4,9 +4,10 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 
-import anthropic
-import httpx2
 import pytest
+
+anthropic = pytest.importorskip("anthropic")  # optional: pip install 'eap-agents[managed]'
+httpx2 = pytest.importorskip("httpx2")
 
 from eap_agents import runner
 

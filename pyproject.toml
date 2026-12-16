@@ -9,13 +9,15 @@ description = "Agents that collect approval/disapproval ratings of heads of stat
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "anthropic>=2.21",
     "pydantic>=2.7",
     "requests>=2.31",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+# the free collector needs nothing more; these are for the optional parts
+pdf = ["pypdf>=4"]                  # read releases published as PDF
+managed = ["anthropic>=2.21"]       # paid: run the Claude Managed Agents (`eap-agents run`)
+dev = ["pytest>=8", "anthropic>=2.21"]
 
 [project.scripts]
 eap-agents = "eap_agents.cli:main"

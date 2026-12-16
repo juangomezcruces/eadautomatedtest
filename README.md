@@ -1,13 +1,21 @@
 # EAP approval agents
 
-Agents that collect new approval and disapproval ratings of heads of state and government for the
+Tools that collect new approval and disapproval ratings of heads of state and government for the
 Executive Approval Project (EAP), starting from the project's own data.
 
 The project's internal dataset says which series exist (pollster + question), where each was found
 before and how it is coded. This tool turns that into one brief per country listing the series that
-are due for an update, runs one agent session per country to find the new releases on the web, checks
-what comes back against the existing data, and writes rows in the Master sheet's column order for a
-research assistant to review and paste.
+are due for an update, collects the new releases, checks what comes back against the existing data, and
+writes rows in the Master sheet's column order for a research assistant to review and paste.
+
+There are two ways to do the collecting:
+
+| | Free path (default) | Paid path (optional) |
+|---|---|---|
+| What runs | `eap-agents collect`: rules, no AI, on your computer; then the `/eap-collect` skill in Claude Code | `eap-agents run`: Claude Managed Agents, one session per country |
+| Cost | Nothing. The skill uses your existing Claude plan (it counts against the plan's usage limits, no API bill) | API tokens plus session runtime: a hard budget of $2 + $0.75 per series, capped at $40 per country |
+| What it finds | Releases published as text on the sites each series was found on before; values are checked by you or by the skill | Searches the open web, reads charts and PDFs, checks every number itself, graded against a rubric |
+| Attention needed | You start the skill country by country and read its notes | Unattended once started |
 
 ```
  Master sheet + series registry          (Google Sheets, read through the public site's endpoint)
@@ -17,27 +25,24 @@ research assistant to review and paste.
           │  eap-agents plan                 which series are due, one brief per country
           ▼
  runs/<date>/briefs/<country>.json
-          │  eap-agents run                  one Claude Managed Agents session per country
-          ▼
- ┌──────────────────────────── session ────────────────────────────┐
- │ EAP country collector (Claude Opus 5.5)                          │
- │   reads the brief, finds releases, checks every number           │
- │   > 6 series: a workflow run, one Poll extractor per pollster    │
- │              (Claude Sonnet 5.5), then verifies their extracts   │
- │   writes result.json + result.md, runs check_result.py           │
- │ grader: scores result.json against the rubric, up to 3 rounds   │
- └──────────────────────────────────────────────────────────────────┘
-          │  downloads result.json, result.md, events.jsonl
+          │
+          ├── free ─────────────────────────────────────┐   ┌── paid, optional ───────────────────────┐
+          │  eap-agents collect (rules, no AI)           │   │  eap-agents run                         │
+          │    sitemaps of the pollster's site and of    │   │    Claude Managed Agents: a country     │
+          │    news sites the series was found on        │   │    collector, Poll extractors per       │
+          │    → result.json (all marked for review),    │   │    pollster, a grader                   │
+          │      result.md, leads.csv                    │   │    → result.json, result.md             │
+          │  /eap-collect <country> <plan> (Claude Code) │   └─────────────────────────────────────────┘
+          │    verifies each value at its source, fills  │
+          │    gaps from the leads and the web           │
+          │    → result.json, result.md                  │
+          └──────────────────────────────────────────────┘
           ▼
  runs/<date>/sessions/<country>/
           │  eap-agents validate             duplicates, dates, coding, evidence
           ▼
  runs/<date>/staging/master_rows.csv  review.csv  coverage.csv  new_series_candidates.csv  summary.md
 ```
-
-The agents run on **Claude Managed Agents** (beta): Anthropic runs the agent loop and a sandbox per
-session, so there is no server to host. Sessions are billed for runtime on top of tokens, and their
-history is kept until you delete it.
 
 ## What gets collected
 
@@ -49,15 +54,15 @@ history is kept until you delete it.
 | manual | Gallup World Poll (licensed, from Gallup Analytics); Afrobarometer, Latinobarómetro, LAPOP, ESS, CSES, WVS and other microdata programs (computed from released waves). `--include-licensed` / `--include-microdata` plan them anyway |
 | dormant | no marginal in the last 730 days (`--active-days`) |
 | not due | fewer than max(21 days, 60% of the series' usual interval) since its last marginal |
-| due | everything else; the agent searches from the day after the last marginal (`--max-window-days` caps that) |
+| due | everything else; collection searches from the day after the last marginal (`--max-window-days` caps that) |
 
 Every decision and its reason is written to `runs/<date>/plan.csv`.
 
-A brief (`briefs/<country>.json`) gives the agent, per due series: the pollster, question type and
+A brief (`briefs/<country>.json`) gives the collector, per due series: the pollster, question type and
 wording from the registry, `search_from`, the last four marginals with their sources, how the series is
 coded (whether it usually has disapproval and a middle category), the typical interval between releases
-and the URLs and domains where it was found. It also lists the country's other known series, so the
-agent does not report them as new. Sources stored as internal Drive files appear as `(internal file)`.
+and the URLs and domains where it was found. It also lists the country's other known series, so they
+are not reported as new. Sources stored as internal Drive files appear as `(internal file)`.
 
 On the snapshot taken for this work (15 December 2026): 2,218 series, of which 711 had a marginal in the
 last two years (422 collectable by agents, 236 licensed, 41 excluded, 12 microdata). The plan for that
@@ -69,7 +74,86 @@ Argentina (30), Mexico (19), Colombia and France (18 each).
 ```sh
 cd eap-approval-agents
 python -m venv .venv && . .venv/bin/activate
-pip install -e '.[dev]'
+pip install -e .            # the free path needs nothing else
+pip install -e '.[pdf]'     # optional: also read releases published as PDF
+```
+
+## Running a collection for free
+
+```sh
+eap-agents snapshot --data data/                                   # ~82,000 rows, a minute or two
+eap-agents plan --data data/ --out runs/2026-12 --as-of 2026-12-15
+eap-agents collect --plan runs/2026-12 --country Chile             # one country first; then drop --country
+eap-agents validate --plan runs/2026-12 --data data/
+```
+
+**`eap-agents collect`** works through each due series of a brief:
+
+1. It looks up who held each office during the search window on Wikidata (cached in `data/leaders.json`
+   for a week).
+2. It reads the sitemaps of the sites the series was found on before (the brief's
+   `known_source_domains`): the pollster's own site first, then up to two news sites. On the pollster's
+   site it keeps pages whose address looks like a poll release; on a news site, only articles whose
+   address names the pollster (`cadem-aprobacion-de-kast-...`). Only pages published since the series'
+   `search_from` are opened, newest first: about two per release expected in the window, from 6 to 40
+   per series (`--max-pages` sets a fixed number, `--max-sites` the number of sites).
+3. In each page it reads a percentage next to an approval keyword in the series' language family
+   (aprobación/desaprobación, approve/disapprove, aprovação, satisfaits/mécontents, buena/mala, ...),
+   only when the leader's name or office is named close by and no other office holder ("los ministros",
+   "el Congreso") is the subject. Changes ("+5 pts", "cae 7 puntos") are skipped.
+4. It keeps a value only if it is within 30 points of the series' last marginal and, when the series
+   usually reports disapproval, only if disapproval was read too. The same numbers on two sites within a
+   week are one release.
+5. It writes `result.json` (the same format the agents write), `result.rules.json` (a copy the skill
+   keeps), `result.md` and `leads.csv`: pages that looked relevant but gave no value the rules trust.
+
+Every value it writes has `confidence` low or medium and a note that it was read automatically, so
+`eap-agents validate` puts all of them in `review.csv`, never directly in `master_rows.csv`.
+
+As a test, on the 15 December 2026 plan for Chile (13 series due) it made 165 requests in about eight
+minutes and read 28 releases for two series: 11 from Activa's own site (two more Activa releases, whose pages give approval but not
+disapproval, were listed as leads)
+and 17 Cadem releases from Cadem's site and BioBioChile (Cadem is weekly and nine months behind, so the
+rest are left for the skill). The other 11 series had no sitemap to read, no page naming the pollster, or
+values only in charts and PDFs.
+
+It is polite to the sites it reads: it obeys robots.txt (which is why it does not use Google News, whose
+robots.txt disallows its search), waits two seconds between requests to the same host (`--delay`), sends
+a plain `eap-agents/0.1` user agent, and caches pages for 20 hours in `data/cache/`. A country with a dozen
+series takes about ten minutes.
+
+What it cannot do: search the open web or find a release on a site the series has not used before, read
+values shown only in a chart or image, read PDFs without the `pdf` extra, read pages in non-Latin scripts
+(Korean, Japanese, Arabic, Russian, ...), or read fieldwork dates (it uses the publication date). Sites
+without a sitemap give it nothing to read; their series end up `not_found` or `blocked` with the reason in
+`coverage`. For these, use the skill.
+
+**The `/eap-collect` skill** (in `.claude/skills/eap-collect/`) is for Claude Code, which you can use on a
+Claude plan you already have. Open Claude Code in this folder and type:
+
+```
+/eap-collect Chile runs/2026-12
+```
+
+It reads the brief and what `collect` found, opens each value's source to check the numbers, the question
+and the fieldwork dates, then looks for the series the rules missed (the leads first, then the pollster's
+site and the news), and writes `result.json`, runs the result checker and `eap-agents validate`. It needs
+no API key and adds no bill, but it uses your plan's usage: a country with many series can take a good
+part of a session's limit, so work through countries over several sessions, largest last. If the skill
+runs without `collect` having run first, it starts from an empty result.
+
+To schedule the free path, run `snapshot`, `plan` and `collect` monthly with cron on your computer, or
+with a GitHub Actions workflow (free for public repositories, within Actions' monthly limits for private
+ones) that uploads `runs/` as an artifact; the skill is then run by hand.
+
+## Running the paid agents (optional)
+
+This path runs the collection on **Claude Managed Agents** (beta): Anthropic runs the agent loop and a
+sandbox per session, so there is no server to host. Sessions are billed for runtime on top of tokens,
+and their history is kept until you delete it. You do not need any of this for the free path.
+
+```sh
+pip install -e '.[managed]'
 ant auth login        # or set ANTHROPIC_API_KEY
 ```
 
@@ -79,9 +163,9 @@ otherwise Claude Code can switch to this sign-in and bill the conversation to th
 The agent definitions are files, synced with the `ant` CLI (version 2.18.0 or later):
 
 ```
-agents/eap-country-collector/agent.md          coordinator: frontmatter = config, body = system prompt
+agents/eap-country-collector/agent.md          coordinator (Claude Opus 5.5): frontmatter = config, body = system prompt
 agents/eap-country-collector/environment.yaml  sandbox and network allowlist (generated)
-agents/eap-poll-extractor/agent.md             worker, referenced by the coordinator
+agents/eap-poll-extractor/agent.md             worker (Claude Sonnet 5.5), referenced by the coordinator
 ```
 
 ```sh
@@ -93,31 +177,7 @@ The first command shows what would be created; the second asks for confirmation 
 agents and the environment, and writes their IDs to `claude-lock.json`. Commit that file, and run
 `ant apply` again after editing an agent file (each edit makes a new agent version).
 
-### Network access: limited (default) or unrestricted
-
-`environment.yaml` uses **limited** networking: the sandbox and the agents' web search and fetch reach
-only the hosts listed, which `eap-agents hosts` builds from the domains of the Master sheet's own source
-URLs over the last two years (about 450 domains, each allowed with its subdomains; shared hosting such as
-S3 or Blogspot is allowed host by host). This keeps the agents on the kinds of sites EAP data has come
-from, but a release published only on a site outside the list is invisible to them: search results from
-it are dropped and fetching it fails. Regenerate the list when sources change:
-
 ```sh
-eap-agents hosts --data data/ --as-of 2026-12-15        # --top N keeps the N most used domains
-```
-
-The alternative is **unrestricted** networking (`eap-agents hosts --unrestricted`): the agents can then
-read any public site, which helps find releases reported in outlets the project has not used before,
-but the whole sandbox gets full outbound access, not only the web tools. The sessions hold no secrets and
-only public data, so the risk is mostly that a page the agent reads tries to steer it; the prompts tell
-the agents to treat web content as data, and every number is checked afterwards. This is your call;
-the default stays limited.
-
-## Running a collection
-
-```sh
-eap-agents snapshot --data data/                                   # ~82,000 rows, a minute or two
-eap-agents plan --data data/ --out runs/2026-12 --as-of 2026-12-15
 eap-agents run --plan runs/2026-12 --dry-run                       # sessions and budgets, no API calls
 eap-agents run --plan runs/2026-12 --country Chile --country Peru  # try a few countries first
 eap-agents run --plan runs/2026-12 --parallel 3                    # the rest
@@ -147,6 +207,26 @@ it judges safe and denies risky ones. A call it cannot judge waits for the clien
 answers it with a fixed rule: reading, searching and fetching are allowed, writing only under
 `/mnt/session/outputs/` and `/workspace/`, and the only shell command allowed is the result checker.
 
+**Network access: limited (default) or unrestricted.** `environment.yaml` uses limited networking: the
+sandbox and the agents' web search and fetch reach only the hosts listed, which `eap-agents hosts` builds
+from the domains of the Master sheet's own source URLs over the last two years (about 450 domains, each
+allowed with its subdomains; shared hosting such as S3 or Blogspot is allowed host by host). This keeps
+the agents on the kinds of sites EAP data has come from, but a release published only on a site outside
+the list is invisible to them. Regenerate the list when sources change:
+
+```sh
+eap-agents hosts --data data/ --as-of 2026-12-15        # --top N keeps the N most used domains
+```
+
+The alternative is unrestricted networking (`eap-agents hosts --unrestricted`): the agents can then read
+any public site, but the whole sandbox gets full outbound access, not only the web tools. The sessions
+hold no secrets and only public data, so the risk is mostly that a page the agent reads tries to steer
+it; the prompts tell the agents to treat web content as data, and every number is checked afterwards.
+This is your call; the default stays limited.
+
+To schedule the paid path, run snapshot, plan, run and validate monthly from cron or a GitHub Actions
+workflow with `ANTHROPIC_API_KEY` as a secret. Keep a person between `validate` and the Master sheet.
+
 ## Reviewing the output
 
 `eap-agents validate` checks every observation against the brief and the full Master history, and sorts
@@ -164,19 +244,23 @@ it into `accept`, `review` or `reject`:
 `staging/master_rows.csv` has the accepted rows in the Master sheet's column order (Series, Date
 M/D/YYYY, Total Count, Positive, Neutral, Negative, two blank columns, Source, Country), ready to paste
 below the last row. `--include-review` adds the review rows. `review.csv` has every observation with its
-flags, evidence and coding note; `coverage.csv` says per series what the agent found or why not;
+flags, evidence and coding note; `coverage.csv` says per series what was found or why not;
 `new_series_candidates.csv` lists approval questions the project does not track yet.
 
-The agent's date for a marginal is the last day of fieldwork (`--date-rule end`); `--date-rule midpoint`
-uses the middle of the fieldwork period. Releases known only by month get the 15th, as in the codebook.
+The date for a marginal is the last day of fieldwork (`--date-rule end`); `--date-rule midpoint` uses the
+middle of the fieldwork period. Releases known only by month get the 15th, as in the codebook. Values
+from `eap-agents collect` have no fieldwork dates until the skill or a person adds them, so their date is
+the publication date: check it in `review.csv`.
 
 ## Decisions to confirm with the project team
 
 - **Date rule**: fieldwork end (default) or midpoint for the Master sheet's Date column.
 - **Exclusions** in `config.py`, in particular `israel-bibi` and the `Turkey_TRUST` series.
-- **Coding of multi-category questions**: the agent follows each series' recent coding and reports
+- **Coding of multi-category questions**: collection follows each series' recent coding and reports
   every category; check `coding_note` in `review.csv` for the first runs.
-- **The rubric** in `src/eap_agents/rubric.py` is a starter: tune it after reading a few `result.md`.
+- **The rubric** in `src/eap_agents/rubric.py` (paid path) is a starter: tune it after reading a few `result.md`.
+- **Other names for pollsters**: `search_names.csv` lists names a pollster goes by that differ from the
+  registry (AtlasIntel for "Instituto Atlas Político"); add rows when `collect` misses a pollster's articles.
 
 ## Findings about the data
 
@@ -190,19 +274,14 @@ uses the middle of the fieldwork period. Releases known only by month get the 15
 - `src/eap_agents/sources.py` names the two Google Sheets by ID, as the public site's code does; anyone
   with those IDs can read the sheets through the site's endpoint. This repository is public.
 
-## Running it on a schedule
-
-The briefs change every month as series get new data, so schedule the whole pipeline (snapshot, plan,
-run, validate) rather than a fixed agent prompt: a monthly cron job or GitHub Actions workflow with
-`ANTHROPIC_API_KEY` as a secret that runs the commands above and uploads `runs/` as an artifact. Keep a
-person between `validate` and the Master sheet.
-
 ## Development
 
 ```sh
+pip install -e '.[dev]'
 pytest
 ```
 
-The tests use synthetic data and a fake Managed Agents client; they make no network calls.
+The tests use synthetic data, a fake web and a fake Managed Agents client; they make no network calls
+(the Managed Agents tests are skipped when the `anthropic` package is not installed: `pip install -e '.[dev]'`).
 `src/eap_agents/container_check.py` is uploaded into every session as `check_result.py` and must stay
 standard-library only (a test enforces it).
