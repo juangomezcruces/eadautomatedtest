@@ -289,3 +289,241 @@ def test_numbers_of_another_pollster_are_dropped():
     assert [(o["series"], o["positive"]) for o in kept] == [("ACTIVA", 22.1), ("CADEM", 29)]
     assert "_own" not in kept[0] and "Dropped 22.1/67.5" in cov[1]["notes"]
     assert cov[1]["latest_release_seen"] == "2026-11-08"
+
+
+def make_pdf(lines):
+    """A minimal one-page PDF with a text layer (Helvetica, ASCII)."""
+    body = "BT /F1 11 Tf 50 750 Td 14 TL " + " ".join(f"({l}) '" for l in lines) + " ET"
+    objs = ["<< /Type /Catalog /Pages 2 0 R >>", "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R "
+            "/Resources << /Font << /F1 5 0 R >> >> >>",
+            f"<< /Length {len(body)} >>\nstream\n{body}\nendstream",
+            "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"]
+    out, offsets = "%PDF-1.4\n", []
+    for i, o in enumerate(objs, 1):
+        offsets.append(len(out))
+        out += f"{i} 0 obj\n{o}\nendobj\n"
+    xref = len(out)
+    out += f"xref\n0 {len(objs) + 1}\n0000000000 65535 f \n" + "".join(f"{o:010d} 00000 n \n" for o in offsets)
+    out += f"trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF"
+    return out.encode("latin-1")
+
+
+def test_pdf_text_and_links():
+    from eap_agents.web import pdf_to_text
+    text = pdf_to_text(make_pdf(["Encuesta Plaza Publica", "Aprobacion del Presidente Kast: 31%", "Desaprobacion: 63%"]))
+    assert "Kast: 31%" in text
+    page = html_to_page("https://cadem.cl/encuestas/x/", 200,
+                        "<body><a href='/wp-content/uploads/informe.pdf'>Informe</a>"
+                        "<a href='/descarga?id=7'>Descargar PDF</a><a href='/otra/'>otra</a></body>")
+    assert page.pdf_links == ["/wp-content/uploads/informe.pdf", "/descarga?id=7"]
+
+
+def test_collect_series_follows_the_pdf_report(series):
+    release = ("<html><head><title>Plaza Pública 161: aprobación presidencial</title>"
+               "<meta property='article:published_time' content='2026-12-14T09:00:00Z'></head><body>"
+               "<p>Revisa los resultados de esta semana: evaluación del Presidente y agenda.</p>"
+               "<a href='https://cadem.cl/uploads/pp-161.pdf'>Informe PDF</a><a href='/terminos-y-condiciones.pdf'>PDF</a>"
+               "<a href='https://other.org/x.pdf'>otro</a></body></html>")
+    sitemap = CADEM_SITEMAP.replace("</urlset>", "<url><loc>https://cadem.cl/encuestas/plaza-publica-161/</loc>"
+                                    "<lastmod>2026-12-14</lastmod></url></urlset>")
+    pdf = make_pdf(["Aprobacion del Presidente Kast: 30%", "Desaprobacion: 64%"])
+    fetcher = FakeFetcher()
+    get = fetcher.get
+
+    def fake_get(url):
+        from eap_agents.web import pdf_to_text
+        if url == "https://cadem.cl/sitemap_index.xml":
+            return Page(url, 200, "application/xml", raw=sitemap)
+        if url.endswith("plaza-publica-161/"):
+            return html_to_page(url, 200, release)
+        if url.endswith("pp-161.pdf"):
+            return Page(url, 200, "application/pdf", text=pdf_to_text(pdf))
+        return get(url)
+
+    fetcher.get = fake_get
+    obs, cov, _ = collect.collect_series(fetcher, series, people=["José Antonio Kast"], as_of=dt.date(2026, 12, 15),
+                                         opts=collect.CollectOptions())
+    o = next(o for o in obs if o["publication_date"] == "2026-12-14")
+    assert (o["positive"], o["negative"], o["source_url"]) == (30, 64, "https://cadem.cl/uploads/pp-161.pdf")
+    assert "https://other.org/x.pdf" not in fetcher.urls  # only the pollster's own files
+    assert not any("terminos" in u for u in fetcher.urls)  # not the site's legal pages
+    page = html_to_page("https://chile.activasite.com/estudios/x/", 200,
+                        "<body><a href='/wp-content/uploads/2024/01/pulso-enero.pdf'>PDF</a>"
+                        "<a href='/wp-content/uploads/2026/11/pulso-noviembre.pdf'>PDF</a></body>")
+    assert collect._pdf_links(page, page.url, dt.date(2026, 3, 1)) == [
+        "https://chile.activasite.com/wp-content/uploads/2026/11/pulso-noviembre.pdf"]
+
+
+def test_feed_entries_when_there_is_no_sitemap():
+    home = "<html><head><link rel='alternate' type='application/rss+xml' href='/rss'></head><body></body></html>"
+    rss = """<?xml version="1.0"?><rss><channel>
+    <item><title>Доверие политикам</title><link>https://fom.ru/Politika/15301</link>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0300</pubDate></item>
+    <item><title><![CDATA[Other]]></title><link><![CDATA[https://fom.ru/Obshchestvo/15300]]></link>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0300</pubDate></item></channel></rss>"""
+
+    class Web:
+        requests_made, _robots = 0, {}
+
+        def allowed(self, url):
+            return True
+
+        def get(self, url):
+            if url == "https://fom.ru/":
+                return html_to_page(url, 200, home)
+            if url == "https://fom.ru/rss":
+                return Page(url, 200, "application/rss+xml", raw=rss)
+            return Page(url, 404, error="HTTP 404")
+
+    assert collect.feed_entries(Web(), "https://fom.ru") == [
+        ("https://fom.ru/Politika/15301", dt.date(2026, 12, 11), "Доверие политикам"),
+        ("https://fom.ru/Obshchestvo/15300", dt.date(2026, 12, 10), "Other")]
+
+
+def test_figures_quoted_from_another_pollster_are_skipped(series):
+    ARTICLES["HHH"] = article("Cadem", "Según Criteria, la aprobación del Presidente Kast es de 33% y la desaprobación "
+                              "de 61%.", "2026-11-26")
+    news = NEWS_SITEMAP.replace("</urlset>", "<url><loc>https://www.latercera.com/politica/noticia/cadem-y-criteria/HHH/"
+                                "</loc><lastmod>2026-11-26</lastmod></url></urlset>")
+    fetcher = FakeFetcher()
+    get = fetcher.get
+    fetcher.get = lambda url: (Page(url, 200, "application/xml", raw=news) if url.endswith("2026-11.xml") else get(url))
+    try:
+        obs, _, _ = collect.collect_series(fetcher, series, people=["José Antonio Kast"], as_of=dt.date(2026, 12, 15),
+                                           opts=collect.CollectOptions(max_pages_per_series=8),
+                                           other_pollsters=["Criteria"])
+    finally:
+        del ARTICLES["HHH"]
+    assert 33 not in [o["positive"] for o in obs]
+
+
+def test_pdf_sentences_across_lines_and_youth_surveys():
+    from eap_agents.web import pdf_to_text
+    text = pdf_to_text(make_pdf([
+        "Resumen de la semana. El Presidente Kast registra 28% de aprobacion, 66% de",
+        "desaprobacion y 6% que no aprueba ni desaprueba. La Encuesta Jovenes (UDP-",
+        "Feedback Research; 1.000 casos de 18 a 29 anos en Valparaiso,",
+        "Biobio y la RM) registra 12% de aprobacion, 69% de",
+        "desaprobacion y 18% que no aprueba ni desaprueba.",
+    ]))
+    page = Page("https://www.feedbackresearch.cl/s/informe.pdf", 200, "application/pdf", text=text)
+    families = extract.families_for("approval")
+    out = []
+    assert collect._candidates_from_page(page, page.url, dt.date(2026, 12, 6), True, "feedbackresearch.cl",
+                                         ["José Antonio Kast"], {}, ["kast"], [], families, "president", out)
+    assert (out[0].positive, out[0].negative, out[0].neutral) == (28, 66, 6)
+    youth = Page(page.url, 200, "application/pdf", text=pdf_to_text(make_pdf([
+        "La Encuesta Jovenes (UDP-Feedback Research; 1.000 casos de 18 a 29 anos en Valparaiso,",
+        "Biobio y la RM) registra que el Presidente Kast tiene 12% de aprobacion, 69% de",
+        "desaprobacion y 18% que no aprueba ni desaprueba."])))
+    out = []
+    collect._candidates_from_page(youth, youth.url, dt.date(2026, 12, 6), True, "feedbackresearch.cl",
+                                  ["José Antonio Kast"], {}, ["kast"], [], families, "president", out)
+    assert not [c for c in out if c.negative is not None]
+
+
+def test_roundup_pages_count_only_passages_that_name_the_pollster():
+    text = ("Noviembre es el peor mes en Cadem. Su promedio mensual queda en 28% de aprobación del presidente Kast "
+            "y 69% de desaprobación.\nPulso Ciudadano no cambia y Data Influye registra 20/70.\nCriteria publica el jueves.")
+    page = Page("https://www.feedbackresearch.cl/s/informe.pdf", 200, "text/html", text=text)
+    pats = collect.headline_patterns
+    others = [pats(["Cadem"]), pats(["Pulso Ciudadano", "Activa"]), pats(["Data Influye"]), pats(["Criteria"])]
+    out = []
+    collect._candidates_from_page(page, page.url, dt.date(2026, 12, 6), True, "feedbackresearch.cl",
+                                  ["José Antonio Kast"], {}, ["kast"], [], extract.families_for("approval"),
+                                  "president", out, pollster=pats(["Feedback"]), other_pollsters=others)
+    assert out == []
+    own = Page(page.url, 200, "text/html", text=text + "\nEn la encuesta Feedback, el presidente Kast tiene 31% de "
+               "aprobación y 62% de desaprobación.")
+    collect._candidates_from_page(own, own.url, dt.date(2026, 12, 6), True, "feedbackresearch.cl",
+                                  ["José Antonio Kast"], {}, ["kast"], [], extract.families_for("approval"),
+                                  "president", out, pollster=pats(["Feedback"]), other_pollsters=others)
+    assert [(c.positive, c.negative) for c in out] == [(31, 62)]
+
+
+def test_feed_list_page_leads_to_the_general_feed():
+    home = "<html><head><link rel='alternate' type='application/rss+xml' href='/rss'></head><body></body></html>"
+    listing = ("<html><body><a href='https://fom.ru/rss/tag/Ekonomika'>Экономика</a>"
+               "<a href='https://fom.ru/rss/all'>Сводный канал</a><a href='https://fom.ru/rss/tag/Politika'>Политика</a>"
+               "<a href='http://ru.wikipedia.org/wiki/RSS'>RSS</a></body></html>")
+    rss = ("<?xml version='1.0'?><rss><channel><item><title>Доминанты</title><link>https://fom.ru/Dominanty/15435</link>"
+           "<pubDate>Fri, 11 Dec 2026 12:00:00 +0300</pubDate></item></channel></rss>")
+    asked = []
+
+    class Web:
+        def get(self, url):
+            asked.append(url)
+            if url == "https://fom.ru/":
+                return html_to_page(url, 200, home)
+            if url == "https://fom.ru/rss":
+                return html_to_page(url, 200, listing)
+            if url in ("https://fom.ru/rss/all", "https://fom.ru/rss/tag/Politika"):
+                return Page(url, 200, "application/rss+xml", raw=rss.replace("15435", url[-3:]))
+            return Page(url, 404, error="HTTP 404")
+
+    entries = collect.feed_entries(Web(), "https://fom.ru")
+    assert asked[-2:] == ["https://fom.ru/rss/all", "https://fom.ru/rss/tag/Politika"]
+    assert [e[0] for e in entries] == ["https://fom.ru/Dominanty/all", "https://fom.ru/Dominanty/ika"]
+
+
+def test_rating_links_on_the_pollster_site():
+    page = html_to_page("https://www.yomiuri.co.jp/election/yoron-chosa/20261212-GYT1T00057/", 200,
+                        "<body><p>日米共同世論調査</p><ul>"
+                        "<li><a href='/election/yoron-chosa/20261115-GYT1T00223/'>高市内閣の支持率ほぼ横ばい５８％、"
+                        "防災庁に「期待する」７１％…読売新聞世論調査</a></li>"
+                        "<li><a href='/election/yoron-chosa/20261211-GYT1T00330/'>２０２６年日米共同世論調査　質問と回答</a></li>"
+                        "<li><a href='https://other.jp/x/'>内閣支持率５０％</a></li></ul></body>")
+    links = collect._rating_links(page, page.url, extract.families_for("Approval"))
+    assert links == ["https://www.yomiuri.co.jp/election/yoron-chosa/20261115-GYT1T00223/"]
+
+
+def test_lines_that_link_elsewhere_are_not_read():
+    page = html_to_page("https://www.yomiuri.co.jp/politics/20261214-GYT1T00062/", 200,
+                        "<body><p>高市首相は米マイアミに到着した。</p><ul><li><a href='/election/yoron-chosa/20261115-GYT1T00223/'>"
+                        "高市内閣の支持率５８％、不支持率３０％…読売新聞世論調査</a></li></ul></body>")
+    assert collect._own_lines(page, page.url) == ["高市首相は米マイアミに到着した。"]
+
+
+def test_pdfs_only_from_releases_about_the_rating(series):
+    other = ("<html><head><title>5C: 67% le dará más prioridad a estar en familia</title>"
+             "<meta property='article:published_time' content='2026-12-14T09:00:00Z'></head><body>"
+             "<p>Menú: Aprobación presidencial | Evaluación del Presidente</p>"
+             "<a href='https://cadem.cl/wp-content/uploads/2026/12/5C-S2dic26.pdf'>Descargar PDF</a></body></html>")
+    sitemap = CADEM_SITEMAP.replace("</urlset>", "<url><loc>https://cadem.cl/estudios/5c-familia-navidad/</loc>"
+                                    "<lastmod>2026-12-14</lastmod></url></urlset>")
+    fetcher = FakeFetcher()
+    get = fetcher.get
+
+    def fake_get(url):
+        fetcher.urls.append(url)
+        if url == "https://cadem.cl/sitemap_index.xml":
+            return Page(url, 200, "application/xml", raw=sitemap)
+        if url.endswith("5c-familia-navidad/"):
+            return html_to_page(url, 200, other)
+        return get(url)
+
+    fetcher.get = fake_get
+    collect.collect_series(fetcher, series, people=["José Antonio Kast"], as_of=dt.date(2026, 12, 15),
+                           opts=collect.CollectOptions())
+    assert "https://cadem.cl/estudios/5c-familia-navidad/" in fetcher.urls
+    assert not any(u.endswith(".pdf") for u in fetcher.urls)
+
+
+def test_old_pages_with_a_fresh_lastmod_are_skipped(series):
+    sitemap = CADEM_SITEMAP.replace("</urlset>", "<url><loc>https://cadem.cl/encuestas/plaza-publica-septiembre-2012/</loc>"
+                                    "<lastmod>2026-12-10</lastmod></url></urlset>")
+    fetcher = FakeFetcher()
+    get = fetcher.get
+
+    def fake_get(url):
+        fetcher.urls.append(url)
+        if url == "https://cadem.cl/sitemap_index.xml":
+            return Page(url, 200, "application/xml", raw=sitemap)
+        return get(url)
+
+    fetcher.get = fake_get
+    collect.collect_series(fetcher, series, people=["José Antonio Kast"], as_of=dt.date(2026, 12, 15),
+                           opts=collect.CollectOptions())
+    assert "https://cadem.cl/encuestas/plaza-publica-160/" in fetcher.urls
+    assert not any("2012" in u for u in fetcher.urls)

@@ -1,3 +1,32 @@
 country_key,series,search_names
 *,ATLASINTEL_GOV,AtlasIntel|Atlas Intel
 *,ATLASINTEL_IMG,AtlasIntel|Atlas Intel
+Japan,ASAHI,Asahi|朝日新聞
+Japan,JIJI,Jiji|時事通信|時事世論調査
+Japan,KYODO,Kyodo|共同通信
+Japan,MAINICHI,Mainichi|毎日新聞
+Japan,NHK,NHK
+Japan,NIKKEI,Nikkei|日経
+Japan,SANKEI-FNN,Sankei|FNN|産経
+Japan,YOMIURI,Yomiuri|読売
+South Korea,GALLUP-KOREA,Gallup Korea|한국갤럽|갤럽
+South Korea,REALMETER,Realmeter|리얼미터
+South Korea,NBS,NBS|전국지표조사
+South Korea,Embrain,Embrain|엠브레인
+South Korea,Hangil,Hangil|한길리서치
+South Korea,JoWon C&I,JoWon|조원씨앤아이
+South Korea,KSOI,KSOI|한국사회여론연구소
+South Korea,R&R,Research & Research|리서치앤리서치
+South Korea,RESEARCHVIEW,Research View|리서치뷰
+South Korea,Poliwave,Poliwave|폴리웨이브
+South Korea,GongJung,Gongjung|공정
+Russian Federation_Pres,FOMPres,FOM|ФОМ|Общественное мнение
+Russian Federation_Pres,Levada/HSE,Levada|Левада
+Russian Federation_Pres,VCIOMPRESTRUST,VCIOM|VTsIOM|WCIOM|ВЦИОМ
+Ukraine_Pres,KIISTRUST,KIIS|КМІС|КМИС|Київського міжнародного інституту соціології|Киевского международного института социологии|Kyiv International Institute of Sociology
+Ukraine_Pres,RATINGSGROUP,Rating Group|групи «Рейтинг»|группы «Рейтинг»
+Ukraine_Pres,RAZUMPRSUP,Razumkov|Разумков
+Ukraine_Pres,RAZUMPRTRUST,Razumkov|Разумков
+Ukraine_Gov,RAZUMGOVTRUST,Razumkov|Разумков
+Bulgaria_Gov,TRENDGOV,Trend|Тренд
+Bulgaria_Pres,TRENDPRES,Trend|Тренд

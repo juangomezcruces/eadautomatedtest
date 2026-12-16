@@ -10,6 +10,7 @@ import hashlib
 import html
 import io
 import json
+import logging
 import re
 import threading
 import time
@@ -36,6 +37,9 @@ class Page:
     error: str | None = None
     title: str = ""
     links: list[str] = field(default_factory=list)
+    pdf_links: list[str] = field(default_factory=list)  # links to a PDF, by address or by link text
+    link_texts: list[list[str]] = field(default_factory=list)  # [href, text] of links that have text
+    feeds: list[str] = field(default_factory=list)  # RSS/Atom feeds the page declares
 
     @property
     def ok(self) -> bool:
@@ -52,6 +56,11 @@ class _TextExtractor(HTMLParser):
         self.open_skips: dict[str, int] = {}
         self.meta: dict[str, str] = {}
         self.links: list[str] = []
+        self.pdf_links: list[str] = []
+        self.link_texts: list[list[str]] = []
+        self.feeds: list[str] = []
+        self._a_href: str | None = None
+        self._a_text: list[str] = []
         self.title = ""
         self._in_title = False
         self.ld_json: list[str] = []
@@ -65,10 +74,14 @@ class _TextExtractor(HTMLParser):
                 self.meta.setdefault(key, a["content"])
         elif tag == "a" and a.get("href"):
             self.links.append(a["href"])
+            self._a_href, self._a_text = a["href"], []
         elif tag == "time" and a.get("datetime"):
             self.meta.setdefault("time", a["datetime"])
         elif tag == "title":
             self._in_title = True
+        elif tag == "link" and "alternate" in a.get("rel", "").lower() and re.search(r"(rss|atom)\+xml", a.get("type", "")) \
+                and a.get("href"):
+            self.feeds.append(a["href"])
         elif tag == "script" and "ld+json" in a.get("type", ""):
             self._in_ld = True
         if tag == "body":
@@ -87,7 +100,17 @@ class _TextExtractor(HTMLParser):
     def skip(self) -> bool:
         return any(self.open_skips.values())
 
+    def _close_link(self):
+        href, text = self._a_href, " ".join(" ".join(self._a_text).split())
+        if text and not self.skip:
+            self.link_texts.append([href, text[:300]])
+        if href and (re.search(r"\.pdf(?:$|[?#])", href, re.I) or re.search(r"\.pdf\b|\bpdf\b", text, re.I)):
+            self.pdf_links.append(href)
+        self._a_href, self._a_text = None, []
+
     def handle_endtag(self, tag):
+        if tag == "a" and self._a_href:
+            self._close_link()
         if self.open_skips.get(tag):
             self.open_skips[tag] -= 1
         if tag == "title":
@@ -98,6 +121,8 @@ class _TextExtractor(HTMLParser):
             self.parts.append("\n")
 
     def handle_data(self, data):
+        if self._a_href is not None:
+            self._a_text.append(data)
         if self._in_title:
             self.title += data
         if self._in_ld:
@@ -149,19 +174,23 @@ def html_to_page(url: str, status: int, body: str, content_type: str = "text/htm
         m = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', "".join(parser.ld_json))
         published = m.group(1) if m else None
     return Page(url, status, content_type, text=text, published=published, title=html.unescape(parser.title.strip()),
-                links=parser.links)
+                links=parser.links, pdf_links=parser.pdf_links, link_texts=parser.link_texts, feeds=parser.feeds)
 
 
-def pdf_to_text(data: bytes) -> str | None:
+def pdf_to_text(data: bytes, max_pages: int = 25) -> str | None:
+    """The text of a PDF's first pages (pypdf: free and pure Python). None for a PDF without a text layer
+    (a scan) or one pypdf cannot open."""
     try:
-        from pypdf import PdfReader  # optional dependency: pip install 'eap-agents[pdf]'
-    except ImportError:
+        from pypdf import PdfReader
+    except ImportError:  # installed with the package; only missing in a broken install
         return None
+    logging.getLogger("pypdf").setLevel(logging.ERROR)  # malformed PDFs are common and noisy
     try:
         reader = PdfReader(io.BytesIO(data))
-        return "\n".join((p.extract_text() or "") for p in reader.pages[:40])
+        text = "\n".join((p.extract_text() or "") for p in reader.pages[:max_pages])
     except Exception:
         return None
+    return text if text.strip() else None
 
 
 class Fetcher:
@@ -266,7 +295,7 @@ class Fetcher:
         if "pdf" in ctype or url.lower().endswith(".pdf"):
             text = pdf_to_text(data)
             page = Page(url, r.status_code, ctype, text=text or "",
-                        error=None if text is not None else "PDF text unavailable (install the pdf extra)")
+                        error=None if text is not None else "no text in the PDF (a scan, or unreadable)")
         else:
             body = decode_body(data, ctype)
             if "xml" in ctype or body.lstrip().startswith("<?xml") or "<rss" in body[:500]:

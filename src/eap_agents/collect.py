@@ -1,16 +1,17 @@
 """The free collector: rules, not AI. For each due series of a brief it
 
-1. reads the sitemaps of the sites where the series was found before: the pollster's own
-   site (any poll-like page) and news sites (articles whose address names the pollster),
+1. reads the sitemaps (or, without one, the RSS feed) of the sites where the series was found
+   before: the pollster's own site (any poll-like page) and news sites (articles whose address or
+   headline names the pollster),
 2. opens the pages published since `search_from`,
 3. reads approve / disapprove values that sit next to rating keywords and the leader's
-   name or office, and
+   name or office, in the page or in the PDF reports a pollster's page links to, in Latin
+   scripts and in Korean, Japanese, Chinese, Cyrillic and Arabic, and
 4. writes result.json in the same format as the agents, every value marked for review.
 
 It costs nothing to run and respects robots.txt. It finds releases whose numbers are
-written in the text of those sites; it does not search the open web, read charts, read
-PDFs without the pdf extra, or read pages in non-Latin scripts. Pages that look relevant
-but yield no values are listed as leads. The Claude Code skill in .claude/skills/eap-collect
+written in the text of those sites; it does not search the open web or read charts and
+scanned documents. Pages that look relevant but yield no values are listed as leads. The Claude Code skill in .claude/skills/eap-collect
 picks up from its output to verify values and fill gaps.
 """
 
@@ -18,11 +19,14 @@ from __future__ import annotations
 
 import csv
 import datetime as dt
+import email.utils
+import html
+import itertools
 import json
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 
 from . import config, extract, leaders
 from .normalize import domain_of, registrable_domain, slug
@@ -30,7 +34,11 @@ from .schema import CountryResult
 from .web import Fetcher
 
 POLL_SLUG = re.compile(r"encuesta|sondeo|poll|survey|barometr|pesquisa|sondage|umfrage|sondaggio|aprob|approv|aprov"
-                       r"|estudio|studie|pulso|monitor|tracking|opinion|ranking|evaluaci|popular|satisf|imagen", re.I)
+                       r"|estudio|studie|pulso|monitor|tracking|opinion|ranking|evaluaci|popular|satisf|imagen"
+                       # romanized and native: Russian, Ukrainian, Japanese, Korean
+                       r"|opros|reyting|reiting|rejting|doveri|odobren|sociolog|sotsiolog|opytuvan|yoron|seron|shijiritsu"
+                       r"|naikaku|yeoron|gallupdb|dailyopinion|daily-opinion|опрос|рейтинг|доверие|одобрени|опитуван"
+                       r"|довір|соціолог|世論|支持率|여론|지지율", re.I)
 LISTING = re.compile(r"/(?:tag|tags|category|categoria|categories|author|autor|page|pagina|archivos?|tipo_de_estudio|topics?)/"
                      r"|/(?:estudios|encuestas|noticias|contenido|publicaciones|news|blog|search|buscar)/?$|[?&](?:s|page|p)=", re.I)
 SKIP_SITEMAP = re.compile(r"image|tag|author|categor|attachment|product|media|video|user|page-sitemap|taxonom", re.I)
@@ -115,11 +123,23 @@ def url_patterns(names: list[str], series_code: str) -> list[re.Pattern]:
     for n in names:
         toks = [t for t in re.findall(r"[a-z0-9]{2,}", leaders.fold(n)) if t not in _GENERIC]
         if toks:
-            phrases.append(r"[-_]?(?:and[-_]|y[-_]|e[-_])?".join(map(re.escape, toks)))
+            phrases.append(r"[-_\s]?(?:and[-_\s]|y[-_\s]|e[-_\s])?".join(map(re.escape, toks)))
     code = re.sub(r"\s*\d+$", "", series_code.split("_")[0]).strip()
     if re.fullmatch(r"[A-Za-z0-9]{4,}", code):  # "CADEM", "ATLASINTEL"; not "Black & White"
         phrases.append(re.escape(leaders.fold(code)))
     return [re.compile(rf"(?<![a-z0-9]){p}(?![a-z0-9])") for p in dict.fromkeys(phrases)]
+
+
+def headline_patterns(names: list[str]) -> list[re.Pattern]:
+    """A pollster's names as they appear in a headline, in any script ("Cadem", "読売", "한국갤럽", "ВЦИОМ")."""
+    out = []
+    for n in names:
+        f = extract.fold_same_length(n.strip())
+        if len(f) < 2 or f in _GENERIC:
+            continue
+        sc = extract.script_of(f)
+        out.append(re.compile(re.escape(f) if sc in ("cjk", "arabic", "hebrew") else rf"\b{re.escape(f)}\b"))
+    return out
 
 
 def office_leaders(info: dict, office: str, since: dt.date, until: dt.date) -> list[str]:
@@ -132,9 +152,9 @@ def office_leaders(info: dict, office: str, since: dt.date, until: dt.date) -> l
     return list(dict.fromkeys(hos + hog))
 
 
-def _leader_in(text: str, people: list[str]) -> str:
+def _leader_in(text: str, people: list[str], aliases: dict[str, list[str]] | None = None) -> str:
     for p in people:
-        if extract.mentions(text, leaders.name_tokens(p)):
+        if extract.mentions(text, [t for n in (aliases or {}).get(p, [p]) for t in leaders.name_tokens(n)]):
             return p
     return people[0] if len(people) == 1 else ""
 
@@ -150,13 +170,20 @@ def _date(text: str | None) -> dt.date | None:
         return None
 
 
-def sitemap_entries(fetcher: Fetcher, root: str, since: dt.date, max_files: int = 6) -> list[tuple[str, dt.date | None]]:
-    """(url, lastmod) of pages listed in a site's sitemaps, reading only sitemap files changed since `since`."""
+_URL_BLOCK = re.compile(r"<url>(.*?)</url>", re.S)
+_TAG = {k: re.compile(rf"<{k}>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</{k}>", re.S)
+        for k in ("loc", "lastmod", "news:publication_date", "news:title")}
+
+
+def sitemap_entries(fetcher: Fetcher, root: str, since: dt.date,
+                    max_files: int = 6) -> list[tuple[str, dt.date | None, str]]:
+    """(url, date, headline) of pages listed in a site's sitemaps, reading only sitemap files changed since
+    `since`. News sitemaps give each article's headline, which picks articles whose address is a number."""
     fetcher.allowed(root + "/")  # reads robots.txt, which may name the sitemaps
     rp = getattr(fetcher, "_robots", {}).get(root)
     maps = list(rp.site_maps() or []) if rp is not None and hasattr(rp, "site_maps") else []
     queue = maps or [root + "/sitemap_index.xml", root + "/sitemap.xml", root + "/wp-sitemap.xml"]
-    entries: list[tuple[str, dt.date | None]] = []
+    entries: list[tuple[str, dt.date | None, str]] = []
     seen: set[str] = set()
     while queue and len(seen) < max_files:
         url = queue.pop(0)
@@ -171,8 +198,50 @@ def sitemap_entries(fetcher: Fetcher, root: str, since: dt.date, max_files: int 
         fresh_children = [(loc, d) for loc, d in fresh_children if d is None or d >= since]
         fresh_children.sort(key=lambda x: x[1] or dt.date.min, reverse=True)  # newest files first
         queue = [loc.replace("&amp;", "&") for loc, _ in fresh_children] + queue
-        for loc, lastmod in re.findall(r"<url>\s*<loc>\s*([^<\s]+)\s*</loc>(?:\s*<lastmod>\s*([^<\s]+))?", page.raw):
-            entries.append((loc.replace("&amp;", "&"), _date(lastmod)))
+        for block in _URL_BLOCK.findall(page.raw):
+            got = {k: (m.group(1).strip() if (m := rx.search(block)) else "") for k, rx in _TAG.items()}
+            if got["loc"]:
+                date = _date(got["lastmod"]) or _date(got["news:publication_date"])
+                entries.append((html.unescape(got["loc"]), date, html.unescape(got["news:title"])))
+    return entries
+
+
+_ITEM = re.compile(r"<(item|entry)\b.*?</\1>", re.S)
+
+
+def feed_entries(fetcher: Fetcher, root: str) -> list[tuple[str, dt.date | None, str]]:
+    """(url, date, title) of the latest items of the RSS or Atom feeds a site's home page declares: for
+    sites without a sitemap. A feed lists only the latest releases, so it helps runs made every month."""
+    home = fetcher.get(root + "/")
+    entries: list[tuple[str, dt.date | None, str]] = []
+    site = registrable_domain(domain_of(root) or "")
+    queue = [(urljoin(root + "/", f), True) for f in home.feeds[:2]] if home.ok else []
+    while queue:
+        feed_url, declared = queue.pop(0)
+        feed = fetcher.get(feed_url)
+        if declared and feed.ok and not _ITEM.search(feed.raw or ""):
+            # a page that lists the site's feeds ("RSS-каналы"): read the general one and the politics one
+            subs = [u for u in dict.fromkeys(urljoin(feed_url, l) for l in feed.links)
+                    if re.search(r"rss|feed|atom", u, re.I) and u != feed_url
+                    and registrable_domain(domain_of(u) or "") == site]
+            subs.sort(key=lambda u: not re.search(r"[/=](?:all|politi\w*)(?:$|[/?&])", u, re.I))
+            queue += [(u, False) for u in subs[:2]]
+            continue
+        for m in _ITEM.finditer(feed.raw or ""):
+            block = m.group(0)
+            link = re.search(r"<link>\s*(?:<!\[CDATA\[)?\s*([^<\s\]]+)", block) or \
+                re.search(r"<link[^>]+href=[\"']([^\"']+)", block)
+            if not link:
+                continue
+            title = re.search(r"<title[^>]*>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</title>", block, re.S)
+            date = None
+            if pub := re.search(r"<pubDate>\s*([^<]+)", block):
+                try:
+                    date = email.utils.parsedate_to_datetime(pub.group(1).strip()).date()
+                except (TypeError, ValueError):
+                    pass
+            date = date or _date((re.search(r"<(?:published|updated|dc:date)>\s*([^<]+)", block) or [None, ""])[1])
+            entries.append((html.unescape(link.group(1)), date, html.unescape(title.group(1)) if title else ""))
     return entries
 
 
@@ -208,37 +277,132 @@ def _site_plan(series: dict, tokens: list[str], opts: CollectOptions) -> list[tu
     return sites[: opts.max_sites_per_series]
 
 
-def _candidates_from_page(page, url, date, own, site, people, tokens_leader, tokens_others, families, out, leads):
+def _candidates_from_page(page, url, date, own, site, people, aliases, tokens_leader, tokens_others, families,
+                          office, out, pollster=(), other_pollsters=()) -> bool:
     """At most one reading per page: a release page leads with the current numbers, and the numbers
     further down are earlier weeks, other groups or comparisons. The first reading that has disapproval
     wins, else the first reading; the title is read when the text gives nothing."""
-    readings = []
-    for para in page.text.split("\n") + [page.title]:
+    lines = _own_lines(page, url)
+    if "pdf" in (page.content_type or "").lower():
+        # A PDF breaks its sentences across lines: read whole sentences, then runs of three lines (tables).
+        flowed = re.sub(r"(?<=[^\W\d_])-\n(?=[^\W\d_])", "", page.text).replace("\n", " ")
+        chunks = [x for x in re.split(r"(?<=[.!?。])\s+", flowed) if x.strip()] + [page.title]
+        windows = [" ; ".join(lines[i:i + 3]) for i in range(len(lines) - 1)]
+    else:
+        # Paragraphs first; then three consecutive short lines read together, for tables and pages that
+        # put each figure on its own line ("Aprobación: 30%" / "Desaprobación: 64%"). Longer lines are
+        # paragraphs of their own: a name in the paragraph before is not the subject of this one.
+        chunks = lines + [page.title]
+        windows = [" ; ".join(lines[i:i + 3]) for i in range(len(lines))
+                   if all(len(x) < 80 for x in lines[i:i + 3]) and len(lines[i:i + 3]) > 1]
+    # A page that names three or more of the country's other pollsters is a round-up (a poll average, a
+    # weekly summary): there, only figures in a passage that names this pollster are its own.
+    page_folded = extract.fold_same_length(page.text)
+    roundup = pollster and sum(1 for g in other_pollsters if any(p.search(page_folded) for p in g)) >= 3
+    other_pollsters = [p for g in other_pollsters for p in g]
+    readings, rejected = [], set()
+    for para, window in [(c, False) for c in chunks] + [(w, True) for w in windows]:
         if len(para) < 12:
             continue
-        readings += [r for r in extract.read_values(para, families)
-                     if extract.about_leader(para, r, tokens_leader, others=tokens_others)]
+        folded = extract.fold_same_length(para)
+        ours = any(p.search(folded) for p in pollster)
+        if not ours and (roundup or any(p.search(folded) for p in other_pollsters)):
+            continue  # another pollster's figures, quoted ("за даними КМІС", "según Criteria")
+        for r in extract.read_values(para, families):
+            # a figure turned down in its sentence or paragraph stays turned down in a run of lines
+            if window and r.positive in rejected:
+                continue
+            if extract.about_leader(para, r, tokens_leader, others=tokens_others, office=office):
+                readings.append(r)
+            elif r.negative is not None:
+                rejected.add(r.positive)
         if any(r.negative is not None for r in readings):
             break
     if not readings:
-        if extract.mentions_rating(page.title + "\n" + page.text, families, tokens_leader):
-            leads.append({"date": date.isoformat(), "title": page.title[:200], "url": url, "source": site})
-        return
+        return False
     r = next((x for x in readings if x.negative is not None), readings[0])
     out.append(Candidate(date, r.positive, r.negative, r.neutral, r.quote, url, site, own, r.keywords,
-                         extract.sample_size(page.text), _leader_in(r.quote + " " + page.title, people)))
+                         extract.sample_size(page.text), _leader_in(r.quote + " " + page.title, people, aliases)))
+    return True
+
+
+MAX_FOLLOWED = 4  # links followed from the pages of one site
+MAX_PDFS = 4  # PDF reports opened for one series
+
+
+def _rating_links(page, base_url: str, families: set[str]) -> list[str]:
+    """Links on the same site whose text names a rating and a percentage or a poll."""
+    site = registrable_domain(domain_of(base_url) or "")
+    out = []
+    for href, text in page.link_texts:
+        url = urljoin(base_url, href).split("#")[0]
+        if not url.startswith("http") or registrable_domain(domain_of(url) or "") != site or url == base_url \
+                or LISTING.search(urlsplit(url).path + ("?" + urlsplit(url).query if urlsplit(url).query else "")):
+            continue  # another site, this page, or a search or listing page
+        folded = extract.fold_same_length(text)
+        if extract.names_rating(text, families) and (extract.has_percentage(text) or POLL_SLUG.search(folded)) \
+                and url not in out:
+            out.append(url)
+    return out
+
+
+def _own_lines(page, url: str) -> list[str]:
+    """The page's lines without those that are only a link to another page (related articles, most-read
+    lists): their figures belong to the page they link to."""
+    here = url.split("#")[0].rstrip("/")
+    linked = {" ".join(t.split()) for href, t in page.link_texts
+              if len(t) >= 12 and urljoin(url, href).split("#")[0].rstrip("/") != here}
+    return [l for l in page.text.split("\n") if " ".join(l.split()) not in linked]
+
+
+BOILERPLATE_PDF = re.compile(r"t[ée]rminos|condiciones|privacidad|privacy|cookies|aviso[-_ ]legal|terms|policy|politica"
+                             r"|catalog|brochure|folleto|presentaci[oó]n[-_ ]corporativa", re.I)
+
+
+def _pdf_links(page, base_url: str, since: dt.date | None = None, limit: int = 2) -> list[str]:
+    """PDF reports a pollster's page links to on its own site (or its file server): not the site's legal
+    pages, and not files uploaded before the search window (`/uploads/2024/01/`)."""
+    site = registrable_domain(domain_of(base_url) or "")
+    out = []
+    for href in page.pdf_links:
+        url = urljoin(base_url, href)
+        if not url.startswith("http") or registrable_domain(domain_of(url) or "") != site or url in out:
+            continue
+        if BOILERPLATE_PDF.search(unquote(url).rsplit("/", 1)[-1]):
+            continue
+        m = re.search(r"/(20\d{2})/(\d{2})/", url)
+        if since and m and (int(m.group(1)), int(m.group(2))) < (since.year, since.month):
+            continue
+        out.append(url)
+    return out[:limit]
 
 
 def collect_series(fetcher: Fetcher, series: dict, *, people: list[str], as_of: dt.date,
-                   opts: CollectOptions, others: list[str] = ()) -> tuple[list[dict], dict, list[dict]]:
+                   opts: CollectOptions, others: list[str] = (), aliases: dict[str, list[str]] | None = None,
+                   other_pollsters: list[str | list[str]] = ()) -> tuple[list[dict], dict, list[dict]]:
+    """`people` and `others` are English names; `aliases` gives each person's names in other scripts;
+    `other_pollsters` are the country's other pollsters, each a name or a list of its names: a page may
+    quote their figures."""
     since = dt.date.fromisoformat(series["search_from"])
     until = as_of
-    families = extract.families_for(series.get("question_type"))
+    office = series.get("office")
+    families = extract.families_for(series.get("question_type"), series.get("question_wording"))
     names = pollster_names(series, opts.search_names)
     tokens = name_tokens(names)
     in_url = url_patterns(names, series["series"])
-    tokens_leader = [t for p in people for t in leaders.name_tokens(p)]
-    tokens_others = [t for p in others for t in leaders.name_tokens(p) if t not in tokens_leader]
+    in_headline = headline_patterns(names)
+    own_names = {extract.fold_same_length(n) for n in names}
+    # one group of name patterns per other pollster (a plain string is a pollster with one name)
+    groups: dict[frozenset, list] = {}
+    for g in other_pollsters:
+        g = [g] if isinstance(g, str) else list(g)
+        key = frozenset(extract.fold_same_length(n) for n in g)
+        if not key & own_names and headline_patterns(g):
+            groups[key] = headline_patterns(g)
+    others_named = list(groups.values())
+    aliases = aliases or {}
+    tokens_leader = list(dict.fromkeys(t for p in people for n in aliases.get(p, [p]) for t in leaders.name_tokens(n)))
+    tokens_others = [t for p in others for n in aliases.get(p, [p]) for t in leaders.name_tokens(n) if t not in tokens_leader]
     known = set(series.get("known_source_urls") or [])
     known_prefixes = {urlsplit(u).path.strip("/").split("/")[0] for u in known}
     leads: list[dict] = []
@@ -247,6 +411,7 @@ def collect_series(fetcher: Fetcher, series: dict, *, people: list[str], as_of: 
     no_sitemap: list[str] = []
     cands: list[Candidate] = []
     pages_left = opts.max_pages_per_series or pages_for(series, as_of)
+    pdfs_read = 0
 
     for site, own in _site_plan(series, tokens, opts):
         root = f"https://{site}"
@@ -256,35 +421,82 @@ def collect_series(fetcher: Fetcher, series: dict, *, people: list[str], as_of: 
         entries = sitemap_entries(fetcher, root, since, opts.max_sitemaps_per_site)
         checked.append(root + " (sitemap)")
         if not entries:
+            entries = feed_entries(fetcher, root)
+            if entries:
+                checked.append(root + " (feed)")
+        if not entries:
             no_sitemap.append(site)
             continue
         picked = []
-        for url, lastmod in entries:
+        for url, lastmod, headline in entries:
             if url in known or LISTING.search(urlsplit(url).path + ("?" + urlsplit(url).query if urlsplit(url).query else "")):
                 continue  # a listing page: its date is not the release's
-            path = leaders.fold(urlsplit(url).path)
+            path = leaders.fold(unquote(urlsplit(url).path))
             date = lastmod or _date_in_url(url)
             if date is not None and not (since <= date <= until):
                 continue
-            if own:
-                ok = POLL_SLUG.search(path) or path.strip("/").split("/")[0] in known_prefixes
-            else:  # a news site: the address must name the pollster
-                ok = any(p.search(path) for p in in_url)
+            years = [int(y) for y in re.findall(r"(?<!\d)((?:19|20)\d{2})(?!\d)", path)]
+            if years and max(years) < since.year:
+                continue  # "...-sentyabr-2012": an old page, whatever its `lastmod` says
+            headline_f = extract.fold_same_length(headline)
+            if own:  # a poll-like address or headline, or a page in a section used before
+                strong = bool(POLL_SLUG.search(headline_f))  # a news sitemap's headline says it is a poll
+                ok = strong or POLL_SLUG.search(path) or path.strip("/").split("/")[0] in known_prefixes
+            else:  # a news site: the address or the headline must name the pollster
+                strong = ok = any(p.search(path) for p in in_url) or any(p.search(headline_f) for p in in_url + in_headline)
             if ok and (date is not None or POLL_SLUG.search(path)):
-                picked.append((url, date))
+                picked.append((url, date, strong))
+        # newest first, alternating pages whose headline says they are a poll and the rest, so that a
+        # paper's politics news does not crowd out its poll articles
         picked.sort(key=lambda x: x[1] or dt.date.min, reverse=True)
-        for url, lastmod in picked[:pages_left]:
+        strong_first = [p for p in picked if p[2]], [p for p in picked if not p[2]]
+        picked = [p for pair in itertools.zip_longest(*strong_first) for p in pair if p]
+        queue, seen, followed = [(u, d) for u, d, _ in picked], set(), 0
+        while queue and pages_left > 0:
+            url, lastmod = queue.pop(0)
+            if url in seen:
+                continue
+            seen.add(url)
             page = fetcher.get(url)
             checked.append(url)
             pages_left -= 1
+            if own and page.ok and followed < MAX_FOLLOWED:
+                # a news sitemap lists only the last days: a poll page's links to other poll articles
+                # ("高市内閣の支持率ほぼ横ばい５８％") reach the releases it no longer lists
+                new = [l for l in _rating_links(page, url, families) if l not in seen][:MAX_FOLLOWED - followed]
+                queue[:0] = [(l, None) for l in new]  # read next
+                followed += len(new)
             if not page.ok:
                 errors.append(f"{url}: {page.error}")
                 continue
             date = _date(page.published) or lastmod or _date_in_url(url)
             if date is None or not (since <= date <= until):
                 continue
-            _candidates_from_page(page, url, date, own, domain_of(url) or site, people, tokens_leader,
-                                  tokens_others, families, cands, leads)
+            args = (people, aliases, tokens_leader, tokens_others, families, office, cands, in_url + in_headline,
+                    others_named)
+            found = _candidates_from_page(page, url, date, own, domain_of(url) or site, *args)
+            # the numbers may be in the PDF report a release page links to, when the release's own title
+            # or address (not the site's menus) names the rating, the leader or the office
+            about = page.title + "\n" + unquote(urlsplit(url).path).replace("-", " ")
+            if not found and own and (extract.names_rating(about, families) or extract.mentions(about, tokens_leader)
+                                      or extract.mentions_office(about)):
+                for pdf_url in _pdf_links(page, url, since):
+                    if pages_left <= 0 or pdfs_read >= MAX_PDFS:
+                        break
+                    pdfs_read += 1
+                    pdf = fetcher.get(pdf_url)
+                    checked.append(pdf_url)
+                    pages_left -= 1
+                    if not pdf.ok:
+                        errors.append(f"{pdf_url}: {pdf.error}")
+                        continue
+                    found = _candidates_from_page(replace(pdf, title=page.title), pdf_url, date, own,
+                                                  domain_of(pdf_url) or site, *args)
+                    if found:
+                        break
+            if not found and extract.mentions_rating(page.title + "\n" + "\n".join(_own_lines(page, url)), families,
+                                                     tokens_leader):
+                leads.append({"date": date.isoformat(), "title": page.title[:200], "url": url, "source": site})
         if pages_left <= 0:
             break
 
@@ -316,7 +528,7 @@ def collect_series(fetcher: Fetcher, series: dict, *, people: list[str], as_of: 
         if leads:
             note += f" {len(leads)} page(s) to check by hand are listed in leads.csv."
     if no_sitemap:
-        note += (" No sitemap to read on " + ", ".join(no_sitemap[:4]) +
+        note += (" No sitemap or feed to read on " + ", ".join(no_sitemap[:4]) +
                  ": the rules cannot list those sites' new pages, so check them by hand or with the skill.")
     latest = max((dt.date.fromisoformat(o["publication_date"]) for o in observations), default=None)
     coverage = {"country_key": series["country_key"], "series": series["series"], "status": status,
@@ -419,11 +631,14 @@ def collect_country(brief: dict, fetcher: Fetcher, leader_info: dict | None, opt
     for s in brief["series"]:
         since = dt.date.fromisoformat(s["search_from"])
         people = office_leaders(info, s.get("office", "executive"), since, as_of)
+        aliases = leaders.all_names(info)
         # leaders of the last 15 years: a figure about one of them is not about the current leader
         recent = since.replace(year=since.year - 15)
         everyone = [n for k in ("head_of_state", "head_of_government") for n in leaders.in_window(info.get(k, []), recent, as_of)]
         others = [n for n in dict.fromkeys(everyone) if n not in people]
-        obs, cov, leads = collect_series(fetcher, s, people=people, as_of=as_of, opts=opts, others=others)
+        other_pollsters = [pollster_names(t, opts.search_names) for t in brief["series"] if t["series"] != s["series"]]
+        obs, cov, leads = collect_series(fetcher, s, people=people, as_of=as_of, opts=opts, others=others,
+                                         aliases=aliases, other_pollsters=other_pollsters)
         observations += obs
         coverage.append(cov)
         all_leads += [dict(l, country_key=s["country_key"], series=s["series"]) for l in leads]

@@ -14,7 +14,7 @@ There are two ways to do the collecting:
 |---|---|---|
 | What runs | `eap-agents collect`: rules, no AI, on your computer; then the `/eap-collect` skill in Claude Code | `eap-agents run`: Claude Managed Agents, one session per country |
 | Cost | Nothing. The skill uses your existing Claude plan (it counts against the plan's usage limits, no API bill) | API tokens plus session runtime: a hard budget of $2 + $0.75 per series, capped at $40 per country |
-| What it finds | Releases published as text on the sites each series was found on before; values are checked by you or by the skill | Searches the open web, reads charts and PDFs, checks every number itself, graded against a rubric |
+| What it finds | Releases published as text or text PDFs on the sites each series was found on before, in Latin, Cyrillic, Korean, Japanese, Chinese and Arabic script; values are checked by you or by the skill | Searches the open web, reads charts and PDFs, checks every number itself, graded against a rubric |
 | Attention needed | You start the skill country by country and read its notes | Unattended once started |
 
 ```
@@ -74,8 +74,7 @@ Argentina (30), Mexico (19), Colombia and France (18 each).
 ```sh
 cd eap-approval-agents
 python -m venv .venv && . .venv/bin/activate
-pip install -e .            # the free path needs nothing else
-pip install -e '.[pdf]'     # optional: also read releases published as PDF
+pip install -e .            # the free path needs nothing else (PDF reading included)
 ```
 
 ## Running a collection for free
@@ -89,18 +88,43 @@ eap-agents validate --plan runs/2026-12 --data data/
 
 **`eap-agents collect`** works through each due series of a brief:
 
-1. It looks up who held each office during the search window on Wikidata (cached in `data/leaders.json`
-   for a week).
+1. It looks up who held each office during the search window on Wikidata, with their names in the
+   scripts their country's press uses (이재명, 高市早苗 and 高市, Владимир Путин), cached in
+   `data/leaders.json` for a week.
 2. It reads the sitemaps of the sites the series was found on before (the brief's
-   `known_source_domains`): the pollster's own site first, then up to two news sites. On the pollster's
-   site it keeps pages whose address looks like a poll release; on a news site, only articles whose
-   address names the pollster (`cadem-aprobacion-de-kast-...`). Only pages published since the series'
-   `search_from` are opened, newest first: about two per release expected in the window, from 6 to 40
-   per series (`--max-pages` sets a fixed number, `--max-sites` the number of sites).
-3. In each page it reads a percentage next to an approval keyword in the series' language family
-   (aprobación/desaprobación, approve/disapprove, aprovação, satisfaits/mécontents, buena/mala, ...),
-   only when the leader's name or office is named close by and no other office holder ("los ministros",
-   "el Congreso") is the subject. Changes ("+5 pts", "cae 7 puntos") are skipped.
+   `known_source_domains`): the pollster's own site first, then up to two news sites. A site without a
+   sitemap is read through the RSS or Atom feed its home page declares, if any (or, when that is a page
+   listing feeds, its general and politics feeds). On the pollster's site it keeps pages whose address
+   or headline looks like a poll release or that sit in a section the series used before; on a news site,
+   only articles whose address or headline names the pollster (`cadem-aprobacion-de-kast-...`,
+   "内閣支持率 NHK世論調査"). Headlines come from news sitemaps, which many papers publish;
+   `search_names.csv` adds the names a pollster goes by in its own script (読売, 한국갤럽, Левада, КМІС).
+   Addresses that name only years before the window (`...-sentyabr-2012`) are skipped, whatever date the
+   sitemap gives them.
+
+   Only pages published since the series' `search_from` are opened, newest first: about two per release
+   expected in the window, from 6 to 40 per series (`--max-pages` sets a fixed number, `--max-sites` the
+   number of sites). Where a news sitemap gives headlines, those that say "poll" alternate with the rest,
+   so a day's political news does not crowd them out. A newspaper's news sitemap lists only its last two
+   or three days, so on the pollster's own site it also follows up to four links whose text names a rating
+   and a figure ("高市内閣の支持率ほぼ横ばい５８％"): that is how it reaches a monthly poll from a page
+   listed this week.
+3. In each page it reads a percentage next to a rating keyword of the series' question
+   (aprobación/desaprobación, approve/disapprove, aprovação, satisfaits/mécontents, buena/mala,
+   одобряют/не одобряют, довіряють, 긍정률/부정률, 支持する/支持しない, 滿意/不滿意, موافق, ...),
+   only when the leader's name or office is named close by and no other office holder or party ("los
+   ministros", "el Congreso", "自民党の支持率", "정당 지지도") is the subject. For a president's series the
+   government's or prime minister's figures are refused, and the reverse. Changes ("+5 pts", "cae 7
+   puntos", "3%p 하락", "вырос на 3%") are skipped, and so are a subgroup's figures ("entre quienes...",
+   "серед тих, хто...", "支持層では"), a survey of young people only ("1.000 casos de 18 a 29 años"),
+   and figures a page quotes from another of the country's pollsters ("según Criteria", "за даними
+   КМІС"). On a page that names three or more of the other pollsters (a poll average, a weekly
+   round-up), only a passage that names this pollster counts. When a release page on the pollster's own
+   site gives no values and its title or address names the rating, the leader or the office, it opens up
+   to two PDF reports the page links to (four per series; not the site's legal pages, nor files uploaded
+   before the window) and reads them sentence by sentence across line breaks (text PDFs, the first 25
+   pages; scanned PDFs have no text to read). Lines that are only a link to another page (related
+   articles, most-read lists) are not read as the page's own.
 4. It keeps a value only if it is within 30 points of the series' last marginal and, when the series
    usually reports disapproval, only if disapproval was read too. The same numbers on two sites within a
    week are one release.
@@ -110,12 +134,29 @@ eap-agents validate --plan runs/2026-12 --data data/
 Every value it writes has `confidence` low or medium and a note that it was read automatically, so
 `eap-agents validate` puts all of them in `review.csv`, never directly in `master_rows.csv`.
 
-As a test, on the 15 December 2026 plan for Chile (13 series due) it made 165 requests in about eight
-minutes and read 28 releases for two series: 11 from Activa's own site (two more Activa releases, whose pages give approval but not
-disapproval, were listed as leads)
-and 17 Cadem releases from Cadem's site and BioBioChile (Cadem is weekly and nine months behind, so the
-rest are left for the skill). The other 11 series had no sitemap to read, no page naming the pollster, or
-values only in charts and PDFs.
+As a test, on the 15 December 2026 plan for six countries (Bulgaria, Chile, Japan, Russia, South Korea and
+Ukraine: 47 series due) it read 43 releases in 20 to 30 minutes (most of it spent waiting on Korean sites
+that did not answer), and each one matched its source when checked by hand:
+
+| Country | Values read | Where from |
+|---|---|---|
+| Chile | 28 | Activa's site (11), Cadem's site and BioBioChile (17) |
+| Russia | 11 | Levada Center's monthly releases, November 2025 to November 2026 (in Russian) |
+| Ukraine | 2 | Rating Group's October and November releases, trust in Zelensky |
+| Bulgaria | 1 | Trend, the new government's first rating (in Bulgarian) |
+| Japan | 1 | Yomiuri's November poll, cabinet support 58%, non-support 30%, reached through a link on a page its news sitemap listed |
+| South Korea | 0 | the poll registry (nesdc.go.kr) and the pollsters' own sites have no sitemap or feed (Gallup Korea's did not answer the test machine), and the news sites it read had no recent headline naming the pollster |
+
+Testing on real pages is how the rules above came about. Each of these was a wrong value in an earlier run,
+now refused: the Bulgarian National Assembly's rating read as the government's, a Yomiuri figure for the
+cabinet's own supporters (支持層), Razumkov's figure for "those who think respondents answer sincerely",
+KIIS figures quoted on Razumkov's site, Zaluzhny's trust rating on a page that named Zelensky one paragraph
+earlier, and the figures in Feedback Research's weekly poll average (Cadem's monthly mean, a survey of
+young people) read as Feedback's own. The rest of the series are
+`not_found` with the reason in `coverage` and leads for the skill: Japan's other papers (no sitemap, or a
+news sitemap of the last few days with no poll in it), FOM and VTsIOM (FOM's figures are charts; VTsIOM's
+site refuses this kind of request), and Chile's other pollsters (no sitemap, no page naming the pollster, or
+figures only in charts).
 
 It is polite to the sites it reads: it obeys robots.txt (which is why it does not use Google News, whose
 robots.txt disallows its search), waits two seconds between requests to the same host (`--delay`), sends
@@ -123,9 +164,12 @@ a plain `eap-agents/0.1` user agent, and caches pages for 20 hours in `data/cach
 series takes about ten minutes.
 
 What it cannot do: search the open web or find a release on a site the series has not used before, read
-values shown only in a chart or image, read PDFs without the `pdf` extra, read pages in non-Latin scripts
-(Korean, Japanese, Arabic, Russian, ...), or read fieldwork dates (it uses the publication date). Sites
-without a sitemap give it nothing to read; their series end up `not_found` or `blocked` with the reason in
+values shown only in a chart or image or in a scanned PDF, read Hebrew, Thai or other scripts it has no
+keywords for, or read fieldwork dates (it uses the publication date). A tracker page that a pollster
+updates in place, with the figures drawn as charts (FOM's page on Putin, VTsIOM's trust ratings), gives it
+nothing. The Arabic keywords have not been tried on real pages: no series due in the December plan
+publishes in Arabic on a site with a sitemap. Sites without a sitemap or feed give it nothing to read
+(South Korea's poll registry, nesdc.go.kr, is one); their series end up `not_found` with the reason in
 `coverage`. For these, use the skill.
 
 **The `/eap-collect` skill** (in `.claude/skills/eap-collect/`) is for Claude Code, which you can use on a
